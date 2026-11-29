@@ -9,7 +9,7 @@
     "image": "https://img.magnific.com/free-photo/3d-cartoon-character_23-2151021986.jpg" },
   { "id": "narrator", "name": "ဇာတ်ကြောင်းပြောသူ", "color": "#FFFFFF" }
 ],
-...
+
 "lines": [
   { "who": "narrator", "text": "ရွာထဲမှာ အဘိုးကြီး တစ်ယောက် ရှိတယ်။" },
   { "who": "a", "text": "နေကောင်းလား?" },
