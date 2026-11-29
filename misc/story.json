@@ -1,8 +1,11 @@
 {
   "characters": [
-    { "id": "a", "name": "အဘိုးကြီး", "color": "#FFD700" },
-    { "id": "b", "name": "ကလေး", "color": "#00BFFF" }
-  ],
+  { "id": "a", "name": "အဘိုးကြီး", "color": "#FFD700",
+    "image": "https://.../grandpa.png", "side": "left" },
+  { "id": "b", "name": "ကလေး", "color": "#00BFFF",
+    "image": "https://.../kid.png", "side": "right" },
+  { "id": "narrator", "name": "ဇာတ်ကြောင်းပြောသူ", "color": "#FFFFFF" }
+],
   "scenes": [
     { "id": "c01_s02",
       "video_file": "https://www.dropbox.com/scl/fi/2yuuupuj8b1z1f5viz9bc/RDT_20230524_072942.mp4?rlkey=5gz93dxc5onk0k5lrw2u88bsd&st=y6w8ox30&dl=1",
