@@ -3,8 +3,8 @@
 "characters": [
   { "id": "a", "name": "အဘိုး", "color": "#FFD700", "side": "left",
     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOzdjnrhL_i_rEYJ9LhV3FviDdxNMkjUIRPQw2Eimtag&s=10",
-    "moods": { "surprised": "https://.../a_surprised.png",
-               "happy": "https://.../a_happy.png" } },
+    "moods": { "surprised": "https://wallpapers.com/images/hd/cartoon-pictures-3dte0pf467umwgmc.jpg",
+               "happy": "https://t4.ftcdn.net/jpg/09/25/46/31/360_F_925463196_DYC1kpfvu13sboqC0AZjYkQmausBqwsn.jpg" } },
   { "id": "b", "name": "ကလေး", "color": "#00BFFF", "side": "right",
     "image": "https://img.magnific.com/free-photo/3d-cartoon-character_23-2151021986.jpg" },
   { "id": "narrator", "name": "ဇာတ်ကြောင်းပြောသူ", "color": "#FFFFFF" }
