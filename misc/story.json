@@ -43,14 +43,14 @@
     {
       "id": "c01",
       "title": "ရူးစေတဲ့ ရေတွင်း",
-      "file": "story/c01.json",
+      "file": "misc/c01.json",
       "v": 1,
       "enc": false
     },
     {
       "id": "c02",
       "title": "ရူးစေတဲ့ ရေတွင်း (ပြည့်စုံ စမ်းသပ်)",
-      "file": "story/c02.json",
+      "file": "misc/c02.json",
       "v": 1,
       "enc": false
     }
