@@ -5,27 +5,26 @@
     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOzdjnrhL_i_rEYJ9LhV3FviDdxNMkjUIRPQw2Eimtag&s=10",
     "moods": { "surprised": "https://wallpapers.com/images/hd/cartoon-pictures-3dte0pf467umwgmc.jpg",
                "happy": "https://t4.ftcdn.net/jpg/09/25/46/31/360_F_925463196_DYC1kpfvu13sboqC0AZjYkQmausBqwsn.jpg" } },
+
   { "id": "b", "name": "ကလေး", "color": "#00BFFF", "side": "right",
     "image": "https://img.magnific.com/free-photo/3d-cartoon-character_23-2151021986.jpg" },
   { "id": "narrator", "name": "ဇာတ်ကြောင်းပြောသူ", "color": "#FFFFFF" }
 ],
 
-"lines": [
+  "scenes": [
+    { "id": "c01_s02",
+      "video_file": "https://www.dropbox.com/scl/fi/2yuuupuj8b1z1f5viz9bc/RDT_20230524_072942.mp4?rlkey=5gz93dxc5onk0k5lrw2u88bsd&st=y6w8ox30&dl=1",
+
+      "lines": [
   { "who": "narrator", "text": "ရွာထဲမှာ အဘိုးကြီး တစ်ယောက် ရှိတယ်။" },
   { "who": "a", "text": "နေကောင်းလား?" },
   { "who": "b", "text": "ကောင်းပါတယ်၊ ဘိုးဘိုးရော?" },
   { "who": "a", "text": "ဟင်! ဘယ်လိုလုပ်...", "mood": "surprised" },
   { "who": "b", "mood": "happy" }
 ],
-  "scenes": [
-    { "id": "c01_s02",
-      "video_file": "https://www.dropbox.com/scl/fi/2yuuupuj8b1z1f5viz9bc/RDT_20230524_072942.mp4?rlkey=5gz93dxc5onk0k5lrw2u88bsd&st=y6w8ox30&dl=1",
-      "lines": [
-        { "who": "narrator", "text": "ရွာထဲမှာ အဘိုးကြီး တစ်ယောက် ရှိတယ်။" },
-        { "who": "a", "text": "နေကောင်းလား?" },
-        { "who": "b", "text": "ကောင်းပါတယ်၊ ဘိုးဘိုးရော?" }
-      ],
+
       "loop": true,
       "next_scene": "c01_s03" }
   ]
+
 }
