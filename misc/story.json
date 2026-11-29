@@ -1,10 +1,21 @@
 {
-  "characters": [
-  { "id": "a", "name": "အဘိုးကြီး", "color": "#FFD700",
-    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOzdjnrhL_i_rEYJ9LhV3FviDdxNMkjUIRPQw2Eimtag&s=10", "side": "left" },
-  { "id": "b", "name": "ကလေး", "color": "#00BFFF",
-    "image": "https://img.magnific.com/free-photo/3d-cartoon-character_23-2151021986.jpg", "side": "right" },
+  
+"characters": [
+  { "id": "a", "name": "အဘိုး", "color": "#FFD700", "side": "left",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOzdjnrhL_i_rEYJ9LhV3FviDdxNMkjUIRPQw2Eimtag&s=10",
+    "moods": { "surprised": "https://.../a_surprised.png",
+               "happy": "https://.../a_happy.png" } },
+  { "id": "b", "name": "ကလေး", "color": "#00BFFF", "side": "right",
+    "image": "https://img.magnific.com/free-photo/3d-cartoon-character_23-2151021986.jpg" },
   { "id": "narrator", "name": "ဇာတ်ကြောင်းပြောသူ", "color": "#FFFFFF" }
+],
+...
+"lines": [
+  { "who": "narrator", "text": "ရွာထဲမှာ အဘိုးကြီး တစ်ယောက် ရှိတယ်။" },
+  { "who": "a", "text": "နေကောင်းလား?" },
+  { "who": "b", "text": "ကောင်းပါတယ်၊ ဘိုးဘိုးရော?" },
+  { "who": "a", "text": "ဟင်! ဘယ်လိုလုပ်...", "mood": "surprised" },
+  { "who": "b", "mood": "happy" }
 ],
   "scenes": [
     { "id": "c01_s02",
