@@ -46,6 +46,13 @@
       "file": "misc/story/c01.json",
       "v": 1,
       "enc": false
-    }
+    },
+    { 
+      "id": "c02",
+      "title": "...",
+      "file": "story/c02.json",
+      "v": 1,
+      "enc": false }
+
   ]
 }
