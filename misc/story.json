@@ -1,9 +1,9 @@
 {
   "characters": [
   { "id": "a", "name": "အဘိုးကြီး", "color": "#FFD700",
-    "image": "https://.../grandpa.png", "side": "left" },
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOzdjnrhL_i_rEYJ9LhV3FviDdxNMkjUIRPQw2Eimtag&s=10", "side": "left" },
   { "id": "b", "name": "ကလေး", "color": "#00BFFF",
-    "image": "https://.../kid.png", "side": "right" },
+    "image": "https://img.magnific.com/free-photo/3d-cartoon-character_23-2151021986.jpg", "side": "right" },
   { "id": "narrator", "name": "ဇာတ်ကြောင်းပြောသူ", "color": "#FFFFFF" }
 ],
   "scenes": [
