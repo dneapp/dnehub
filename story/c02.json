@@ -1,7 +1,6 @@
 {
+"bgm": "story/audio/forest.mp3",
 
-
-{
   "characters": [
     {
       "id": "magician",
