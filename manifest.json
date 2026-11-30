@@ -48,7 +48,7 @@
 
 "screenshot_block": false,
 
-"update": { "version": 2, "name": "2.4", "url": "update/update.apk", "notes": "စာပြင်ထားတယ်", "notes_en": "Text fixes" },
+"update": { "version": 3, "name": "3.0", "url": "update/update.apk", "notes": "စာပြင်ထားတယ်", "notes_en": "Text fixes" },
 
 "guide": { "mm": "docs/hypno_mm.md", "en": "docs/hypno_en.md" },
 
