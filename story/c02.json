@@ -3,6 +3,12 @@
 
   "characters": [
     {
+      "id": "narrator",
+      "name": "ဇာတ်ကြောင်းပြောသူ",
+      "color": "#B344FF",
+      "image": "https://drive.usercontent.google.com/download?id=1llXisw8cF8g2POnMx_3vljce3qTCz2aR&export=download"
+    },
+    {
       "id": "magician",
       "name": "မျက်လှည့်ဆရာ",
       "color": "#B388FF",
@@ -16,7 +22,7 @@
       "side": "right",
       "image": "https://drive.usercontent.google.com/download?id=1Ls7PgzhKj45_DoxnLw2aRsw4qz6vvDsk&export=download",
       "moods": {
-        "happy": "story/c02/pics/villager_happy.jpg"
+        "happy": "https://drive.usercontent.google.com/download?id=1pTH1nYt3BBwKC-QGVZhMjVg-zDMQWrut&export=download"
       }
     },
     {
@@ -27,8 +33,8 @@
       "image": "https://drive.usercontent.google.com/download?id=1CEzp_LWerTKIdR8ZZDNF4hQGeIPd0IhR&export=download",
       "moods": {
         "happy": "https://drive.usercontent.google.com/download?id=1qptTD3vH1YJZD0XqgaojKywP-YwJCbLG&export=download",
-        "worried": "story/c02/pics/king_worried.jpg",
-        "surprised": "story/c02/pics/king_surprised.jpg"
+        "worried": "https://drive.usercontent.google.com/download?id=1CEzp_LWerTKIdR8ZZDNF4hQGeIPd0IhR&export=download",
+        "surprised": "https://drive.usercontent.google.com/download?id=1qptTD3vH1YJZD0XqgaojKywP-YwJCbLG&export=download"
       }
     },
     {
