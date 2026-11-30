@@ -7,14 +7,14 @@
       "name": "မျက်လှည့်ဆရာ",
       "color": "#B388FF",
       "side": "left",
-      "image": "story/c02/pics/magician.jpg"
+      "image": "https://drive.usercontent.google.com/download?id=1YE8IbQLn-a03HdxKJYg_6UgeGb2ywF2x&export=download"
     },
     {
       "id": "villager",
       "name": "ရွာသား",
       "color": "#7CFC9A",
       "side": "right",
-      "image": "story/c02/pics/villager.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1Ls7PgzhKj45_DoxnLw2aRsw4qz6vvDsk&export=download",
       "moods": {
         "happy": "story/c02/pics/villager_happy.jpg"
       }
@@ -24,9 +24,9 @@
       "name": "ဘုရင်",
       "color": "#FFD700",
       "side": "left",
-      "image": "story/c02/pics/king.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1CEzp_LWerTKIdR8ZZDNF4hQGeIPd0IhR&export=download",
       "moods": {
-        "happy": "story/c02/pics/king_happy.jpg",
+        "happy": "https://drive.usercontent.google.com/download?id=1qptTD3vH1YJZD0XqgaojKywP-YwJCbLG&export=download",
         "worried": "story/c02/pics/king_worried.jpg",
         "surprised": "story/c02/pics/king_surprised.jpg"
       }
@@ -36,14 +36,14 @@
       "name": "ဝန်ကြီး",
       "color": "#00BFFF",
       "side": "right",
-      "image": "story/c02/pics/minister.jpg"
+      "image": "https://drive.usercontent.google.com/download?id=1igciLxOr61dn1u-P9JClhZLGAPIrT6yY&export=download"
     }
   ],
   "puzzles": [
     {
       "id": "p2",
-      "title": "ရေတွင်းပုံ (ပြည့်စုံ စမ်းသပ်)",
-      "image": "story/c02/pics/p2.jpg",
+      "title": "ရေတွင်းပုံ",
+      "image": "https://drive.usercontent.google.com/download?id=18rV8s6ENzhFOtv_PJ_62f3o41498IeWQ&export=download",
       "grid": 2
     }
   ],
