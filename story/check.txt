@@ -11,3 +11,14 @@ app နဲ့ JSON ချိတ်မိဖို့ ဒီ ၄ ချက်က�
 2. **ပုံ/video/အသံကို နာမည်တူနဲ့ အစားထိုးရင်** သက်ဆိုင်ရာ version တိုး (`cover_v`၊ `video_v`၊ `bgm_v`၊ `v`)
 3. jigsaw `id` ကို ပုံပြင်ချင်း **မထပ်ပါစေနဲ့** (c01 → `p1`၊ c02 → `p2`)
 4. `reward_jigsaw` က `p2:1` ကနေ `p2:4` လို **grid × grid အတွင်း** ဖြစ်ရမယ် (grid 2 = ၄ ပိုင်း၊ grid 3 = ၉ ပိုင်း)
+
+"scenes": [
+    {
+      "id": "c02_start",
+      "type": "chapter_title",
+      "sound": "story/c02/audio/intro.mp3",
+      "subtitle": "ရူးစေတဲ့ ရေတွင်း (ပြည့်စုံ)",
+      "next_scene": "c02_s01"
+    },
+
+အသံထည့်ချင်ရင်
