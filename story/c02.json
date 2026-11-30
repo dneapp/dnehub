@@ -1,8 +1,5 @@
 {
-  "bgm": "story/audio/forest.mp3",
-  "scenes": [
-    { "id": "s1", "sound": "story/audio/door.mp3", "subtitle": "...", "next_scene": "c02_start" }
-  ],
+
 
 {
   "characters": [
