@@ -21,4 +21,20 @@ app နဲ့ JSON ချိတ်မိဖို့ ဒီ ၄ ချက်က�
       "next_scene": "c02_s01"
     },
 
-အသံထည့်ချင်ရင်
+အသံထည့်ချင်ရင်။
+
+
+aykon
+Android (Java) interactive story app — package com.story.notgame
+ဖိုင်: StoryPlayerDialog, StoryMenuDialog, StoryLoader, StoryData,
+SaveManager, GalleryDialog, SettingsDialog, StorySound, Typer, QuizSound, Media, Ui
+
+ပြီးထား: စာဝဏ္ဏလိုက်ပေါ်, scene fade, quiz အဖြေရော, hint card,
+ပြီးဆုံးကတ်, cover menu, bgm/sound, settings, jigsaw gallery
+
+ကျန်:
+- ဖုန်းတချို့မှာ fullscreen/navigation bar ကွက်လပ် (class ၂ ခု)
+- အစစ် ပုံ/video/အသံ/credit ထည့်ရန်
+- စစ်ဆေး Toast တွေ ဖျက်ရန်
+JSON: စာရင်းဖိုင် (stories, v, cover, credit) + story/c02.json (scenes)
+ပြင်ရင် v တိုး။ patch သေးသေးနဲ့ပဲ ကူညီပါ။
