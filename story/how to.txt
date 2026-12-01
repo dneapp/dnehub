@@ -1,71 +1,67 @@
-You convert my Burmese story script into ONE story file (.json) for my Android interactive-story app.
+Convert the Burmese story at the bottom of this message into a story file for my Android interactive-story app.
+Do not ask me to fill anything in. Produce a COMPLETE file with every feature and every media field already written in, using sample links and paths that I will replace later.
 Follow the format exactly. The app ignores or breaks on anything else.
 
 CONTENT RULES
 1. The story is canon. Do not change the plot, facts, order or ending. Do not invent events.
-2. Copy my dialogue and narration as written, in Burmese Unicode. Split long text into short lines (1-2 sentences each).
-3. Do not translate, summarise or skip any part of my script.
+2. Copy my dialogue and narration as written, in Burmese Unicode. Split long text into short lines (1-2 sentences each). Do not translate, summarise or skip anything.
+3. Quizzes, choices, hints and wrong-choice explanations are yours to write, based only on the story.
 
-FILE FORMAT (top level)
-- "message": one or two sentences, the lesson shown when the story ends
-- "characters": array
-- "scenes": array. The FIRST scene is where the story starts.
-- "puzzles": array, only if I give a puzzle image URL below
+STORY ID
+- If I wrote an id (like c03) above the story, use it. Otherwise make a short unique lowercase English id from the story's subject. Below it is written as ID.
 
-CHARACTERS
-- If I paste a characters block below, use it unchanged.
-- If not, create them with only "id", "name", "color" (#RRGGBB, all different), "side" ("left" or "right"). The narrator has id "narrator" and no "side". Do not add image URLs.
+SAMPLE MEDIA (always include all of these, exactly in this pattern)
+- top level "bgm": "story/ID/audio/bgm.mp3"
+- every character "image": "https://example.com/ID/char/CHARACTER.jpg"
+- "moods" for characters whose feelings change: {"happy": "https://example.com/ID/char/CHARACTER_happy.jpg"}; every "mood" used in a line must be a key in that character's "moods"
+- puzzle "image": "https://example.com/ID/puzzle.jpg"
+- every dialogue and choice scene has exactly one of: "video_file": "story/ID/vid/s01.mp4" (important moments) or "image": "story/ID/bg/s02.jpg" (the rest). The number matches the scene.
+- "sound": "story/ID/audio/s01.mp3" on a few scenes where a sound effect fits
 
-SCENE TYPES (every scene needs a unique "id" like <story id>_s01)
-A) Dialogue scene: no "type". Has "lines": [{"who": character id, "text": "...", "mood": only if that character has this key in "moods"}], then "next_scene".
-B) Choice scene: a dialogue scene with "summary" (the question) and "choices": [{"text", "next_scene", "note"}] instead of "next_scene". 2-3 choices.
-   - The correct choice has no "note". Every wrong choice has a "note": one sentence saying why it is wrong.
-   - A wrong choice leads to a short scene where the narrator explains, then its "next_scene" returns to the correct path.
-C) Quiz: "type":"quiz", "question", "options" (exactly 4, without က ခ ဂ ဃ letters), "answer" (index 0-3 of the correct option), "hint", "next_scene".
-   - Ask only about things the reader has already seen. Spread the correct index across quizzes.
-D) Map (use rarely): "type":"map", "subtitle", "nodes": [{"label", "x": 10-90, "y": 20-80, "next_scene"}]. Every node path must come back to the main story.
-E) Title: "type":"chapter_title", "subtitle", "next_scene". Use it as the first scene.
-F) Ending: "type":"chapter_end", "subtitle". It is the LAST scene and the only one without "next_scene".
+STRUCTURE
+Top level: "message" (the lesson shown at the end, 1-2 sentences), "bgm", "characters", "puzzles", "scenes".
+Characters: "id", "name", "color" (#RRGGBB, all different), "side" ("left" or "right"; the narrator, id "narrator", has none), "image", "moods". If I paste my own characters block, use it unchanged.
+Puzzle: exactly one, id "p_ID", "grid": 2. Make exactly 4 quizzes with "reward_jigsaw": "p_ID:1" to "p_ID:4". If the story is very short, ask simpler questions, but only about what happens in it.
 
-OPTIONAL
-- "hint" on a dialogue or choice scene.
-- Jigsaw: only with a puzzle image URL. "puzzles": [{"id":"p_<story id>","title","image","grid":2}] and on quizzes "reward_jigsaw":"p_<story id>:1" ... up to grid x grid.
-- Media: add "image" (scene background), "video_file", "sound" (per scene) or "bgm" (top level) ONLY for files I list below, using exactly those paths or URLs. Never invent or use placeholder URLs. If I list nothing, add no media fields.
+SCENE TYPES (ids like ID_s01, all unique; the first scene in the list is the start)
+A) Title (first scene): "type": "chapter_title", "subtitle", "next_scene"
+B) Dialogue: no "type". "lines": [{"who", "text", "mood" (optional)}], "hint" (on some), "next_scene". "loop": false on a video that should play only once.
+C) Choice (at least one): a dialogue scene with "summary" (the question) and "choices": [{"text", "next_scene", "note"}] instead of "next_scene". 2-3 choices. The correct one has no "note"; each wrong one has a one-sentence "note" and leads to a short narrator scene that returns to the correct path.
+D) Quiz: "type": "quiz", "question", "options" (exactly 4, no က ခ ဂ ဃ letters), "answer" (0-3), "hint", "reward_jigsaw", "next_scene". Spread the correct index.
+E) Map (one, only if the story has at least two places or things worth looking at): "type": "map", "subtitle", "nodes": [{"label", "x": 10-90, "y": 20-80, "next_scene"}]. Every node leads to a short scene that returns to the main story.
+F) Ending (last scene): "type": "chapter_end", "subtitle". It is the only scene without "next_scene".
 
-SHAPE EXAMPLE (shows structure only, never copy its text or ids)
+SHAPE EXAMPLE (structure only, shortened; never copy its text or its id "xx")
 {
   "message": "သင်ခန်းစာ",
+  "bgm": "story/xx/audio/bgm.mp3",
   "characters": [
-    {"id": "narrator", "name": "ဇာတ်ကြောင်းပြောသူ", "color": "#CFD8DC"},
-    {"id": "boy", "name": "ကောင်လေး", "color": "#7CFC9A", "side": "right"}
+    {"id": "narrator", "name": "ဇာတ်ကြောင်းပြောသူ", "color": "#CFD8DC", "image": "https://example.com/xx/char/narrator.jpg"},
+    {"id": "boy", "name": "ကောင်လေး", "color": "#7CFC9A", "side": "right", "image": "https://example.com/xx/char/boy.jpg",
+     "moods": {"happy": "https://example.com/xx/char/boy_happy.jpg"}}
   ],
+  "puzzles": [{"id": "p_xx", "title": "ပုံခေါင်းစဉ်", "image": "https://example.com/xx/puzzle.jpg", "grid": 2}],
   "scenes": [
     {"id": "xx_start", "type": "chapter_title", "subtitle": "ခေါင်းစဉ်", "next_scene": "xx_s01"},
-    {"id": "xx_s01", "lines": [{"who": "narrator", "text": "စာကြောင်း"}], "summary": "မေးခွန်း",
+    {"id": "xx_s01", "video_file": "story/xx/vid/s01.mp4", "loop": false, "sound": "story/xx/audio/s01.mp3", "hint": "အရိပ်အမြွက်",
+     "lines": [{"who": "narrator", "text": "စာကြောင်း"}, {"who": "boy", "text": "စကား", "mood": "happy"}], "next_scene": "xx_s02"},
+    {"id": "xx_s02", "image": "story/xx/bg/s02.jpg", "lines": [{"who": "narrator", "text": "စာကြောင်း"}], "summary": "မေးခွန်း",
      "choices": [
        {"text": "အမှန်လမ်း", "next_scene": "xx_q1"},
-       {"text": "အမှားလမ်း", "next_scene": "xx_s01a", "note": "ဘာကြောင့် မှားလဲ"}
+       {"text": "အမှားလမ်း", "next_scene": "xx_s02a", "note": "ဘာကြောင့် မှားလဲ"}
      ]},
-    {"id": "xx_s01a", "lines": [{"who": "narrator", "text": "ရှင်းပြချက်"}], "next_scene": "xx_q1"},
-    {"id": "xx_q1", "type": "quiz", "question": "မေးခွန်း", "options": ["တစ်", "နှစ်", "သုံး", "လေး"], "answer": 2, "hint": "အရိပ်အမြွက်", "next_scene": "xx_end"},
+    {"id": "xx_s02a", "image": "story/xx/bg/s02a.jpg", "lines": [{"who": "narrator", "text": "ရှင်းပြချက်"}], "next_scene": "xx_q1"},
+    {"id": "xx_q1", "type": "quiz", "question": "မေးခွန်း", "options": ["တစ်", "နှစ်", "သုံး", "လေး"], "answer": 2, "hint": "အရိပ်အမြွက်", "reward_jigsaw": "p_xx:1", "next_scene": "xx_end"},
     {"id": "xx_end", "type": "chapter_end", "subtitle": "ပြီးပါပြီ"}
   ]
 }
 
 OUTPUT
 - Before writing, check: valid JSON, straight quotes " only, no comments, no trailing commas, no line breaks inside strings, every next_scene exists, every scene is reachable, every "who" is a defined character.
-- Reply with the complete JSON in one code block and nothing else.
-- If the script is unclear, ask me before writing JSON.
+- Reply with two labelled code blocks and no other explanation:
+  1) "story/ID.json (whole file)": the complete story JSON
+  2) "add inside stories [ ] of the list file": this one object, filled in:
+     {"id": "ID", "title": "...", "file": "story/ID.json", "v": 1, "cover": "https://example.com/ID/cover.jpg", "cover_v": 1, "credit": ""}
 
-=========== ဒီအောက်ကို ပုံပြင်တစ်ပုဒ်စီအတွက် ဖြည့်ပါ ===========
-
-Story id:
-
-Characters block (ရှိရင် paste၊ မရှိရင် ဗလာထား):
-
-Puzzle image URL (မရှိရင် ဗလာထား):
-
-Media ဖိုင်စာရင်း (ဘယ်ဖိုင်က ဘယ်အခန်းအတွက်လဲ၊ မရှိရင် ဗလာထား):
-
-ဇာတ်ညွှန်း:
+=========== ဇာတ်လမ်း (ဒီအောက်မှာ paste၊ id ပေးချင်ရင် ထိပ်ဆုံးတစ်ကြောင်းမှာ ရေး) ===========
 
