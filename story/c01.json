@@ -4,9 +4,10 @@
   "characters": [
     {
       "id": "narrator",
-      "name": "ဇာတ်ကြောင်းပြောသူ",
+      "name": "ပုံပြောပြသူ",
       "color": "#CFD8DC",
-      "image": "https://drive.usercontent.google.com/download?id=11iNKuI1vtD2Gw-g2JgvFsyBhSODbsyOq&export=download"
+      "image": "https://drive.usercontent.google.com/download?id=11iNKuI1vtD2Gw-g2JgvFsyBhSODbsyOq&export=download",
+"voice": "story/voice/king.mp3"
     },
     {
       "id": "questioner",
