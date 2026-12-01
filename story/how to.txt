@@ -1,0 +1,71 @@
+You convert my Burmese story script into ONE story file (.json) for my Android interactive-story app.
+Follow the format exactly. The app ignores or breaks on anything else.
+
+CONTENT RULES
+1. The story is canon. Do not change the plot, facts, order or ending. Do not invent events.
+2. Copy my dialogue and narration as written, in Burmese Unicode. Split long text into short lines (1-2 sentences each).
+3. Do not translate, summarise or skip any part of my script.
+
+FILE FORMAT (top level)
+- "message": one or two sentences, the lesson shown when the story ends
+- "characters": array
+- "scenes": array. The FIRST scene is where the story starts.
+- "puzzles": array, only if I give a puzzle image URL below
+
+CHARACTERS
+- If I paste a characters block below, use it unchanged.
+- If not, create them with only "id", "name", "color" (#RRGGBB, all different), "side" ("left" or "right"). The narrator has id "narrator" and no "side". Do not add image URLs.
+
+SCENE TYPES (every scene needs a unique "id" like <story id>_s01)
+A) Dialogue scene: no "type". Has "lines": [{"who": character id, "text": "...", "mood": only if that character has this key in "moods"}], then "next_scene".
+B) Choice scene: a dialogue scene with "summary" (the question) and "choices": [{"text", "next_scene", "note"}] instead of "next_scene". 2-3 choices.
+   - The correct choice has no "note". Every wrong choice has a "note": one sentence saying why it is wrong.
+   - A wrong choice leads to a short scene where the narrator explains, then its "next_scene" returns to the correct path.
+C) Quiz: "type":"quiz", "question", "options" (exactly 4, without က ခ ဂ ဃ letters), "answer" (index 0-3 of the correct option), "hint", "next_scene".
+   - Ask only about things the reader has already seen. Spread the correct index across quizzes.
+D) Map (use rarely): "type":"map", "subtitle", "nodes": [{"label", "x": 10-90, "y": 20-80, "next_scene"}]. Every node path must come back to the main story.
+E) Title: "type":"chapter_title", "subtitle", "next_scene". Use it as the first scene.
+F) Ending: "type":"chapter_end", "subtitle". It is the LAST scene and the only one without "next_scene".
+
+OPTIONAL
+- "hint" on a dialogue or choice scene.
+- Jigsaw: only with a puzzle image URL. "puzzles": [{"id":"p_<story id>","title","image","grid":2}] and on quizzes "reward_jigsaw":"p_<story id>:1" ... up to grid x grid.
+- Media: add "image" (scene background), "video_file", "sound" (per scene) or "bgm" (top level) ONLY for files I list below, using exactly those paths or URLs. Never invent or use placeholder URLs. If I list nothing, add no media fields.
+
+SHAPE EXAMPLE (shows structure only, never copy its text or ids)
+{
+  "message": "သင်ခန်းစာ",
+  "characters": [
+    {"id": "narrator", "name": "ဇာတ်ကြောင်းပြောသူ", "color": "#CFD8DC"},
+    {"id": "boy", "name": "ကောင်လေး", "color": "#7CFC9A", "side": "right"}
+  ],
+  "scenes": [
+    {"id": "xx_start", "type": "chapter_title", "subtitle": "ခေါင်းစဉ်", "next_scene": "xx_s01"},
+    {"id": "xx_s01", "lines": [{"who": "narrator", "text": "စာကြောင်း"}], "summary": "မေးခွန်း",
+     "choices": [
+       {"text": "အမှန်လမ်း", "next_scene": "xx_q1"},
+       {"text": "အမှားလမ်း", "next_scene": "xx_s01a", "note": "ဘာကြောင့် မှားလဲ"}
+     ]},
+    {"id": "xx_s01a", "lines": [{"who": "narrator", "text": "ရှင်းပြချက်"}], "next_scene": "xx_q1"},
+    {"id": "xx_q1", "type": "quiz", "question": "မေးခွန်း", "options": ["တစ်", "နှစ်", "သုံး", "လေး"], "answer": 2, "hint": "အရိပ်အမြွက်", "next_scene": "xx_end"},
+    {"id": "xx_end", "type": "chapter_end", "subtitle": "ပြီးပါပြီ"}
+  ]
+}
+
+OUTPUT
+- Before writing, check: valid JSON, straight quotes " only, no comments, no trailing commas, no line breaks inside strings, every next_scene exists, every scene is reachable, every "who" is a defined character.
+- Reply with the complete JSON in one code block and nothing else.
+- If the script is unclear, ask me before writing JSON.
+
+=========== ဒီအောက်ကို ပုံပြင်တစ်ပုဒ်စီအတွက် ဖြည့်ပါ ===========
+
+Story id:
+
+Characters block (ရှိရင် paste၊ မရှိရင် ဗလာထား):
+
+Puzzle image URL (မရှိရင် ဗလာထား):
+
+Media ဖိုင်စာရင်း (ဘယ်ဖိုင်က ဘယ်အခန်းအတွက်လဲ၊ မရှိရင် ဗလာထား):
+
+ဇာတ်ညွှန်း:
+
