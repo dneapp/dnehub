@@ -5,12 +5,13 @@
   "stories": [
     {
       "id": "c01",
-      "title": "ရူးစေတဲ့ ရေတွင်း",
+      "title": "စမ်းသပ်",
       "file": "story/c01.json",
       "v": 1,
       "enc": false,
       "cover": "https://drive.usercontent.google.com/download?id=1QdrG7sv1tQC0SqlB6E6v5NBex3a38l-F&export=download",
-      "cover_v": 1
+      "cover_v": 1,
+"credit": "ဇာတ်လမ်း - (နာမည်)\nပုံ - (ရင်းမြစ်)\nတေး - (ရင်းမြစ်)"
     },
     {
       "id": "c02",
