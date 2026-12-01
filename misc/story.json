@@ -24,14 +24,56 @@
     },
 {
       "id": "c03",
-      "title": "ငြိမ်းချမ်းခြင်း အယ်လ်ဂိုရီသမ်",
+      "title": "ငြိမ်းချမ်းခြင်း (၁)",
       "file": "story/c03.json",
       "v": 1,
       "enc": false,
       "cover": "https://drive.usercontent.google.com/download?id=1QdrG7sv1tQC0SqlB6E6v5NBex3a38l-F&export=download",
       "cover_v": 1,
       "credit": "ဇာတ်လမ်း - (နာမည်)\nပုံ - (ရင်းမြစ်)\nတေး - (ရင်းမြစ်)"
+    },
+{
+      "id": "c04",
+      "title": "ငြိမ်းချမ်းခြင်း (၂)",
+      "file": "story/c04.json",
+      "v": 1,
+      "enc": false,
+      "cover": "https://drive.usercontent.google.com/download?id=1QdrG7sv1tQC0SqlB6E6v5NBex3a38l-F&export=download",
+      "cover_v": 1,
+      "credit": "ဇာတ်လမ်း - (နာမည်)\nပုံ - (ရင်းမြစ်)\nတေး - (ရင်းမြစ်)"
+    },
+    {
+      "id": "c05",
+      "title": "ငြိမ်းချမ်းခြင်း (၃)",
+      "file": "story/c05.json",
+      "v": 1,
+      "enc": false,
+      "cover": "https://drive.usercontent.google.com/download?id=1QdrG7sv1tQC0SqlB6E6v5NBex3a38l-F&export=download",
+      "cover_v": 1,
+      "credit": "ဇာတ်လမ်း - (နာမည်)\nပုံ - (ရင်းမြစ်)\nတေး - (ရင်းမြစ်)"
+    },
+    {
+      "id": "c06",
+      "title": "ငြိမ်းချမ်းခြင်း (၄)",
+      "file": "story/c06.json",
+      "v": 1,
+      "enc": false,
+      "cover": "https://drive.usercontent.google.com/download?id=1QdrG7sv1tQC0SqlB6E6v5NBex3a38l-F&export=download",
+      "cover_v": 1,
+      "credit": "ဇာတ်လမ်း - (နာမည်)\nပုံ - (ရင်းမြစ်)\nတေး - (ရင်းမြစ်)"
+    },
+    {
+      "id": "c07",
+      "title": "ငြိမ်းချမ်းခြင်း အဆုံး",
+      "file": "story/c07.json",
+      "v": 1,
+      "enc": false,
+      "cover": "https://drive.usercontent.google.com/download?id=1QdrG7sv1tQC0SqlB6E6v5NBex3a38l-F&export=download",
+      "cover_v": 1,
+      "credit": "ဇာတ်လမ်း - (နာမည်)\nပုံ - (ရင်းမြစ်)\nတေး - (ရင်းမြစ်)"
     }
+
+
   ]
 
 }
