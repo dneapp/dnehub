@@ -73,6 +73,8 @@ Example of one entry:
   cute chibi albert einstein with tears welling up in his eyes, holding a small stylized atom bomb toy, looking sad but cute, emotional close-up, cartoon illustration, transparent background, --ar 1:1
 
 OUTPUT
+- Order: write the complete JSON first and close its code block. Only after that write the other two blocks.
+- Never mix them. Art prompts, titles, notes and --ar must never appear inside the JSON, and no extra keys may be added for them.
 - Before writing, check: valid JSON, straight quotes " only, no comments, no trailing commas, no line breaks inside strings, every next_scene exists, every scene is reachable, every "who" is a defined character.
 - Reply with three labelled code blocks and no other explanation:
   1) "story/ID.json (whole file)": the complete story JSON
