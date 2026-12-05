@@ -1,5 +1,9 @@
 {
 
+  "mmspell_file": [
+    { "id": "mm_words", "url": "https://...ဒေါင်းလို့ရတဲ့ လင့်ခ်...", "v": 1, "enc": false, "lock": false }
+  ],
+
 "story": { "file": "misc/story.json", "v": 5, "encrypted": false },
 
 "calendar": [
