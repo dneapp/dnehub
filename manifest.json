@@ -1,7 +1,7 @@
 {
 
 "tarot": [
-  { "id": "tarot_deck", "file":"misc/tarot.json", "encrypted": false, "locked": true, "v": 1 }
+  { "id": "tarot_deck", "file":"misc/tarot.json", "encrypted": false, "locked": true, "v": 2 }
 ],
 
   "mmspell_file": [
