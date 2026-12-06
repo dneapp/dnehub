@@ -10,7 +10,7 @@
   { "id": "holidays", "file": "misc/holidays.json", "title": "ပိတ်ရက်", "encrypted": false, "locked": false, "v": 2 }
 ],
 
-"help": [ {"id": "help", "file": "misc/help.json", "encrypted": false, "locked": false, "v": 1}
+"help": [ {"id": "help", "file": "misc/help.json", "encrypted": false, "locked": false, "v": 2}
 ],
 
 "player": [
