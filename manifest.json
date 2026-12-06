@@ -1,10 +1,11 @@
 {
 
-"tarot": [ {"id": "tarot", "file": "misc/tarot.json", "encrypted": false, "locked": false, "v": 1}
+"tarot": [
+  { "id": "tarot_deck", "file":"misc/tarot.json", "encrypted": false, "locked": false, "v": 1 }
 ],
 
   "mmspell_file": [
-    { "id": "mm_words", "url": "https://drive.usercontent.google.com/download?id=1soVaxPPZbxZByYx1D4pJ_qwkukqi-cVp&export=download", "v": 1, "enc": false, "lock": false }
+    { "id": "mm_words", "url": "https://drive.usercontent.google.com/download?id=1soVaxPPZbxZByYx1D4pJ_qwkukqi-cVp&export=download", "v": 1, "enc": false, "locked": false }
   ],
 
 "story": { "file": "misc/story.json", "v": 5, "encrypted": false },
