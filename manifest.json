@@ -8,7 +8,7 @@
     { "id": "mm_words", "url": "https://drive.usercontent.google.com/download?id=1soVaxPPZbxZByYx1D4pJ_qwkukqi-cVp&export=download", "v": 1, "enc": false, "locked": false }
   ],
 
-"story": { "file": "misc/story.json", "v": 5, "encrypted": false },
+"story": { "file": "misc/story.json", "v": 5, "encrypted": false, "locked": true },
 
 "calendar": [
   { "id": "holidays", "file": "misc/holidays.json", "title": "ပိတ်ရက်", "encrypted": false, "locked": false, "v": 2 }
