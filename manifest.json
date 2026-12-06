@@ -1,11 +1,11 @@
 {
 
 "tarot": [
-  { "id": "tarot_major", "file": "misc/major.json", "encrypted": false, "locked": true, "v": 1 },
-  { "id": "tarot_wands", "file": "misc/wands.json", "encrypted": false, "locked": true, "v": 1 },
-  { "id": "tarot_cups", "file": "misc/cups.json", "encrypted": false, "locked": true, "v": 1 },
-  { "id": "tarot_swords", "file": "misc/swords.json", "encrypted": false, "locked": true, "v": 1 },
-  { "id": "tarot_pentacles", "file": "misc/pentacles.json", "encrypted": false, "locked": true, "v": 1 }
+  { "id": "tarot_major", "file": "misc/tarot_major.json", "encrypted": false, "locked": true, "v": 1 },
+  { "id": "tarot_wands", "file": "misc/tarot_wands.json", "encrypted": false, "locked": true, "v": 1 },
+  { "id": "tarot_cups", "file": "misc/tarot_cups.json", "encrypted": false, "locked": true, "v": 1 },
+  { "id": "tarot_swords", "file": "misc/tarot_swords.json", "encrypted": false, "locked": true, "v": 1 },
+  { "id": "tarot_pentacles", "file": "misc/tarot_pentacles.json", "encrypted": false, "locked": true, "v": 1 }
 ],
 
   "mmspell_file": [
