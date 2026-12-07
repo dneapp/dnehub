@@ -6,7 +6,7 @@
   { "id": "tarot_cups", "file": "misc/tarot_cups.json", "encrypted": false, "locked": true, "v": 1 },
   { "id": "tarot_swords", "file": "misc/tarot_swords.json", "encrypted": false, "locked": true, "v": 1 },
   { "id": "tarot_pentacles", "file": "misc/tarot_pentacles.json", "encrypted": false, "locked": true, "v": 1 },
-{"id":"tarot_combos","file":"misc/tarot_combos.json", "encrypted": false, "locked": true, "v": 2 }
+{"id":"tarot_combos","file":"misc/tarot_combos.json", "encrypted": false, "locked": true, "v": 1 }
 ],
 
   "mmspell_file": [
