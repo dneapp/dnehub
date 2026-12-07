@@ -9,7 +9,7 @@
 ],
 
   "mmspell_file": [
-    { "id": "mm_words", "url": "https://drive.usercontent.google.com/download?id=1soVaxPPZbxZByYx1D4pJ_qwkukqi-cVp&export=download", "v": 1, "enc": false, "locked": false }
+    { "id": "mm_words", "url": "https://drive.usercontent.google.com/download?id=1n56Vi6jSzH8kAMs4EwMoicGUrDSnPyel&export=download", "v": 2, "enc": false, "locked": false }
   ],
 
 "story": { "file": "misc/story.json", "v": 5, "encrypted": false, "locked": true },
