@@ -1,7 +1,7 @@
 {
 
 "tarot": [
-  { "id": "tarot_major", "file": "misc/tarot_major.json", "encrypted": false, "locked": true, "v": 2 },
+  { "id": "tarot_major", "file": "misc/tarot_major.json", "encrypted": false, "locked": true, "v": 1 },
   { "id": "tarot_wands", "file": "misc/tarot_wands.json", "encrypted": false, "locked": true, "v": 2 },
   { "id": "tarot_cups", "file": "misc/tarot_cups.json", "encrypted": false, "locked": true, "v": 2 },
   { "id": "tarot_swords", "file": "misc/tarot_swords.json", "encrypted": false, "locked": true, "v": 2 },
