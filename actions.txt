@@ -1,3 +1,24 @@
 "action_target": "rthree"      // Options dialog ဖွင့်
 "action_target": "rthree:2"    // ဒုတိယရွေးစရာ ("နှစ်") ကို တန်းလုပ် (TwoDialog.show)
 "action_target": "rthree:long" // long-click
+
+
+{ "id": "b1", "image": "...", "title": "...",
+  "action_type": "...", "action_target": "..." }
+
+"action_type": "web", "action_target": "https://example.com"
+
+"action_type": "tab", "action_target": "<tab နာမည်>"
+
+"action_type": "act", "action_target": "rthree"
+
+{ "id": "b2", "image": "...", "title": "ဒုတိယရွေးစရာ",
+  "action_type": "act", "action_target": "rthree:2" }
+
+မှတ်ထားရန်
+
+• :2 လို နံပါတ်ကို Options dialog သုံးတဲ့ row (rone၊ rthree) မှာပဲ သုံးပါ။ နံပါတ်က .add(...) စီထားတဲ့ အစီအစဉ်အတိုင်း ၁ ကစပါတယ်၊ ဒါကြောင့် ရွေးစရာ နေရာလဲရင် manifest ကိုပါ ပြင်ရပါမယ်။
+• rtwo၊ rfour၊ rfive မှာ :2 ထည့်ရင် ရိုးရိုး click အတိုင်းပဲ ဖြစ်ပါမယ်။
+• rthree:2 လို တန်းခေါ်ရင် "ရှေ့ဆက်" အတည်ပြုတဲ့ အဆင့် မပါပါဘူး။ ရွေးစရာထဲက keyFor စစ်ချက်ကတော့ ပါပြီးသားပါ။
+• rthree:5 လို အပြင်ဘက်နံပါတ်၊ မရှိတဲ့ row နာမည်ဆိုရင် ဘာမှမလုပ်ပါဘူး။
+• "act" ထည့်ထားတဲ့ banner ကို app အဟောင်းတွေက openUrl("rthree") အဖြစ် ခေါ်သွားပါလိမ့်မယ်။ User တွေ update လုပ်ပြီးမှ manifest မှာ သုံးပါ။
