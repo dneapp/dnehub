@@ -1,0 +1,3 @@
+"action_target": "rthree"      // Options dialog ဖွင့်
+"action_target": "rthree:2"    // ဒုတိယရွေးစရာ ("နှစ်") ကို တန်းလုပ် (TwoDialog.show)
+"action_target": "rthree:long" // long-click
