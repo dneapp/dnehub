@@ -63,7 +63,12 @@
 
 "screenshot_block": false,
 
-"update": { "version": 5, "name": "4.1", "url": "update/update.apk", "notes": "စာပြင်ထားတယ်", "notes_en": "Text fixes", "cancel": false },
+"update": {
+  "version": 5, "name": "3.6", "url": "apk/update.apk",
+  "notes": "စာပြင်ထားတယ်", "notes_en": "Text fixes",
+  "enabled": true, "cancel": true, "min_version": 4,
+  "size": "10 MB", "sha256": "", "web_url": ""
+},
 
 "guide": { "mm": "docs/hypno_mm.md", "en": "docs/hypno_en.md" },
 
