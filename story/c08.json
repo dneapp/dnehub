@@ -1,278 +1,290 @@
 {
-  "message": "လူ့အဖွဲ့အစည်းနဲ့ ပတ်ဝန်းကျင်ရဲ့ မျှော်လင့်ချက်တွေအတိုင်း အတ္တနဲ့ ရည်မှန်းချက်တွေကို မောင်းနှင်နေမယ့်အစား မူလသန့်စင်တဲ့ ရိုးစင်းမှုနဲ့ ကိုယ်ပိုင်စစ်မှန်မှုကို ပြန်လည်ရှာဖွေတတ်ရပါတယ်။",
-  "bgm": "story/ego/audio/bgm.mp3",
+  "message": "လူတိုင်းဟာ မွေးကတည်းက ရှင်းသန့်တဲ့ သင်ပုန်းတစ်ချပ်လို ရိုးစင်းသန့်စင်ပါတယ်။ ပြင်ပက ချမှတ်ပေးတဲ့ အတ္တနဲ့ ရည်မှန်းချက်တွေထက် ကိုယ့်ရဲ့ ပင်ကိုယ်သန့်စင်မှုကို သိမြင်ဖို့ကသာ တကယ့်လက်တွေ့ပါ။",
+  "bgm": "story/slate/audio/bgm.mp3",
   "characters": [
     {
       "id": "narrator",
       "name": "ဇာတ်ကြောင်းပြောသူ",
       "color": "#CFD8DC",
-      "image": "https://example.com/ego/char/narrator.png",
-      "voice": "story/ego/voice/narrator.mp3",
+      "image": "https://example.com/slate/char/narrator.png",
+      "voice": "story/slate/voice/narrator.mp3"
+    },
+    {
+      "id": "child",
+      "name": "ကလေးငယ်",
+      "color": "#7CFC9A",
+      "side": "right",
+      "image": "https://example.com/slate/char/child.png",
+      "voice": "story/slate/voice/child.mp3",
       "moods": {
-        "teasing": "https://example.com/ego/char/narrator_teasing.png"
+        "sad": "https://example.com/slate/char/child_sad.png",
+        "thinking": "https://example.com/slate/char/child_thinking.png"
       }
     },
     {
-      "id": "psychologist",
+      "id": "psych",
       "name": "စိတ်ပညာရှင်",
-      "color": "#81C784",
+      "color": "#FFD54F",
       "side": "left",
-      "image": "https://example.com/ego/char/psychologist.png",
-      "voice": "story/ego/voice/psychologist.mp3"
+      "image": "https://example.com/slate/char/psych.png",
+      "voice": "story/slate/voice/psych.mp3",
+      "moods": {
+        "proud": "https://example.com/slate/char/psych_proud.png"
+      }
     },
     {
       "id": "parent",
       "name": "မိဘ",
-      "color": "#FFB74D",
-      "side": "right",
-      "image": "https://example.com/ego/char/parent.png",
-      "voice": "story/ego/voice/parent.mp3",
+      "color": "#FF8A65",
+      "side": "left",
+      "image": "https://example.com/slate/char/parent.png",
+      "voice": "story/slate/voice/parent.mp3",
       "moods": {
-        "happy": "https://example.com/ego/char/parent_happy.png"
+        "strict": "https://example.com/slate/char/parent_strict.png"
       }
     },
     {
-      "id": "mentor",
+      "id": "leader",
       "name": "ဆရာနှင့်ခေါင်းဆောင်",
-      "color": "#64B5F6",
+      "color": "#81D4FA",
       "side": "left",
-      "image": "https://example.com/ego/char/mentor.png",
-      "voice": "story/ego/voice/mentor.mp3"
+      "image": "https://example.com/slate/char/leader.png",
+      "voice": "story/slate/voice/leader.mp3",
+      "moods": {
+        "pointing": "https://example.com/slate/char/leader_pointing.png"
+      }
     }
   ],
   "puzzles": [
     {
-      "id": "p_ego",
-      "title": "သင်ပုန်းနှင့် အတ္တလမ်း",
-      "image": "https://example.com/ego/puzzle.jpg",
+      "id": "p_slate",
+      "title": "ရှင်းသန့်တဲ့ သင်ပုန်း",
+      "image": "https://example.com/slate/puzzle.jpg",
       "grid": 2
     }
   ],
   "scenes": [
     {
-      "id": "ego_s01",
+      "id": "slate_start",
       "type": "chapter_title",
-      "subtitle": "အတ္တနှင့် သန့်စင်သော သင်ပုန်း",
-      "next_scene": "ego_s02"
+      "subtitle": "ရှင်းသန့်တဲ့ သင်ပုန်းပေါ်က စာလုံးများ",
+      "next_scene": "slate_s01"
     },
     {
-      "id": "ego_s02",
-      "image": "story/ego/bg/study.jpg",
-      "sound": "story/ego/audio/s01.mp3",
+      "id": "slate_s01",
+      "image": "story/slate/bg/clinic.jpg",
+      "sound": "story/slate/audio/s01.mp3",
+      "hint": "အတ္တစိတ်ကို ဘယ်သူတွေက အားပေးနေလဲ ကြည့်ရအောင်။",
       "lines": [
-        {
-          "who": "narrator",
-          "text": "စိတ်ပညာ ဘာသာရပ်ရဲ့ ဦးတည်ချက်ဟာ အတ္တစိတ်ကို ပိုပြီးအားကောင်း မောင်းသန် ဖြစ်အောင် လုပ်ပေးတာမျိုးပဲ ဖြစ်တယ်။"
-        },
-        {
-          "who": "psychologist",
-          "text": "ခပ်ကြောင်ကြောင် စိတ်ပညာရှင် ဆိုသူတွေကလည်း လူဆိုတာ ခွန်အားကောင်းတဲ့ အတ္တရှိဖို့ လိုအပ်တယ်လို့ ပြောနေ ပြန်ပါတယ်။"
-        }
+        {"who": "narrator", "text": "စိတ်ပညာဘာသာရပ်ရဲ့ ဦးတည်ချက်ကို မြင်ဖူးလား။ အတ္တစိတ်ကို ပိုပြီး အားကောင်းမောင်းသန် ဖြစ်အောင် လုပ်ပေးနေတာတဲ့။"},
+        {"who": "psych", "text": "ဟုတ်တယ်! လူဆိုတာ ခွန်အားကောင်းတဲ့ အတ္တရှိဖို့ လိုအပ်တယ်။", "mood": "proud"},
+        {"who": "narrator", "text": "ခပ်ကြောင်ကြောင် စိတ်ပညာရှင် ဆိုသူတွေကလည်း အဲဒီလိုပဲ တွင်တွင်ပြောနေပြန်ရော။"}
       ],
-      "next_scene": "ego_s03"
+      "next_scene": "slate_s02"
     },
     {
-      "id": "ego_s03",
-      "image": "story/ego/bg/home.jpg",
+      "id": "slate_s02",
+      "image": "story/slate/bg/school.jpg",
+      "sound": "story/slate/audio/s02.mp3",
       "lines": [
-        {
-          "who": "narrator",
-          "text": "ဒါကြောင့် ခင်ဗျားရဲ့ သင်ကြားမှု ပညာရေး တစ်စုံလုံးဟာ ဆုပေး၊ ဒဏ်ပေးပုံစံနဲ့ ခင်ဗျားကို လောဘရဲ့ လုပ်ထုံး လုပ်နည်းတွေ ချမှတ် ပေးလိုက်တယ်။ ခင်ဗျားရဲ့ လားရာကို တာစူပေးလိုက်တယ်။"
-        },
-        {
-          "who": "parent",
-          "text": "မိဘတွေက ခင်ဗျားအပေါ် မျှော်လင့်ချက် ထားပြီ ဆိုကတည်းက စွမ်းဆောင်ဖို့ ခက်နေပြီ။ သူတို့အထင်က သူတို့ရဲ့ သားကို အလက်ဇန္ဒား ဘုရင်ကြီးလို သူတို့ရဲ့ သမီးကျတော့ အီဂျစ် အချစ်နတ်သမီး ဘဝကူးပြီး ဝင်စားလာသလို ထင်ကြတာမျိုးပဲ။",
-          "mood": "happy"
-        },
-        {
-          "who": "narrator",
-          "text": "ကိုယ့်ကိုယ်ကိုယ် နတ်သမီးလို့ ထင်နေရင်တောင် ဟိုဘက်မှာ မျှော်လင့်ချက်တွေက တန်းစီနေပြီနော်။",
-          "mood": "teasing"
-        }
+        {"who": "narrator", "text": "ဒါကြောင့် ခင်ဗျားရဲ့ ပညာရေးတစ်စုံလုံးက ဆုပေး၊ ဒဏ်ပေးပုံစံနဲ့ စတင်လာတယ်။"},
+        {"who": "child", "text": "ဆုရရင် ပြုံးရပြီး အပြစ်ပေးခံရမှာ ကြောက်နေရတာပေါ့နော်။", "mood": "thinking"},
+        {"who": "narrator", "text": "အဲဒီနည်းနဲ့ပဲ ခင်ဗျားကို လောဘရဲ့ လုပ်ထုံးလုပ်နည်းတွေ ချမှတ်ပြီး လားရာကို တာစူပေးလိုက်တာပဲ။"}
       ],
-      "hint": "သမီးကို ဘယ်သူနဲ့ တူတယ်ထင်လဲ 😄",
-      "next_scene": "ego_q1"
+      "next_scene": "slate_s03"
     },
     {
-      "id": "ego_q1",
+      "id": "slate_s03",
+      "image": "story/slate/bg/school.jpg",
+      "lines": [
+        {"who": "psych", "text": "ဆုလေးမြှောက်ပြလိုက်၊ ဒဏ်လေးပေးလိုက်နဲ့ လူတွေက သိပ်နာခံတတ်တာပဲ။", "mood": "proud"},
+        {"who": "narrator", "text": "ကဲ... ဒီလောဘလမ်းစဉ်ကြီး ဘယ်က စလာသလဲ မှတ်မိသေးရဲ့လား။"}
+      ],
+      "next_scene": "slate_q1"
+    },
+    {
+      "id": "slate_q1",
       "type": "quiz",
-      "question": "မိဘတွေက သမီးကို ဘယ်လိုထင်ကြသလဲ",
-      "options": [
-        "အီဂျစ်အချစ်နတ်သမီး",
-        "အလက်ဇန္ဒားဘုရင်",
-        "ပညာရှိအမတ်ကြီး",
-        "မျက်လှည့်ဆရာ"
-      ],
-      "answer": 0,
-      "hint": "သမီးကို ဘယ်သူနဲ့ တူတယ်ထင်လဲ 😄",
-      "reward_jigsaw": "p_ego:1",
-      "next_scene": "ego_s04"
+      "question": "ပညာရေးက ဘာနဲ့ လောဘလမ်း ခင်းပေးလဲ။",
+      "options": ["မေတ္တာနဲ့ ဂရုဏာ", "ဆုပေး ဒဏ်ပေးစနစ်", "စာမေးပွဲနဲ့ အမှတ်", "အကြံဉာဏ်နဲ့ စာအုပ်"],
+      "answer": 1,
+      "hint": "မုန့်ပေးလိုက် ကြိမ်တို့လိုက်ပေါ့။",
+      "reward_jigsaw": "p_slate:1",
+      "next_scene": "slate_s04"
     },
     {
-      "id": "ego_s04",
-      "image": "story/ego/bg/home.jpg",
+      "id": "slate_s04",
+      "image": "story/slate/bg/home.jpg",
       "lines": [
-        {
-          "who": "narrator",
-          "text": "စပြီ ဆိုကတည်းက မိဘလုပ်သူဟာ သားသမီးကို ချုပ်ကိုင် ထားခဲ့တယ်။ ခင်ဗျားရဲ့ ကိုယ်ပိုင်စွမ်းရည်ကို သက်သေ ပြနိုင်တာက လွဲလို့ပေါ့။ အခြားမဟုတ်ရင်တော့ ခင်ဗျားအတွက် နေရာရှိမှာ မဟုတ်ဘူး။"
-        },
-        {
-          "who": "narrator",
-          "text": "ရိုးသားတဲ့လူကိုတော့ ဦးနှောက်နည်းတဲ့ လူနုံလူအ လို့ သတ်မှတ်ကြတယ်။ အခုအချိန် အထိတော့ ရိုးစင်းတဲ့ လူတစ်ယောက် ဖြစ်ဖို့ဆိုတာ ဘယ်တုန်းကမှ လူ့အနွယ်၊ လူ့အဖွဲ့အစည်းရဲ့ ရည်မှန်းချက်တော့ ဖြစ်မလာသေးပါဘူး။"
-        },
-        {
-          "who": "narrator",
-          "text": "ပြီးတော့ ခင်ဗျားကိုယ်တိုင်လည်း ရည်မှန်းချက် မထားနိုင်ဘူး။ ခင်ဗျားက ရိုးစင်းတဲ့ လူတစ်ယောက် လုပ်မယ့်လို့ ပြောတယ်။"
-        }
+        {"who": "narrator", "text": "မိဘတွေက ခင်ဗျားအပေါ် မျှော်လင့်ချက် ထားပြီဆိုကတည်းက စွမ်းဆောင်ဖို့ ခက်နေပြီ။"},
+        {"who": "parent", "text": "ငါ့သားကတော့ အလက်ဇန္ဒား ဘုရင်ကြီးလိုပဲ ဖြစ်ရမယ်!", "mood": "strict"},
+        {"who": "parent", "text": "ငါ့သမီးကျတော့ အီဂျစ် အချစ်နတ်သမီး ဘဝကူးပြီး ဝင်စားလာသလိုပဲကွယ်။"}
       ],
-      "next_scene": "ego_s05"
+      "next_scene": "slate_s05"
     },
     {
-      "id": "ego_s05",
-      "image": "story/ego/bg/classroom.jpg",
-      "sound": "story/ego/audio/s02.mp3",
+      "id": "slate_s05",
+      "image": "story/slate/bg/home.jpg",
+      "hint": "ကိုယ်ပိုင်စွမ်းရည် မပြနိုင်ရင် ဘာဖြစ်သွားမလဲ သတိထားနော်။",
       "lines": [
-        {
-          "who": "narrator",
-          "text": "ဘာကြောင့်လဲ ဆိုတော့ ခင်ဗျားဟာ မွေးကတည်းက သန့်စင်တယ်။ ကလေးသူငယ်တိုင်းဟာ သန့်ရှင်းတယ်။ ဘာနဲ့ တူသလဲဆိုတော့ ရှင်းသန့်တဲ့ သင်ပုန်း တစ်ချပ်လိုပဲ။"
-        },
-        {
-          "who": "narrator",
-          "text": "မိဘတွေက အဲဒီသင်ပုန်းပေါ်မှာ စာလုံးတွေ ရေးချ လိုက်တယ်။ သူသေချာပေါက် ဘယ်လို လူတစ်ယောက် ဖြစ်ရမယ် ဆိုတာမျိုးပေါ့။"
-        },
-        {
-          "who": "narrator",
-          "text": "သင်ပုန်းပေါ်က စာလုံးတွေ များလာပြီဆိုတော့ ဘယ်လိုရွေးမလဲ ကြည့်ရအောင်။"
-        }
+        {"who": "narrator", "text": "စပြီဆိုကတည်းက မိဘလုပ်သူဟာ သားသမီးကို ချုပ်ကိုင်ထားခဲ့တယ်။"},
+        {"who": "parent", "text": "မင်းရဲ့ ကိုယ်ပိုင်စွမ်းရည်ကို သက်သေပြနိုင်မှ ဖြစ်မယ်နော်။", "mood": "strict"},
+        {"who": "child", "text": "သက်သေမပြနိုင်ရင်တော့ ကျွန်တော့်အတွက် နေရာရှိမှာ မဟုတ်တော့ဘူးပေါ့။", "mood": "sad"}
       ],
-      "summary": "သင်ပုန်းပေါ်မှာ ဘာလုပ်မလဲ",
+      "next_scene": "slate_s06"
+    },
+    {
+      "id": "slate_s06",
+      "image": "story/slate/bg/home.jpg",
+      "lines": [
+        {"who": "narrator", "text": "ဒီလောကမှာ ရိုးသားတဲ့လူကိုတော့ ဦးနှောက်နည်းတဲ့ လူနုံလူအလို့ သတ်မှတ်ကြတယ်။"},
+        {"who": "narrator", "text": "ရိုးစင်းတဲ့ လူတစ်ယောက်ဖြစ်ဖို့ဆိုတာ ဘယ်တုန်းကမှ လူ့အဖွဲ့အစည်းရဲ့ ရည်မှန်းချက် မဖြစ်ခဲ့ဘူး။"},
+        {"who": "child", "text": "ဒါပေမဲ့ ကျွန်တော်က ရိုးစင်းတဲ့ လူတစ်ယောက်ပဲ လုပ်ချင်တာပါ။", "mood": "thinking"}
+      ],
+      "next_scene": "slate_c01"
+    },
+    {
+      "id": "slate_c01",
+      "image": "story/slate/bg/home.jpg",
+      "lines": [
+        {"who": "narrator", "text": "ဟေး... နေဦး! ရိုးစင်းတဲ့လူ ဖြစ်ဖို့အတွက် ဘယ်လိုလုပ်မလဲ။"}
+      ],
+      "summary": "ရိုးစင်းတဲ့လူ ဖြစ်ချင်ရင် ဘာလုပ်မလဲ။",
       "choices": [
-        {
-          "text": "သန့်စင်မှုကို သတိရမယ် ✨",
-          "next_scene": "ego_s06"
-        },
-        {
-          "text": "စာလုံးပိုထပ်ရေးမယ် ✍️",
-          "next_scene": "ego_s05a",
-          "note": "သင်ပုန်းပြည့်သွားရင် ကိုယ်ပိုင်စိတ် ပျောက်သွားမယ်နော် 😅"
-        }
+        {"text": "🎯 ရည်မှန်းချက် ထားမယ်", "next_scene": "slate_c01a", "note": "ရိုးစင်းမှုကို ရည်မှန်းချက်ကြီးနဲ့ လိုက်ဖမ်းလို့ မရဘူးလေ။"},
+        {"text": "🌿 မွေးရာပါအတိုင်း နေမယ်", "next_scene": "slate_s07"},
+        {"text": "🏆 စွမ်းရည်ပြိုင်ပွဲ ဝင်မယ်", "next_scene": "slate_c01b", "note": "ပြိုင်ပွဲဝင်နေရင် အတ္တစိတ်ပဲ ထပ်ကြီးလာမှာပေါ့။"}
       ]
     },
     {
-      "id": "ego_s05a",
-      "image": "story/ego/bg/classroom.jpg",
+      "id": "slate_c01a",
+      "image": "story/slate/bg/home.jpg",
       "lines": [
-        {
-          "who": "narrator",
-          "text": "အများမျှော်လင့်ချက်တွေ ထပ်ရေးနေရင် မူလသန့်စင်တဲ့ သင်ပုန်းကို ရှာတွေ့ဖို့ ခက်သွားမယ်နော်။"
-        }
+        {"who": "narrator", "text": "ဟားဟား... ခင်ဗျားကိုယ်တိုင်လည်း ရိုးစင်းဖို့ ရည်မှန်းချက် မထားနိုင်ပါဘူး။"},
+        {"who": "narrator", "text": "ဘာလို့လဲဆိုတော့ ခင်ဗျားဟာ မွေးကတည်းက သန့်စင်ပြီးသားမို့လေ။"}
       ],
-      "next_scene": "ego_s06"
+      "next_scene": "slate_s07"
     },
     {
-      "id": "ego_s06",
-      "image": "story/ego/bg/classroom.jpg",
+      "id": "slate_c01b",
+      "image": "story/slate/bg/home.jpg",
       "lines": [
-        {
-          "who": "narrator",
-          "text": "ဒီနောက်မှာ ကျောင်းဆရာ၊ ဘာသာရေးဆရာ၊ နိုင်ငံရေး ခေါင်းဆောင်၊ သူတို့အားလုံးက အဆက်မပြတ် ထပ်ခါထပ်ခါ မင်းကို မုချ အကြီးအကဲ တစ်ယောက် ဖြစ်ကို ဖြစ်ရမယ်၊ ဒီလို မဟုတ်ရင်တော့ လူ့ဘ၀ဆိုတာ အလဟဿ နှမြောစရာ ဖြစ်နေမယ် စသဖြင့် မင်းကို ဦးတည်ချက် ပြောင်းပေးနေမှာပါပဲ။"
-        },
-        {
-          "who": "mentor",
-          "text": "မင်းကို မုချ အကြီးအကဲ တစ်ယောက် ဖြစ်ကို ဖြစ်ရမယ်လို့ အားလုံးက ထပ်ခါထပ်ခါ ပြောနေမှာပဲ။"
-        },
-        {
-          "who": "narrator",
-          "text": "စကားလုံးတွေ အများကြီးကြားထဲမှာ ဘယ်စကားက အဓိကလဲ မှတ်မိသေးလား။",
-          "mood": "teasing"
-        }
+        {"who": "narrator", "text": "ပြိုင်ပွဲတွေက သန့်စင်မှုကို မပေးဘူးဗျ။"},
+        {"who": "narrator", "text": "တကယ်တော့ ခင်ဗျားဟာ မွေးကတည်းက သန့်စင်ပြီးသား ဖြစ်နေတာပါ။"}
       ],
-      "hint": "ကလေးသူငယ်တွေကို ဘာနဲ့ နှိုင်းထားလဲ 🧐",
-      "next_scene": "ego_q2"
+      "next_scene": "slate_s07"
     },
     {
-      "id": "ego_q2",
+      "id": "slate_s07",
+      "image": "story/slate/bg/home.jpg",
+      "sound": "story/slate/audio/s03.mp3",
+      "lines": [
+        {"who": "narrator", "text": "ကလေးသူငယ်တိုင်းဟာ သန့်ရှင်းတယ်။ ဘာနဲ့ တူသလဲဆိုတော့ ရှင်းသန့်တဲ့ သင်ပုန်းတစ်ချပ်လိုပဲ။"},
+        {"who": "parent", "text": "ဒီသင်ပုန်းပေါ်မှာ မင်းဘယ်လိုလူ ဖြစ်ရမယ်ဆိုတာ ငါတို့ ရေးချပေးမယ်!", "mood": "strict"},
+        {"who": "child", "text": "ကျွန်တော့် သင်ပုန်းပေါ်မှာ စာတွေ အပြည့်ဖြစ်ကုန်ပြီ။", "mood": "sad"}
+      ],
+      "next_scene": "slate_s08"
+    },
+    {
+      "id": "slate_s08",
+      "image": "story/slate/bg/home.jpg",
+      "lines": [
+        {"who": "narrator", "text": "သင်ပုန်းပေါ်မှာ စာရေးချတဲ့ မိဘတွေရဲ့ စိတ်ကူးကလည်း မသေးဘူးနော်။"},
+        {"who": "narrator", "text": "စောစောက သမီးလေးကို ဘယ်သူနဲ့ တူတယ် ထင်ကြတယ် ဆိုပါလိမ့်။"}
+      ],
+      "next_scene": "slate_q2"
+    },
+    {
+      "id": "slate_q2",
       "type": "quiz",
-      "question": "မွေးကတည်းက သန့်စင်တဲ့ ကလေးကို ဘာနဲ့ နှိုင်းထားလဲ",
-      "options": [
-        "ရှင်းသန့်တဲ့ သင်ပုန်း",
-        "ရွှေနန်းတော်ကြီး",
-        "စစ်သည်တော်အုပ်",
-        "ကျောက်ရေတွင်းဟောင်း"
+      "question": "မိဘတွေက သမီးကို ဘယ်သူနဲ့ တူတယ် ထင်လဲ။",
+      "options": ["ဂရိ စစ်နတ်သမီး", "အလက်ဇန္ဒား ဘုရင်", "ပညာရှိ ဘုရင်မ", "အီဂျစ် အချစ်နတ်သမီး"],
+      "answer": 3,
+      "hint": "ပိရမစ်တိုင်းပြည်က နှလုံးသားရှင်လေ။",
+      "reward_jigsaw": "p_slate:2",
+      "next_scene": "slate_s09"
+    },
+    {
+      "id": "slate_s09",
+      "image": "story/slate/bg/stage.jpg",
+      "sound": "story/slate/audio/s04.mp3",
+      "lines": [
+        {"who": "narrator", "text": "မိဘတွေ ပြီးသွားတော့ နောက်ထပ် အဖွဲ့တစ်ဖွဲ့ ရောက်လာပြန်တယ်။"},
+        {"who": "narrator", "text": "ကျောင်းဆရာ၊ ဘာသာရေးဆရာနဲ့ နိုင်ငံရေး ခေါင်းဆောင်တွေပါပဲ။"},
+        {"who": "leader", "text": "ဟေ့ကောင်လေး... ငါတို့ပြောတာ သေချာနားထောင်!", "mood": "pointing"}
       ],
+      "next_scene": "slate_s10"
+    },
+    {
+      "id": "slate_s10",
+      "image": "story/slate/bg/stage.jpg",
+      "lines": [
+        {"who": "leader", "text": "မင်းဟာ မုချ အကြီးအကဲ တစ်ယောက် ဖြစ်ကို ဖြစ်ရမယ်!", "mood": "pointing"},
+        {"who": "leader", "text": "ဒီလို မဟုတ်ရင်တော့ မင်းရဲ့ လူ့ဘဝဟာ အလဟဿ နှမြောစရာ ဖြစ်နေမှာပဲ။"},
+        {"who": "child", "text": "အကြီးအကဲ မဖြစ်ရင် ဘဝက အလဟဿတဲ့လားဗျာ။", "mood": "sad"}
+      ],
+      "next_scene": "slate_s11"
+    },
+    {
+      "id": "slate_s11",
+      "image": "story/slate/bg/stage.jpg",
+      "lines": [
+        {"who": "narrator", "text": "သူတို့အားလုံးက အဆက်မပြတ် ထပ်ခါထပ်ခါ မင်းကို ဦးတည်ချက် ပြောင်းပေးနေတော့တာပဲ။"},
+        {"who": "narrator", "text": "နားထဲမှာတောင် ပဲ့တင်ထပ်နေလောက်ပြီ! သူတို့ ဘာဖြစ်ခိုင်းနေတာလဲ။"}
+      ],
+      "next_scene": "slate_q3"
+    },
+    {
+      "id": "slate_q3",
+      "type": "quiz",
+      "question": "ဆရာနဲ့ ခေါင်းဆောင်တွေက ဘာဖြစ်ခိုင်းလဲ။",
+      "options": ["မုချ အကြီးအကဲတစ်ဦး", "ရိုးစင်းတဲ့ လူတစ်ဦး", "အေးချမ်းတဲ့ ခရီးသည်", "လွတ်လပ်တဲ့ ပန်းချီဆရာ"],
       "answer": 0,
-      "hint": "ကလေးသူငယ်တွေကို ဘာနဲ့ နှိုင်းထားလဲ 🧐",
-      "reward_jigsaw": "p_ego:2",
-      "next_scene": "ego_s07"
+      "hint": "သူတို့အလိုအရ ဒါမဖြစ်ရင် ဘဝရှုံးသတဲ့။",
+      "reward_jigsaw": "p_slate:3",
+      "next_scene": "slate_s12"
     },
     {
-      "id": "ego_s07",
-      "image": "story/ego/bg/study.jpg",
+      "id": "slate_s12",
+      "image": "story/slate/bg/clinic.jpg",
       "lines": [
-        {
-          "who": "narrator",
-          "text": "တကယ်တမ်းတော့ တကယ့် လက်တွေ့ကျတော့ ပြောင်းပြန်ပါပဲ။"
-        },
-        {
-          "who": "narrator",
-          "text": "ပညာရေးနဲ့ မျှော်လင့်ချက်တွေ ဘယ်လိုလုပ်ပေးခဲ့လဲ ပြန်စဉ်းစားကြည့်ပါ။"
-        }
+        {"who": "narrator", "text": "အဲဒီလို အတ္တတွေ၊ မျှော်လင့်ချက်တွေနဲ့ ဘဝကို ပုံသွင်းနေကြပေမယ့်..."},
+        {"who": "narrator", "text": "တကယ်တမ်း လက်တွေ့ကျတော့ ပြောင်းပြန်ကြီး ဖြစ်နေပါတယ်တဲ့။"}
       ],
-      "hint": "ဆုနဲ့ ဒဏ်ကို ဘယ်လိုသုံးခဲ့လဲ 🤫",
-      "next_scene": "ego_q3"
+      "next_scene": "slate_s13"
     },
     {
-      "id": "ego_q3",
-      "type": "quiz",
-      "question": "သင်ကြားမှုပညာရေးက ဘယ်ပုံစံနဲ့ လောဘလုပ်ထုံး ချမှတ်လဲ",
-      "options": [
-        "ခရီးသွားစေတဲ့ ပုံစံ",
-        "ဆုပေး ဒဏ်ပေး ပုံစံ",
-        "တိတ်ဆိတ်နေတဲ့ ပုံစံ",
-        "ကစားပွဲကျင်းပတဲ့ ပုံစံ"
-      ],
-      "answer": 1,
-      "hint": "ဆုနဲ့ ဒဏ်ကို ဘယ်လိုသုံးခဲ့လဲ 🤫",
-      "reward_jigsaw": "p_ego:3",
-      "next_scene": "ego_s08"
-    },
-    {
-      "id": "ego_s08",
-      "image": "story/ego/bg/classroom.jpg",
-      "sound": "story/ego/audio/s03.mp3",
+      "id": "slate_s13",
+      "image": "story/slate/bg/home.jpg",
       "lines": [
-        {
-          "who": "mentor",
-          "text": "မုချ အကြီးအကဲ ဖြစ်ရမယ်လို့ ကျောင်းဆရာ၊ ဘာသာရေးဆရာနဲ့ နိုင်ငံရေးခေါင်းဆောင်တွေက ပြောနေတယ်။"
-        },
-        {
-          "who": "narrator",
-          "text": "နောက်ဆုံးမေးခွန်းလေးပါ။ အားလုံးက ဘာဖြစ်ခိုင်းနေကြတာလဲ။",
-          "mood": "teasing"
-        }
+        {"who": "child", "text": "အော်... သူတို့ပြောသလို မဟုတ်ဘဲ တကယ်က ပြောင်းပြန်ပါလား။", "mood": "thinking"},
+        {"who": "narrator", "text": "ဟုတ်ပါ့! ရှင်းသန့်တဲ့ သင်ပုန်းလေးကို အရောင်ခြယ်လွန်းရင် တကယ့်အလှ ပျောက်သွားတတ်တာကိုး။"}
       ],
-      "hint": "ခေါင်းဆောင်တွေ ထပ်ခါထပ်ခါ ပြောတဲ့စကား 🎉",
-      "next_scene": "ego_q4"
+      "next_scene": "slate_s14"
     },
     {
-      "id": "ego_q4",
-      "type": "quiz",
-      "question": "ဆရာနဲ့ ခေါင်းဆောင်တွေက ဘာဖြစ်ခိုင်းနေကြလဲ",
-      "options": [
-        "တောထဲထွက်သွားခိုင်း",
-        "အိမ်မှာပဲနေခိုင်း",
-        "မုချ အကြီးအကဲ ဖြစ်ခိုင်း",
-        "ရေတွင်းတူးခိုင်း"
+      "id": "slate_s14",
+      "image": "story/slate/bg/home.jpg",
+      "lines": [
+        {"who": "narrator", "text": "နောက်ဆုံးတော့ ပဟေဠိအပိုင်းအစလေး ပြည့်စုံတော့မယ်။"},
+        {"who": "narrator", "text": "ဇာတ်လမ်းရဲ့ နောက်ဆုံးစကားကို သေချာမှတ်မိရဲ့လား။"}
       ],
+      "next_scene": "slate_q4"
+    },
+    {
+      "id": "slate_q4",
+      "type": "quiz",
+      "question": "တကယ့် လက်တွေ့ဘဝမှာ ဘယ်လို ဖြစ်နေလဲ။",
+      "options": ["သူတို့ပြောသလို အတိအကျ", "တစ်ဝက်တစ်ပျက် မှန်ကန်", "လုံးဝ ပြောင်းပြန်ကြီး", "အနည်းငယ်သာ ကွာခြား"],
       "answer": 2,
-      "hint": "ခေါင်းဆောင်တွေ ထပ်ခါထပ်ခါ ပြောတဲ့စကား 🎉",
-      "reward_jigsaw": "p_ego:4",
-      "next_scene": "ego_end"
+      "hint": "မှန်ထဲလို တည့်တည့်ကြီး မဟုတ်ဘူး။",
+      "reward_jigsaw": "p_slate:4",
+      "next_scene": "slate_end"
     },
     {
-      "id": "ego_end",
+      "id": "slate_end",
       "type": "chapter_end",
-      "subtitle": "ဇာတ်လမ်း ပြီးပါပြီ"
+      "subtitle": "ပြီးပါပြီ"
     }
   ]
 }
