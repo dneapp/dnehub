@@ -6,7 +6,7 @@
       "id": "narrator",
       "name": "",
       "color": "#CFD8DC",
-      "image": "https://drive.usercontent.google.com/download?id=1xX9nOTvONWrZVy5YN7GNNZlD02XF4Szb&export=download",
+      "image": "enc:Dz1C8R7JX/pZbrWQ/l/UmoMMteqM+e356Ey/py90T2UD2tQfVR0B1y2AozP0QP9fxr64CLGEWQoXJ79pI9mDkGeT91SDEYQc2iZH+NQcT0jvWMMxHAN0ChiuIvgrU7MEUt1iqYRAfuu2axEI0BPewUqCy+/3FiYKPdptEGyS4xw=",
       "voice": "story/madwell/voice/narrator.mp3",
       "moods": {
         "happy": "https://example.com/madwell/char/narrator_happy.png"
