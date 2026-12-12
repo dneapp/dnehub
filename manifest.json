@@ -1,132 +1,457 @@
 {
-
-"tarot": [
-  { "id": "tarot_major", "file": "misc/tarot_major.json", "encrypted": false, "locked": true, "v": 1 },
-  { "id": "tarot_wands", "file": "misc/tarot_wands.json", "encrypted": false, "locked": true, "v": 1 },
-  { "id": "tarot_cups", "file": "misc/tarot_cups.json", "encrypted": false, "locked": true, "v": 1 },
-  { "id": "tarot_swords", "file": "misc/tarot_swords.json", "encrypted": false, "locked": true, "v": 1 },
-  { "id": "tarot_pentacles", "file": "misc/tarot_pentacles.json", "encrypted": false, "locked": true, "v": 1 },
-{"id":"tarot_combos","file":"misc/tarot_combos.json", "encrypted": false, "locked": true, "v": 1 }
-],
-
-  "mmspell_file": [
-    { "id": "mm_words", "url": "https://drive.usercontent.google.com/download?id=1n56Vi6jSzH8kAMs4EwMoicGUrDSnPyel&export=download", "v": 2, "enc": false, "locked": false }
+  "tarot": [
+    {
+      "id": "tarot_major",
+      "file": "misc/tarot_major.json",
+      "encrypted": false,
+      "locked": true,
+      "v": 1
+    },
+    {
+      "id": "tarot_wands",
+      "file": "misc/tarot_wands.json",
+      "encrypted": false,
+      "locked": true,
+      "v": 1
+    },
+    {
+      "id": "tarot_cups",
+      "file": "misc/tarot_cups.json",
+      "encrypted": false,
+      "locked": true,
+      "v": 1
+    },
+    {
+      "id": "tarot_swords",
+      "file": "misc/tarot_swords.json",
+      "encrypted": false,
+      "locked": true,
+      "v": 1
+    },
+    {
+      "id": "tarot_pentacles",
+      "file": "misc/tarot_pentacles.json",
+      "encrypted": false,
+      "locked": true,
+      "v": 1
+    },
+    {
+      "id": "tarot_combos",
+      "file": "misc/tarot_combos.json",
+      "encrypted": false,
+      "locked": true,
+      "v": 1
+    }
   ],
-
-"story": { "file": "misc/story.json", "v": 3, "encrypted": false, "locked": true },
-
-"calendar": [
-  { "id": "holidays", "file": "misc/holidays.json", "title": "ပိတ်ရက်", "encrypted": false, "locked": false, "v": 2 }
-],
-
-"help": [ {"id": "help", "file": "misc/help.json", "encrypted": false, "locked": false, "v": 2}
-],
-
-"player": [
-  { "id": "narsin", "file": "docs/narcin.json", "title": "အသံဖိုင်များ", "locked": true, "v": 1 }
-],
-
-"media_file": "misc/media.json",
-
-"lessons_file": "misc/lessons.json",
-
-"books": [
-
-  { "id": "ydy", "file": "docs/enc/igwzydy", "title": "ယတြာများနှင့်..", "encrypted": true, "locked": true, "v": 1 },
-  { "id": "hypb", "file": "docs/enc/hypno", "title": "စိတ်ညှို့အိပ်မွေ့ချ", "encrypted": true, "locked": true, "v": 1 },
-    { "id": "favydy", "file": "docs/enc/ydym", "title": "အစွမ်းထက် နည်းလမ်းများ", "encrypted": true, "locked": true, "v": 1 },
-      { "id": "tort", "file": "docs/enc/trot", "title": "တားရော့ အကြောင်း", "encrypted": true, "locked": true, "v": 1 },
-        { "id": "ayd", "file": "docs/enc/ayd", "title": "အယူ‌တော် မင်္ဂလာ", "encrypted": true, "locked": true, "v": 1 },
-  { "id": "uztk", "file": "docs/enc/uztk", "title": "ဆရာတော် ဦးဇောတိက", "encrypted": true, "locked": true, "v": 1 },
-  { "id": "igwzb", "file": "docs/enc/igwz", "title": "အင်္ဂဝိဇ္ဇာပညာ", "encrypted": true, "locked": true, "v": 1 },
-  { "id": "12months", "file": "docs/enc/12la", "title": "ဆယ့်နှစ်လရာသီ", "encrypted": true, "locked": false, "v": 1 }
-
-],
-
-"audsync_url": "enc:KVFCdyl5wChexJJuIuxsxRUIovWXwIngjkSo+kdLgrOpUQTkHYFV2SBgLfZ4z3X7PWPabssGBc1ArPTg3z8g2SmT9JRzSveulc6KTYlqBDg=",
-
-"maharb": { "file": "docs/enc/a24mhb", "encrypted": true, "v": 1 },
-
-"ttpn": { "file": "docs/enc/a24ttpn", "encrypted": true, "v": 1 },
-
-"gpsy": { "file": "docs/enc/a24gpsy", "encrypted": true, "v": 1 },
-
-"quiz": { "file": "others/quiz", "encrypted": true, "locked": true, "v": 1, "time": 35, "maxError": 5 },
-
-"watermark": {
-
- "enc:/v61dzfR7ZxvLUxVhYYazd/G0WxQUxnIdOgxdLRGAOA2N2l9K0vxV7wErG9wvjve": "ချုန်းကဒီး ဖာခေါင်း အကြွေးပေးရန်", "enc:DEOtFxaSsETpoD9XpFuaN+qZtaS03YltX4Mdgfe5cZQ0X9egAUfOK/9XUU9gTiPV": "စမ်းသပ်နေပါသည် မနှောင့်ယှက်ရ",
-  "enc:p3Jbk3NH/wictLw096Qt48seY0irrgZCyK9S4x+uYoxDgLO17KN4oVMuAqXvHUmY": "အဖူး အကြွေးပေးရန် ကျန်ရှိနေသည်",
-  "enc:WjKAo3gAN/Q3/W7Witt+Kj6jer364ACXju0+BfOXwPKRW4rMWMAV2n3haP0Llpnq": "စာဖတ်ခြင်းက အသိဉာဏ်ကို အားဖြစ်စေပါသည်",
-"enc:atTexWa2ae46DLb4I5g1hyJMcNr6IsSRywWlFtMlY7CDfCjmqBckTIz2uc8P2Y7H": "ဘေလ်ပေးဆောင်ရန် ကျန်နေပါသည်"
-},
-
-"screenshot_block": false,
-
-"update": {
-  "version": 4, "name": "4.1", "url": "apk/update.apk",
-  "notes": "စာပြင်ထားတယ်", "notes_en": "Text fixes",
-  "enabled": true, "cancel": false, "min_version": 4,
-  "size": "10 MB", "sha256": "", "web_url": ""
-},
-
-"guide": { "mm": "docs/hypno_mm.md", "en": "docs/hypno_en.md" },
-
-"banners": [
-  { "id": "b1", "image": "https://drive.usercontent.google.com/download?id=1ENtvX7IfqmXLTI6PNrfZehy0-zoBOUKs&export=download", "title": "Sudoku ကစားမယ်", "encrypted": false, "action_type": "act", "action_target": "rfive:long" },
-  { "id": "b2", "image": "https://drive.usercontent.google.com/download?id=1gAFdOi94A3uVFoIOQlz4s4nVIvYEOg1q&export=download", "encrypted": true, "title": "MRTV4", "url": "enc:Kzlz/MO7vt+ieNPTlRpC3TNU/k5/N/Kq5Ysg5PrmmjxnWPZiMZJi6YbCAJFBF8i1cR1CJFFG84rDiwLNHx2jik3MYa5LF/tnlzTPbzvKQ6GB+kiAcLpTLmzbeGCsySIA" },
-{ "id": "b3", "image": "https://drive.usercontent.google.com/download?id=1eMdWiJulOrn3C__k9Ha-90QQyPnqwlSU&export=download", "encrypted": false, "title": "ပုံပြင်များရဲ့ ဗဟုသုတ", "action_type": "act", "action_target": "rthree:3" },
-{ "id": "b4", "image": "https://drive.usercontent.google.com/download?id=1WQ8Xmxb4uLhNPWVlWfvgxpAwnm0-dFAE&export=download", "encrypted": false, "title": "ရှာဖွေရေး", "action_type": "web",
-    "action_target": "https://www.google.com" },
-{ "id": "b5", "image": "https://drive.usercontent.google.com/download?id=1td5VYCymeOZTg4dkZ9pKvAY6oj3j0Iut&export=download", "title": "‌လေ့ကျင့်ခန်းများ", "action_type": "tab", "action_target": "lessons", "encrypted": false }
-
-],
-
-"files": [
-  {"name": "docs/hypno_mm.md", "encrypted": true, "v": 1},
-  {"name": "docs/hypno_en.md", "v": 1},
-  {"name": "strings.json", "v": 1},
-  {"name": "docs/about_mm.md", "v": 1},
-  {"name": "docs/about_en.md", "v": 1}
-],
-
-"access": {
- "enc:DEOtFxaSsETpoD9XpFuaN+qZtaS03YltX4Mdgfe5cZQ0X9egAUfOK/9XUU9gTiPV": {
-
-"value": "w1:K1gBKIQD+ASeZi2ZvNvlIIsGwzw/TPdBJ/CnXdxdkJnhMs2N8hNkrs8eSNQ=",
-
-"keys": [ "storyv",  "dream",  "mmcal", "tarot", "jsonfix", "jsonck", "hypb", "manif", "apos", "ydy", "favydy", "tort", "ayd", "ggdrive", "sdkhints", "igwzfull", "img64", "narsin", "l01", "uztk", "igwzb", "books", "quiz", "hypno", "hacker", "pdf01", "qplay","audsync", "accgen", "lch", "lock_01", "lock_02",  "mhbc","igwzc", "img_intro", "aud_intro", "vid_intro", "အတီး" ] },
-
- "enc:WjKAo3gAN/Q3/W7Witt+Kj6jer364ACXju0+BfOXwPKRW4rMWMAV2n3haP0Llpnq": {
-
-"value": "w1:3p9GtiBQIF7W\/tU5\/V93UFhRSycPWmBpC8CZQocWUkZSx3O\/5VyPeCrNTaM=",
-
-"keys": [ "storyv",  "dream",  "mmcal", "tarot", "jsonfix", "jsonck", "hypb", "manif", "apos", "ydy", "favydy", "tort", "ayd", "ggdrive", "sdkhints", "igwzfull", "img64", "narsin", "l01", "uztk", "igwzb", "books", "quiz", "hypno", "hacker", "pdf01", "qplay","audsync", "accgen", "lch", "lock_01", "lock_02",  "mhbc","igwzc", "img_intro", "aud_intro", "vid_intro", "အတီး release" ] },
-
-"enc:atTexWa2ae46DLb4I5g1hyJMcNr6IsSRywWlFtMlY7CDfCjmqBckTIz2uc8P2Y7H": {
-
-"value": "w1:MV1WH3wen1tbB5ZztWalj53lt7oBjMqIGb86GEpUX+CaCdS53\/cWyKxYAa4=",
-
-"keys": [ "tarot", "storyv", "dream", "mmcal", "ggdrive", "sdkhints", "apos", "ydy", "favydy", "tort", "ayd", "ggdrive", "igwzfull", "img64", "narsin", "l01", "uztk", "igwzb", "books", "quiz", "hypno", "hacker", "pdf01", "qplay","audsync", "accgen", "lch", "mhbc","igwzc", "img_intro", "aud_intro", "vid_intro", "weep release" ] },
-
-"enc:WW2QzA3qmlEkqARaO2825sXHTzyLTGI+j8pQooFK0JUa6jERc1PWx5zAQO9DlPSN": {
-
-"value": "w1:XB25bWx31kivuGVzNFP4BUWYinezHUobQMV1jNN2+xclQkESxn+8tXTfbDY=",
-
-"keys": [ "storyv", "dream", "mmcal", "ggdrive", "sdkhints", "apos", "ydy", "favydy", "tort", "ayd", "ggdrive", "igwzfull", "img64", "narsin", "l01", "uztk", "igwzb", "books", "quiz", "hypno", "hacker", "pdf01", "qplay","audsync", "accgen", "lch", "mhbc","igwzc", "img_intro", "aud_intro", "vid_intro", "kst release" ] },
-
-"enc:p3Jbk3NH/wictLw096Qt48seY0irrgZCyK9S4x+uYoxDgLO17KN4oVMuAqXvHUmY": {
-
-"value": "w1:N0yGInC3ReRhXwZy3QuUGsMc6ADbQWTJI2A8v30iUQxQwmnC+2ehNjKendk=",
-
-"keys": [ "tort", "quiz", "qplay", "storyv", "mmcal", "apos", "igwzfull", "mhbc", "အဖူး" ] },
-
-"enc:/v61dzfR7ZxvLUxVhYYazd/G0WxQUxnIdOgxdLRGAOA2N2l9K0vxV7wErG9wvjve": {
-
-"value": "w1:FA4vzy3cdMAAdmwzAnxAu43t7yk6BlxXEWJ\/NQ8xyYbObecdWUY+PJIPVxE=",
-
-"keys": [ "quiz", "qplay", "storyv", "mmcal", "ချုန်းကဒီး release" ] }
-
-}
-
+  "mmspell_file": [
+    {
+      "id": "mm_words",
+      "url": "https://drive.usercontent.google.com/download?id=1n56Vi6jSzH8kAMs4EwMoicGUrDSnPyel&export=download",
+      "v": 2,
+      "enc": false,
+      "locked": false
+    }
+  ],
+  "story": {
+    "file": "misc/story.json",
+    "v": 5,
+    "encrypted": false,
+    "locked": true
+  },
+  "calendar": [
+    {
+      "id": "holidays",
+      "file": "misc/holidays.json",
+      "title": "ပိတ်ရက်",
+      "encrypted": false,
+      "locked": false,
+      "v": 2
+    }
+  ],
+  "help": [
+    {
+      "id": "help",
+      "file": "misc/help.json",
+      "encrypted": false,
+      "locked": false,
+      "v": 2
+    }
+  ],
+  "player": [
+    {
+      "id": "narsin",
+      "file": "docs/narcin.json",
+      "title": "အသံဖိုင်များ",
+      "locked": true,
+      "v": 1
+    }
+  ],
+  "media_file": "misc/media.json",
+  "lessons_file": "misc/lessons.json",
+  "books": [
+    {
+      "id": "ydy",
+      "file": "docs/enc/igwzydy",
+      "title": "ယတြာများနှင့်..",
+      "encrypted": true,
+      "locked": true,
+      "v": 1
+    },
+    {
+      "id": "hypb",
+      "file": "docs/enc/hypno",
+      "title": "စိတ်ညှို့အိပ်မွေ့ချ",
+      "encrypted": true,
+      "locked": true,
+      "v": 1
+    },
+    {
+      "id": "favydy",
+      "file": "docs/enc/ydym",
+      "title": "အစွမ်းထက် နည်းလမ်းများ",
+      "encrypted": true,
+      "locked": true,
+      "v": 1
+    },
+    {
+      "id": "tort",
+      "file": "docs/enc/trot",
+      "title": "တားရော့ အကြောင်း",
+      "encrypted": true,
+      "locked": true,
+      "v": 1
+    },
+    {
+      "id": "ayd",
+      "file": "docs/enc/ayd",
+      "title": "အယူ‌တော် မင်္ဂလာ",
+      "encrypted": true,
+      "locked": true,
+      "v": 1
+    },
+    {
+      "id": "uztk",
+      "file": "docs/enc/uztk",
+      "title": "ဆရာတော် ဦးဇောတိက",
+      "encrypted": true,
+      "locked": true,
+      "v": 1
+    },
+    {
+      "id": "igwzb",
+      "file": "docs/enc/igwz",
+      "title": "အင်္ဂဝိဇ္ဇာပညာ",
+      "encrypted": true,
+      "locked": true,
+      "v": 1
+    },
+    {
+      "id": "12months",
+      "file": "docs/enc/12la",
+      "title": "ဆယ့်နှစ်လရာသီ",
+      "encrypted": true,
+      "locked": false,
+      "v": 1
+    }
+  ],
+  "audsync_url": "enc:KVFCdyl5wChexJJuIuxsxRUIovWXwIngjkSo+kdLgrOpUQTkHYFV2SBgLfZ4z3X7PWPabssGBc1ArPTg3z8g2SmT9JRzSveulc6KTYlqBDg=",
+  "maharb": {
+    "file": "docs/enc/a24mhb",
+    "encrypted": true,
+    "v": 1
+  },
+  "ttpn": {
+    "file": "docs/enc/a24ttpn",
+    "encrypted": true,
+    "v": 1
+  },
+  "gpsy": {
+    "file": "docs/enc/a24gpsy",
+    "encrypted": true,
+    "v": 1
+  },
+  "quiz": {
+    "file": "others/quiz",
+    "encrypted": true,
+    "locked": true,
+    "v": 1,
+    "time": 35,
+    "maxError": 5
+  },
+  "watermark": {
+    "enc:/v61dzfR7ZxvLUxVhYYazd/G0WxQUxnIdOgxdLRGAOA2N2l9K0vxV7wErG9wvjve": "ချုန်းကဒီး ဖာခေါင်း အကြွေးပေးရန်",
+    "enc:DEOtFxaSsETpoD9XpFuaN+qZtaS03YltX4Mdgfe5cZQ0X9egAUfOK/9XUU9gTiPV": "စမ်းသပ်နေပါသည် မနှောင့်ယှက်ရ",
+    "enc:p3Jbk3NH/wictLw096Qt48seY0irrgZCyK9S4x+uYoxDgLO17KN4oVMuAqXvHUmY": "အဖူး အကြွေးပေးရန် ကျန်ရှိနေသည်",
+    "enc:WjKAo3gAN/Q3/W7Witt+Kj6jer364ACXju0+BfOXwPKRW4rMWMAV2n3haP0Llpnq": "စာဖတ်ခြင်းက အသိဉာဏ်ကို အားဖြစ်စေပါသည်",
+    "enc:atTexWa2ae46DLb4I5g1hyJMcNr6IsSRywWlFtMlY7CDfCjmqBckTIz2uc8P2Y7H": "ဘေလ်ပေးဆောင်ရန် ကျန်နေပါသည်"
+  },
+  "screenshot_block": false,
+  "update": {
+    "version": 4,
+    "name": "4.1",
+    "url": "apk/update.apk",
+    "notes": "စာပြင်ထားတယ်",
+    "notes_en": "Text fixes",
+    "enabled": true,
+    "cancel": false,
+    "min_version": 4,
+    "size": "10 MB",
+    "sha256": "",
+    "web_url": ""
+  },
+  "guide": {
+    "mm": "docs/hypno_mm.md",
+    "en": "docs/hypno_en.md"
+  },
+  "banners": [
+    {
+      "id": "b1",
+      "image": "https://drive.usercontent.google.com/download?id=1ENtvX7IfqmXLTI6PNrfZehy0-zoBOUKs&export=download",
+      "title": "Sudoku ကစားမယ်",
+      "encrypted": false,
+      "action_type": "act",
+      "action_target": "rfive:long"
+    },
+    {
+      "id": "b2",
+      "image": "https://drive.usercontent.google.com/download?id=1gAFdOi94A3uVFoIOQlz4s4nVIvYEOg1q&export=download",
+      "encrypted": true,
+      "title": "MRTV4",
+      "url": "enc:Kzlz/MO7vt+ieNPTlRpC3TNU/k5/N/Kq5Ysg5PrmmjxnWPZiMZJi6YbCAJFBF8i1cR1CJFFG84rDiwLNHx2jik3MYa5LF/tnlzTPbzvKQ6GB+kiAcLpTLmzbeGCsySIA"
+    },
+    {
+      "id": "b3",
+      "image": "https://drive.usercontent.google.com/download?id=1eMdWiJulOrn3C__k9Ha-90QQyPnqwlSU&export=download",
+      "encrypted": false,
+      "title": "ပုံပြင်များရဲ့ ဗဟုသုတ",
+      "action_type": "act",
+      "action_target": "rthree:3"
+    },
+    {
+      "id": "b4",
+      "image": "https://drive.usercontent.google.com/download?id=1WQ8Xmxb4uLhNPWVlWfvgxpAwnm0-dFAE&export=download",
+      "encrypted": false,
+      "title": "ရှာဖွေရေး",
+      "action_type": "web",
+      "action_target": "https://www.google.com"
+    },
+    {
+      "id": "b5",
+      "image": "https://drive.usercontent.google.com/download?id=1td5VYCymeOZTg4dkZ9pKvAY6oj3j0Iut&export=download",
+      "title": "‌လေ့ကျင့်ခန်းများ",
+      "action_type": "tab",
+      "action_target": "lessons",
+      "encrypted": false
+    }
+  ],
+  "files": [
+    {
+      "name": "docs/hypno_mm.md",
+      "encrypted": true,
+      "v": 1
+    },
+    {
+      "name": "docs/hypno_en.md",
+      "v": 1
+    },
+    {
+      "name": "strings.json",
+      "v": 1
+    },
+    {
+      "name": "docs/about_mm.md",
+      "v": 1
+    },
+    {
+      "name": "docs/about_en.md",
+      "v": 1
+    }
+  ],
+  "access": {
+    "enc:DEOtFxaSsETpoD9XpFuaN+qZtaS03YltX4Mdgfe5cZQ0X9egAUfOK/9XUU9gTiPV": {
+      "value": "w1:K1gBKIQD+ASeZi2ZvNvlIIsGwzw/TPdBJ/CnXdxdkJnhMs2N8hNkrs8eSNQ=",
+      "keys": [
+        "storyv",
+        "dream",
+        "mmcal",
+        "tarot",
+        "jsonfix",
+        "jsonck",
+        "hypb",
+        "manif",
+        "apos",
+        "ydy",
+        "favydy",
+        "tort",
+        "ayd",
+        "ggdrive",
+        "sdkhints",
+        "igwzfull",
+        "img64",
+        "narsin",
+        "l01",
+        "uztk",
+        "igwzb",
+        "books",
+        "quiz",
+        "hypno",
+        "hacker",
+        "pdf01",
+        "qplay",
+        "audsync",
+        "accgen",
+        "lch",
+        "lock_01",
+        "lock_02",
+        "mhbc",
+        "igwzc",
+        "img_intro",
+        "aud_intro",
+        "vid_intro",
+        "အတီး"
+      ]
+    },
+    "enc:WjKAo3gAN/Q3/W7Witt+Kj6jer364ACXju0+BfOXwPKRW4rMWMAV2n3haP0Llpnq": {
+      "value": "w1:3p9GtiBQIF7W/tU5/V93UFhRSycPWmBpC8CZQocWUkZSx3O/5VyPeCrNTaM=",
+      "keys": [
+        "storyv",
+        "dream",
+        "mmcal",
+        "tarot",
+        "jsonfix",
+        "jsonck",
+        "hypb",
+        "manif",
+        "apos",
+        "ydy",
+        "favydy",
+        "tort",
+        "ayd",
+        "ggdrive",
+        "sdkhints",
+        "igwzfull",
+        "img64",
+        "narsin",
+        "l01",
+        "uztk",
+        "igwzb",
+        "books",
+        "quiz",
+        "hypno",
+        "hacker",
+        "pdf01",
+        "qplay",
+        "audsync",
+        "accgen",
+        "lch",
+        "lock_01",
+        "lock_02",
+        "mhbc",
+        "igwzc",
+        "img_intro",
+        "aud_intro",
+        "vid_intro",
+        "အတီး release"
+      ]
+    },
+    "enc:atTexWa2ae46DLb4I5g1hyJMcNr6IsSRywWlFtMlY7CDfCjmqBckTIz2uc8P2Y7H": {
+      "value": "w1:MV1WH3wen1tbB5ZztWalj53lt7oBjMqIGb86GEpUX+CaCdS53/cWyKxYAa4=",
+      "keys": [
+        "tarot",
+        "storyv",
+        "dream",
+        "mmcal",
+        "ggdrive",
+        "sdkhints",
+        "apos",
+        "ydy",
+        "favydy",
+        "tort",
+        "ayd",
+        "ggdrive",
+        "igwzfull",
+        "img64",
+        "narsin",
+        "l01",
+        "uztk",
+        "igwzb",
+        "books",
+        "quiz",
+        "hypno",
+        "hacker",
+        "pdf01",
+        "qplay",
+        "audsync",
+        "accgen",
+        "lch",
+        "mhbc",
+        "igwzc",
+        "img_intro",
+        "aud_intro",
+        "vid_intro",
+        "weep release"
+      ]
+    },
+    "enc:WW2QzA3qmlEkqARaO2825sXHTzyLTGI+j8pQooFK0JUa6jERc1PWx5zAQO9DlPSN": {
+      "value": "w1:XB25bWx31kivuGVzNFP4BUWYinezHUobQMV1jNN2+xclQkESxn+8tXTfbDY=",
+      "keys": [
+        "storyv",
+        "dream",
+        "mmcal",
+        "ggdrive",
+        "sdkhints",
+        "apos",
+        "ydy",
+        "favydy",
+        "tort",
+        "ayd",
+        "ggdrive",
+        "igwzfull",
+        "img64",
+        "narsin",
+        "l01",
+        "uztk",
+        "igwzb",
+        "books",
+        "quiz",
+        "hypno",
+        "hacker",
+        "pdf01",
+        "qplay",
+        "audsync",
+        "accgen",
+        "lch",
+        "mhbc",
+        "igwzc",
+        "img_intro",
+        "aud_intro",
+        "vid_intro",
+        "kst release"
+      ]
+    },
+    "enc:p3Jbk3NH/wictLw096Qt48seY0irrgZCyK9S4x+uYoxDgLO17KN4oVMuAqXvHUmY": {
+      "value": "w1:N0yGInC3ReRhXwZy3QuUGsMc6ADbQWTJI2A8v30iUQxQwmnC+2ehNjKendk=",
+      "keys": [
+        "tort",
+        "quiz",
+        "qplay",
+        "storyv",
+        "mmcal",
+        "apos",
+        "igwzfull",
+        "mhbc",
+        "အဖူး"
+      ]
+    },
+    "enc:/v61dzfR7ZxvLUxVhYYazd/G0WxQUxnIdOgxdLRGAOA2N2l9K0vxV7wErG9wvjve": {
+      "value": "w1:FA4vzy3cdMAAdmwzAnxAu43t7yk6BlxXEWJ/NQ8xyYbObecdWUY+PJIPVxE=",
+      "keys": [
+        "quiz",
+        "qplay",
+        "storyv",
+        "mmcal",
+        "ချုန်းကဒီး release"
+      ]
+    }
+  }
 }
