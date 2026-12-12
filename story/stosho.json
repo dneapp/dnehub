@@ -14,7 +14,7 @@
       "name": "အိုရှိုး",
       "color": "#9575CD",
       "side": "left",
-      "image": "https://example.com/osho-life/char/osho.png",
+      "image": "https://drive.usercontent.google.com/download?id=12S_nGjJlizJweUe_2HzwdoLsjP3_kUus&export=download",
       "voice": "story/osho-life/voice/osho.mp3"
     },
     {
@@ -22,7 +22,7 @@
       "name": "ယောဂီတပည့်",
       "color": "#4DB6AC",
       "side": "right",
-      "image": "https://example.com/osho-life/char/follower.png",
+      "image": "https://drive.usercontent.google.com/download?id=1XWQzMD5OkVg8-G6uzvBwjJFUMAzuXJxk&export=download",
       "voice": "story/osho-life/voice/follower.mp3"
     },
     {
@@ -30,7 +30,7 @@
       "name": "ဆရာဝန်",
       "color": "#F06292",
       "side": "right",
-      "image": "https://example.com/osho-life/char/doctor.png",
+      "image": "https://drive.usercontent.google.com/download?id=1zWpOvbZOgtAxgkIPLzrfh3aa_zjF_daN&export=download",
       "voice": "story/osho-life/voice/doctor.mp3"
     }
   ],
