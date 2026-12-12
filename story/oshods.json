@@ -1,0 +1,118 @@
+{
+  "message": "ဖြစ်တည်မှုကို လက်ခံပါ၊ နားလည်ပါ၊ ဒီအတိုင်းပဲ နေထိုင်ပါ။ ဒီလက်ခံမှုကနေ ပြောင်းလဲမှု ဖြစ်လာလိမ့်မယ်။",
+  "bgm": "story/osho01/audio/bgm.mp3",
+  "characters": [
+    {"id": "narrator", "name": "ဇာတ်ကြောင်းပြောသူ", "color": "#CFD8DC", "image": "https://example.com/osho01/char/narrator.png", "voice": "story/osho01/voice/narrator.mp3", "moods": {"excited": "https://example.com/osho01/char/narrator_excited.png", "wink": "https://example.com/osho01/char/narrator_wink.png"}},
+    {"id": "osho", "name": "အိုရှိုး", "color": "#FFB74D", "side": "left", "image": "https://example.com/osho01/char/osho.png", "voice": "story/osho01/voice/osho.mp3", "moods": {"happy": "https://example.com/osho01/char/osho_happy.png"}},
+    {"id": "yogi", "name": "ယောဂီ", "color": "#A5D6A7", "side": "right", "image": "https://example.com/osho01/char/yogi.png", "voice": "story/osho01/voice/yogi.mp3"},
+    {"id": "doctor", "name": "ဆရာဝန်", "color": "#B0BEC5", "side": "right", "image": "https://example.com/osho01/char/doctor.png", "voice": "story/osho01/voice/doctor.mp3"}
+  ],
+  "puzzles": [{"id": "p_osho01", "title": "အိုရှိုးရဲ့ ခရီး", "image": "https://example.com/osho01/puzzle.jpg", "grid": 2}],
+  "scenes": [
+    {"id": "osho01_start", "type": "chapter_title", "subtitle": "အိုရှိုး — အနှစ်သာရတစ်ခုရဲ့ ခရီး", "next_scene": "osho01_s01"},
+    {"id": "osho01_s01", "image": "story/osho01/img/s01.jpg", "video_file": "story/osho01/vid/s01.mp4", "lines": [
+      {"who": "narrator", "text": "ကမ္ဘာပတ်ဖို့ ကြိုးပမ်းခဲ့သူ တစ်ယောက် အကြောင်း ပြောပြမယ်။", "mood": "wink"},
+      {"who": "narrator", "text": "သူ့နာမည်က အိုရှိုး။ ဒါပေမယ့် အစပိုင်းမှာ နာမည် မဟုတ်သေးဘူး။"}
+    ], "next_scene": "osho01_s02"},
+    {"id": "osho01_s02", "image": "story/osho01/bg/center.jpg", "lines": [
+      {"who": "narrator", "text": "အိုရှိုးက ကမ္ဘာပတ်ခရီး စတင်ဖို့ ကြိုးပမ်းခဲ့တယ်။"},
+      {"who": "narrator", "text": "ဒါပေမယ့် နိုင်ငံပေါင်း ၂၁ နိုင်ငံက ပြည်ဝင်ခွင့် မပေးဘူး။", "mood": "excited"},
+      {"who": "narrator", "text": "ဘယ်နိုင်ငံတွေလဲ။ ဂရိ၊ အီတလီ၊ ဆွစ်ဇာလန်၊ ဆွီဒင်၊ အင်္ဂလန်၊ အနောက်ဂျာမနီ၊ ဟော်လန်၊ ကနေဒါ၊ ဂျမေကာ၊ စပိန်။"},
+      {"who": "narrator", "text": "အားလုံး ဒီမိုကရေစီ နိုင်ငံကြီးတွေပဲ။"}
+    ], "next_scene": "osho01_s03"},
+    {"id": "osho01_s03", "image": "story/osho01/bg/center.jpg", "lines": [
+      {"who": "narrator", "text": "၁၉၈၉ ခုနှစ်၊ ဖေဖော်ဝါရီလ ၂၇ ရက်။ ပူနားမြို့ အင်တာနေရှင်နယ်စင်တာ။"},
+      {"who": "osho", "text": "တရားဟောနေစဉ်မှာပဲ ဖြစ်သွားတာ။"},
+      {"who": "narrator", "text": "သူ့နောက်လိုက် ယောဂီ တစ်သောင်းကျော်က ရုတ်ချည်း ဘွဲ့ပေးလိုက်တယ်။"}
+    ], "next_scene": "osho01_s04"},
+    {"id": "osho01_s04", "image": "story/osho01/img/s04.jpg", "video_file": "story/osho01/vid/s04.mp4", "lines": [
+      {"who": "yogi", "text": "ဆရာ ရဂျနီရှ်... အိုရှိုး! အိုရှိုး!"},
+      {"who": "narrator", "text": "ယောဂီ တစ်သောင်းကျော်က သောင်းသောင်းဖြဖြ အော်လိုက်ကြတယ်။", "mood": "excited"},
+      {"who": "osho", "text": "အဲဒီအချိန်ကစပြီး အိုရှိုးဆိုတဲ့ နာမည် တွင်ခဲ့တယ်။", "mood": "happy"}
+    ], "next_scene": "osho01_s05"},
+    {"id": "osho01_s05", "image": "story/osho01/bg/center.jpg", "lines": [
+      {"who": "narrator", "text": "ဒါပေမယ့် အိုရှိုးဆိုတာ ဘာအဓိပ္ပာယ်လဲ။"},
+      {"who": "narrator", "text": "ဘာကြောင့် ဒီနာမည် မှည့်ခေါ်ရတာလဲ။", "mood": "wink"},
+      {"who": "narrator", "text": "စာဖတ်သူ အများစု မသိသေးတဲ့ ကိစ္စတစ်ရပ်။"}
+    ], "summary": "အိုရှိုးဆိုတဲ့ နာမည်ရဲ့ ဇာစ်မြစ်က ဘယ်ကလဲ။", "choices": [
+      {"text": "ဂျပန်ဘာသာကပါ 🔍", "next_scene": "osho01_s06"},
+      {"text": "အိန္ဒိယဘာသာကပါ 📖", "next_scene": "osho01_s05a", "note": "ခန့်မှန်းရတာက ဂျပန်ဘာသာစကားကနေ ဆင်းသက်လာတာပါ။"}
+    ]},
+    {"id": "osho01_s05a", "image": "story/osho01/bg/center.jpg", "lines": [
+      {"who": "narrator", "text": "ဟင်း၊ မှားတယ်။ ခန့်မှန်းရတာက ဂျပန်ဘာသာစကားကပါ။"},
+      {"who": "narrator", "text": "ဆက်ကြည့်ရအောင်။"}
+    ], "next_scene": "osho01_s06"},
+    {"id": "osho01_s06", "image": "story/osho01/bg/center.jpg", "lines": [
+      {"who": "narrator", "text": "ခန့်မှန်းရတာက ဂျပန်ဘာသာစကားက ဆင်းသက်လာတာ ဖြစ်နိုင်တယ်။"},
+      {"who": "narrator", "text": "ဂျပန်ဒဿန နယ်ပယ်က သူ့အတွေးအမြင်တွေကို လေးလေးစားစား ကြိုဆိုခဲ့တယ်။"},
+      {"who": "narrator", "text": "သူတို့ကပဲ အိုရှိုးလို့ စတင် သမုတ်ခဲ့ပုံ ရတယ်။"}
+    ], "next_scene": "osho01_s07"},
+    {"id": "osho01_s07", "image": "story/osho01/img/s07.jpg", "video_file": "story/osho01/vid/s07.mp4", "lines": [
+      {"who": "narrator", "text": "ဂျပန်ဘာသာစကားမှာ Osho ဆိုတာ ဘာလဲ။", "mood": "wink"},
+      {"who": "narrator", "text": "ကျောင်းထိုင် ဆရာတော်ကြီးလို့ အဓိပ္ပာယ်ရတယ်။", "mood": "excited"},
+      {"who": "narrator", "text": "၁၉၈၉ နောက်ပိုင်း အိုရှိုးဆိုတဲ့ အမည်ဟာ ကမ္ဘာတစ်ဝှမ်း ဖြတ်သန်းသွားခဲ့တယ်။"}
+    ], "next_scene": "osho01_s08"},
+    {"id": "osho01_s08", "image": "story/osho01/bg/center.jpg", "lines": [
+      {"who": "narrator", "text": "မကျန်းမမာတဲ့ကြားက အိုရှိုး ဆက်တရားပြနေတယ်။"},
+      {"who": "osho", "text": "၁၉၈၉ ဧပြီလကနေ ၁၉၉ဝ ဇန်နဝါရီ ၁၆ ရက်အထိ။"},
+      {"who": "narrator", "text": "အဖြူရောင် ဝတ်စုံအသင်းက နောက်လိုက်တပည့်တွေကို နေ့စဉ်မပျက် တရားပြနေတာ။"}
+    ], "next_scene": "osho01_s09"},
+    {"id": "osho01_s09", "image": "story/osho01/bg/center.jpg", "lines": [
+      {"who": "narrator", "text": "ဇန်နဝါရီ ၁၇ ရက်နေ့။ ရုတ်တရက် တရားမပြတော့ဘူး။"},
+      {"who": "osho", "text": "နှုတ်ဆက်ပါတယ်။ ငါ့အိပ်ဆောင်ကို ပြန်တော့မယ်။"},
+      {"who": "narrator", "text": "ဇန်နဝါရီ ၁၈ ရက်နေ့မှာ ဆရာဝန် တရားခန်းမကို ရောက်လာတယ်။", "mood": "wink"}
+    ], "next_scene": "osho01_s10"},
+    {"id": "osho01_s10", "image": "story/osho01/bg/center.jpg", "lines": [
+      {"who": "doctor", "text": "အိုရှိုး တရား မပြနိုင်တော့ပါဘူး။"},
+      {"who": "narrator", "text": "ဒီသတင်းကို ကြားရတဲ့ ယောဂီအပေါင်းဟာ စိတ်မကောင်းခြင်း များစွာ ဖြစ်နေဆဲ။"},
+      {"who": "yogi", "text": "ဆရာကြီး... မဖြစ်နိုင်ဘူး။"}
+    ], "next_scene": "osho01_s11"},
+    {"id": "osho01_s11", "image": "story/osho01/img/s11.jpg", "video_file": "story/osho01/vid/s11.mp4", "lines": [
+      {"who": "narrator", "text": "ဇန်နဝါရီလ ၁၉ ရက်နေ့ ညနေ ၅ နာရီ။", "mood": "excited"},
+      {"who": "narrator", "text": "ဆရာကြီးအိုရှိုး ဘဝတစ်ပါးသို့ ပြောင်းသွားခဲ့တယ်။"},
+      {"who": "yogi", "text": "ဆရာကြီး... တစ်သောင်းကျော်သော ကျွန်တော်တို့ရဲ့ ဆရာ။"}
+    ], "next_scene": "osho01_s12"},
+    {"id": "osho01_s12", "image": "story/osho01/bg/center.jpg", "lines": [
+      {"who": "narrator", "text": "သူက ကျေးလက်လူတန်းစား မိသားစုက မွေးဖွားခဲ့သူ။"},
+      {"who": "narrator", "text": "ငယ်ရွယ်စဉ်ကာလက ဂျိန်း ဘာသာဝင် တစ်ဦး ဖြစ်ခဲ့တယ်။"},
+      {"who": "narrator", "text": "သူ့လက်ရာတွေက ဗုဒ္ဓ၊ ဥပနိသျှဒ်ကျမ်း၊ ဂီတာကျမ်းစာ၊ မဟာဝီရကျမ်း၊ ဘဂဝါဂီတာ။"}
+    ], "next_scene": "osho01_s13"},
+    {"id": "osho01_s13", "image": "story/osho01/bg/center.jpg", "lines": [
+      {"who": "narrator", "text": "ကဗီရ၊ ဒါဒူ၊ ပလေတို၊ သုန္ဒရဒတ်၊ အရှ်တာဝကရ မဟာဂီတ၊ နိဗ္ဗာန် စတဲ့ စာအုပ်တွေလည်း ရှိတယ်။"},
+      {"who": "osho", "text": "ဗုဒ္ဓကို ငါ အရိုအသေ အပေးဆုံးပါ။", "mood": "happy"},
+      {"who": "narrator", "text": "သူ့ရေးသားဟောပြောချက်တွေမှာ ဒါကို တွေ့ရတယ်။"}
+    ], "next_scene": "osho01_s14"},
+    {"id": "osho01_s14", "image": "story/osho01/bg/center.jpg", "lines": [
+      {"who": "narrator", "text": "ဓမ္မပဒ ဂါထာကို သူ့အယူအဆသစ်နဲ့ အနက်ဖွင့်ပြီး ချဲ့ထွင် ရေးသားခဲ့တယ်။"},
+      {"who": "narrator", "text": "တစ်တွဲကို စာမျက်နှာ ၃ဝဝ ကျော်ရှိတဲ့ ဓမ္မပဒ ၁၂ တွဲ။", "mood": "excited"},
+      {"who": "narrator", "text": "ဒါက သူ့ရဲ့ ထာဝရ တည်မြဲနေသော ဓမ္မတရားပါ။"}
+    ], "next_scene": "osho01_s15"},
+    {"id": "osho01_s15", "image": "story/osho01/bg/center.jpg", "lines": [
+      {"who": "narrator", "text": "အိုရှိုးရဲ့ စကားတစ်ခွန်းကို အမြဲ သတိရ နေသင့်တယ်။"},
+      {"who": "osho", "text": "ရိုးစင်းတဲ့ အဓိပ္ပာယ်ဆိုတာ ရေနဲ့ လေလို ဖြစ်ရမယ်။"},
+      {"who": "osho", "text": "ဖြစ်နေတာတွေ ဖြစ်ပါစေ၊ တည်ရှိနေတာတွေ တည်ရှိပါစေ။", "mood": "happy"}
+    ], "next_scene": "osho01_s16"},
+    {"id": "osho01_s16", "image": "story/osho01/bg/center.jpg", "lines": [
+      {"who": "osho", "text": "တည်ရှိနေမှုကနေ တခြားကို ထွက်ပြေးဖို့ မကြိုးစားပါနဲ့။"},
+      {"who": "osho", "text": "ဖြစ်တည်မှုကို လက်ခံပါ၊ နားလည်ပါ၊ ဒီအတိုင်းပဲ နေထိုင်ပါ။"},
+      {"who": "narrator", "text": "ဒါကို လက်ခံခြင်း၊ နားလည်ခြင်း၊ ကျင့်ကြံအားထုတ်ခြင်းဖြင့် ပြောင်းလဲမှု ဖြစ်လာပါလိမ့်မယ်။"}
+    ], "next_scene": "osho01_q1"},
+    {"id": "osho01_q1", "type": "quiz", "question": "အိုရှိုးကို ဘယ်နှစ်နိုင်ငံက ပြည်ဝင်ခွင့် မပေးခဲ့သလဲ။", "options": ["၁၂ နိုင်ငံ", "၁၅ နိုင်ငံ", "၂၁ နိုင်ငံ", "၃၁ နိုင်ငံ"], "answer": 2, "hint": "ဂရိ၊ အီတလီ၊ ဆွစ်ဇာလန်... ရေတွက်ကြည့်", "reward_jigsaw": "p_osho01:1", "next_scene": "osho01_s17"},
+    {"id": "osho01_s17", "image": "story/osho01/bg/center.jpg", "lines": [
+      {"who": "narrator", "text": "ပြည်ဝင်ခွင့် မပေးတဲ့ နိုင်ငံတွေက ဘယ်လို နိုင်ငံတွေလဲ။"},
+      {"who": "narrator", "text": "ဂရိ၊ အီတလီ၊ ဆွစ်ဇာလန်၊ ဆွီဒင်..."}
+    ], "next_scene": "osho01_q2"},
+    {"id": "osho01_q2", "type": "quiz", "question": "ပြည်ဝင်ခွင့် မပေးတဲ့ နိုင်ငံတွေက ဘယ်လိုနိုင်ငံတွေလဲ။", "options": ["ကွန်မြူနစ်နိုင်ငံ", "ဒီမိုကရေစီနိုင်ငံ", "ဘာသာရေးနိုင်ငံ", "ဆိုရှယ်လစ်နိုင်ငံ"], "answer": 1, "hint": "အနောက်ဥရောပ အနိုင်ငံတွေ", "reward_jigsaw": "p_osho01:2", "next_scene": "osho01_s18"},
+    {"id": "osho01_s18", "image": "story/osho01/bg/center.jpg", "lines": [
+      {"who": "narrator", "text": "ဘယ်နေ့ ဘယ်နေရာမှာ အိုရှိုးလို့ ဘွဲ့ပေးခဲ့ကြသလဲ။"},
+      {"who": "narrator", "text": "၁၉၈၉ ခုနှစ်၊ ဖေဖော်ဝါရီလ ၂၇ ရက်။ ပူနားမြို့။"}
+    ], "next_scene": "osho01_q3"},
+    {"id": "osho01_q3", "type": "quiz", "question": "အိုရှိုးလို့ ဘွဲ့ပေးခဲ့တဲ့ နေ့က ဘယ်နေ့လဲ။", "options": ["ဇန်နဝါရီ ၁၉", "ဧပြီ ၁", "ဖေဖော်ဝါရီ ၂၇", "မတ် ၁၅"], "answer": 2, "hint": "ပူနားမြို့ အင်တာနေရှင်နယ်စင်တာ", "reward_jigsaw": "p_osho01:3", "next_scene": "osho01_s19"},
+    {"id": "osho01_s19", "image": "story/osho01/bg/center.jpg", "lines": [
+      {"who": "narrator", "text": "ဂျပန်ဘာသာစကားမှာ Osho ဆိုတာ ဘာအဓိပ္ပာယ်လဲ။"},
+      {"who": "narrator", "text": "အိုရှိုးရဲ့ အနက်အဓိပ္ပာယ်က..."}
+    ], "next_scene": "osho01_q4"},
+    {"id": "osho01_q4", "type": "quiz", "question": "ဂျပန်ဘာသာစကားမှာ Osho ဆိုတာ ဘာအဓိပ္ပာယ်လဲ။", "options": ["ကျောင်းထိုင် ဆရာတော်ကြီး", "ကမ္ဘာပတ် ခရီးသည်", "ဒဿန ပညာရှင်", "တရားဟောဆရာ"], "answer": 0, "hint": "ကျောင်းတိုက်နဲ့ ဆက်စပ်တယ်", "reward_jigsaw": "p_osho01:4", "next_scene": "osho01_end"},
+    {"id": "osho01_end", "type": "chapter_end", "subtitle": "ပြီးပါပြီ"}
+  ]
+}
