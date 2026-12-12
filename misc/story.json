@@ -1,7 +1,18 @@
 {
-  "title": "ဟင်းလင်းပြင်",
+  "title": "ဦးဦးအတီး၏ ဖတ်စရာများ",
   "video_enc": false,
   "stories": [
+       {
+      "id": "stosho",
+      "title": "အိုရှိုး ဆိုတာ ဘယ်သူလဲ",
+      "file": "story/stosho.json",
+      "v": 1,
+      "group": "အခန်း (၁)",
+      "enc": false,
+      "cover": "enc:mVz1jCVs6VH+L8sPjFkr4wUwEhFsCdoi1HDJsf/v4IMt9kSzaq93MFgwvod4y0xcodgiJzZJqh+hFJzbPHVyuffAwnyJUKQqPD7PQ0iRHZ+V8iemUDQAcedoqTh82jRyuy9guoWnCpJ1Ix7EGrWi8k7PAoGOj4EAV69rMIDYycE=",
+      "cover_v": 1,
+      "credit": "ဇာတ်လမ်း - ဦးဦးအတီး\nပုံ - ༺xxladyhug༻\nတေး - suno studio"
+    },
     {
       "id": "c01",
       "title": "ပထမဆိုတာ မရှိပါဘူး",
