@@ -6,7 +6,7 @@
       "id": "narrator",
       "name": "ဇာတ်ကြောင်းပြောသူ",
       "color": "#CFD8DC",
-      "image": "https://example.com/attapanya/char/narrator.png",
+      "image": "https://drive.usercontent.google.com/download?id=1rbKrl9jixjnyhrByPF_5w6ryn1NGBEgd&export=download",
       "voice": "story/attapanya/voice/narrator.mp3"
     },
     {
@@ -14,10 +14,10 @@
       "name": "ဆရာစိတ်ပညာ",
       "color": "#7CFC9A",
       "side": "right",
-      "image": "https://example.com/attapanya/char/psych.png",
+      "image": "https://drive.usercontent.google.com/download?id=1IalIF1Q1QtFvUeGuQCPrkurtuiw3scKU&export=download",
       "voice": "story/attapanya/voice/psych.mp3",
       "moods": {
-        "happy": "https://example.com/attapanya/char/psych_happy.png"
+        "happy": "https://drive.usercontent.google.com/download?id=1IalIF1Q1QtFvUeGuQCPrkurtuiw3scKU&export=download"
       }
     },
     {
@@ -25,7 +25,7 @@
       "name": "မိဘ",
       "color": "#FFB74D",
       "side": "left",
-      "image": "https://example.com/attapanya/char/parent.png",
+      "image": "https://drive.usercontent.google.com/download?id=1akcHUy_bSlM-Ss-OP_y0aRDMWsCknZRn&export=download",
       "voice": "story/attapanya/voice/parent.mp3"
     },
     {
@@ -33,10 +33,10 @@
       "name": "ကလေးငယ်",
       "color": "#64B5F6",
       "side": "right",
-      "image": "https://example.com/attapanya/char/child.png",
+      "image": "https://drive.usercontent.google.com/download?id=1ilDV_WADFn3k3PdNANTa5PaTBeuPmlfv&export=download",
       "voice": "story/attapanya/voice/child.mp3",
       "moods": {
-        "happy": "https://example.com/attapanya/char/child_happy.png"
+        "happy": "https://drive.usercontent.google.com/download?id=1ilDV_WADFn3k3PdNANTa5PaTBeuPmlfv&export=download"
       }
     },
     {
@@ -44,7 +44,7 @@
       "name": "ဆရာသမား",
       "color": "#BA68C8",
       "side": "left",
-      "image": "https://example.com/attapanya/char/mentor.png",
+      "image": "https://drive.usercontent.google.com/download?id=1XWQzMD5OkVg8-G6uzvBwjJFUMAzuXJxk&export=download",
       "voice": "story/attapanya/voice/mentor.mp3"
     }
   ],
@@ -52,7 +52,7 @@
     {
       "id": "p_attapanya",
       "title": "သင်ပုန်းဖြူနဲ့ မျှော်လင့်ချက်",
-      "image": "https://example.com/attapanya/puzzle.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1yrftI2LwaU4Mf6cdVr0RB3GVFybFiO8N&export=download",
       "grid": 2
     }
   ],
@@ -65,7 +65,7 @@
     },
     {
       "id": "attapanya_s01",
-      "image": "story/attapanya/img/s01.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1fYLioK6kC8rtZOvWF8MwyfOFd72IDbQW&export=download",
       "video_file": "story/attapanya/vid/s01.mp4",
       "sound": "story/attapanya/audio/s01.mp3",
       "lines": [
@@ -87,7 +87,7 @@
     },
     {
       "id": "attapanya_s02",
-      "image": "story/attapanya/bg/study_room.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1uZ_aWNWgWfSbG0w1XRNOi6IA-vtLJOs_&export=download",
       "lines": [
         {
           "who": "parent",
@@ -106,7 +106,7 @@
     },
     {
       "id": "attapanya_s03",
-      "image": "story/attapanya/bg/study_room.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1baQU7QK4MNkvEkrrduWrY0iUv1iTxedu&export=download",
       "lines": [
         {
           "who": "narrator",
@@ -141,7 +141,7 @@
     },
     {
       "id": "attapanya_s04",
-      "image": "story/attapanya/bg/hall.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1uZ_aWNWgWfSbG0w1XRNOi6IA-vtLJOs_&export=download",
       "lines": [
         {
           "who": "narrator",
@@ -160,7 +160,7 @@
     },
     {
       "id": "attapanya_s05",
-      "image": "story/attapanya/bg/hall.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1SyK3U1S6Dl1jnwqVGfs8gKtnELL0MkLd&export=download",
       "lines": [
         {
           "who": "narrator",
@@ -194,7 +194,7 @@
     },
     {
       "id": "attapanya_s06",
-      "image": "story/attapanya/bg/study_room.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1SyK3U1S6Dl1jnwqVGfs8gKtnELL0MkLd&export=download",
       "lines": [
         {
           "who": "narrator",
@@ -228,7 +228,7 @@
     },
     {
       "id": "attapanya_s06a",
-      "image": "story/attapanya/bg/hall.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1ph6mQ3V8b4aPgx9IKJAvjxaqcBwy4BJO&export=download",
       "lines": [
         {
           "who": "narrator",
@@ -239,7 +239,7 @@
     },
     {
       "id": "attapanya_s07",
-      "image": "story/attapanya/bg/study_room.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1uZ_aWNWgWfSbG0w1XRNOi6IA-vtLJOs_&export=download",
       "lines": [
         {
           "who": "narrator",
@@ -273,7 +273,7 @@
     },
     {
       "id": "attapanya_s08",
-      "image": "story/attapanya/img/s08.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1baQU7QK4MNkvEkrrduWrY0iUv1iTxedu&export=download",
       "video_file": "story/attapanya/vid/s08.mp4",
       "sound": "story/attapanya/audio/s08.mp3",
       "lines": [
