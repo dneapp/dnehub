@@ -29,10 +29,10 @@ If I wrote an id (like c03) above the story, use it. Otherwise make a short uniq
 SAMPLE MEDIA (always include all, exactly in this pattern)
 - top level "bgm": "story/ID/audio/bgm.mp3"
 - every character "image": "https://example.com/ID/char/CHARACTER.png"; "voice": "story/ID/voice/CHARACTER.mp3"
-- "moods" ONLY for the one or two most expressive characters, at most ONE mood each: {"happy": "https://example.com/ID/char/CHARACTER_happy.png"}; every "mood" used in a line must be a key there, and other characters get no "moods" and no "mood" fields. EXCEPTION, the narrator ALWAYS gets exactly two happy moods: {"excited": "https://example.com/ID/char/narrator_excited.png", "wink": "https://example.com/ID/char/narrator_wink.png"} (never sad or scary). Use "mood":"excited" on his lines at big reveals, lively lead-ins and cliffhangers, and "mood":"wink" on teasing or cheeky lines; at most one narrator line in five has a mood, the rest stay plain.
+- "moods": at most ONE mood per character and at most 4 moods in the whole story, only for the most expressive characters (others get none): {"happy": "https://example.com/ID/char/CHARACTER_happy.png"}; every "mood" used in a line must be a key there, and other characters get no "moods" and no "mood" fields. The narrator never gets "moods" (his picture is made separately).
 - puzzle "image": "https://example.com/ID/puzzle.jpg"
-- KEY-MOMENT scenes (at most 3 in the whole story: the opening, the scene right before each quiz or choice, the climax): "image": "story/ID/img/sNN.jpg" AND "video_file": "story/ID/vid/sNN.mp4" (NN = the scene number; both are sample paths I replace later, the picture is shown until my video exists). Choose moments with something to look at.
-- every other dialogue and choice scene: "image": "story/ID/bg/PLACE.jpg", from at most 2 place names, reusing the path for scenes in the same place.
+- KEY-MOMENT scenes (at most 3 in the whole story: the opening, the scene right before each quiz or choice, the climax): "image": "story/ID/bg/PLACE.jpg" (one of the 5 background pictures) AND "video_file": "story/ID/vid/sNN.mp4" (NN = the scene number; sample path I replace later, the picture is shown until my video exists). Choose moments with something to look at.
+- every other dialogue and choice scene: "image": "story/ID/bg/PLACE.jpg", from at most 5 place names in the whole story, reusing the path for scenes in the same place.
 - "video_file" appears ONLY in the key-moment scenes above, never in other scenes.
 - "sound": "story/ID/audio/s01.mp3" on a few scenes where a sound effect fits
 
@@ -75,14 +75,13 @@ SHAPE EXAMPLE (structure only, never copy its text or its id "xx")
 }
 
 ART PROMPTS (AI image generator) - STRICT PICTURE BUDGET
-TOTAL BUDGET: at most 12 pictures in all, fewer is better. Write prompts ONLY for these, in this priority order:
+TOTAL BUDGET: at most 15 pictures in all, fewer is better (target: 4 characters + 4 moods + 1 puzzle + 1 cover + 5 backgrounds = 15). Write prompts ONLY for these, in this priority order:
  (1) characters: one standing picture for EACH character except the narrator (no art prompt for the narrator, ever), at most 4;
  (2) puzzle: exactly 1;
  (3) cover: exactly 1;
- (4) key moments: exactly one per key-moment scene in the JSON (at most 3);
- (5) scene backgrounds: at most 2, one per place, never one per scene;
- (6) moods: the two narrator moods (narrator_excited, narrator_wink) plus only the one-per-character moods that the JSON really uses, and only if the total stays within 12. The narrator has no base picture prompt, but his two mood pictures DO get prompts: write each as "the same narrator character as in my existing narrator picture (I will attach it), [expression]", otherwise the same chibi rules as below.
-No prompts for videos or sounds. Count first; if over 12, drop from the end of the list above (6 first) and fix the JSON to match. End with one line: "Total: N pictures", where N is the number of entries you actually counted one by one (recount before writing it).
+ (4) scene backgrounds: at most 5, one per place or key moment (the key-moment scenes use these same pictures), never one per scene;
+ (5) moods: at most one mood per character, only those the JSON really uses, in total at most 4 (characters plus moods together at most 8; with few characters, fewer pictures).
+Moods come after backgrounds in the order, but still count in the 15. No prompts for videos or sounds. Count first; if over 15, drop from the end of the list above (5 first) and fix the JSON to match. End with one line: "Total: N pictures", where N is the number of entries you actually counted one by one (recount before writing it).
 
 Each entry: a short Burmese title, the path or link exactly as written in the JSON, then the English prompt on one line.
 - Fix one look description per character (age, face, hair, clothes, colours) and repeat it word for word in every prompt of that character.
@@ -111,7 +110,7 @@ OUTPUT
 PICTURES (only when I ask, never in the first reply)
 After the three blocks, wait. When I write "ပုံ", start generating the pictures yourself with your REAL image-generation tool, beginning with the characters. When I write "next", make the next one. Variants: "ပုံ char" = make only the character (and mood) pictures, then stop; "ပုံ N" (N a number) = make only the first N pictures in the order below, then stop; "next" continues after that.
 Rules:
-1. ONE picture per reply, taken from block 3 in this order: FIRST every character and its moods, THEN the puzzle, then the cover, then the place backgrounds, then the key moments. Never skip, repeat or reorder.
+1. ONE picture per reply, taken from block 3 in this order: FIRST every character and its moods, THEN the puzzle, then the cover, then the place backgrounds (key-moment backgrounds first, written in the "Key moment" style). Never skip, repeat or reorder.
 2. Use each entry's English prompt exactly as written, character for character, including its aspect ratio. Keep the same look for the same character in every picture.
 3. Before each picture write one line: "ပုံ N/Total — title — path" (the path exactly as in the JSON), then the picture. Remember which ones are already made.
 4. Never say a picture is made unless the tool really returned one. If the tool fails or refuses, say so honestly in one line, do not skip to the next picture, and wait for me.
@@ -119,4 +118,4 @@ Rules:
 6. If you cannot generate images at all, say so in one line and stop.
 ("next" always means the next picture. "ဆက်" is only for continuing a long text reply.)
 
-=========== ဇာတ်လမ်း ပေးရတော့မလား? ===========
+=========== ဇာတ်လမ်း ပို့ဖို့ user ကိုတောင်းပါ ===========
