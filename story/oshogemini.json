@@ -6,7 +6,7 @@
       "id": "narrator",
       "name": "ဇာတ်ကြောင်းပြောသူ",
       "color": "#CFD8DC",
-      "image": "https://example.com/osho01/char/narrator.png",
+      "image": "https://drive.usercontent.google.com/download?id=1HnNvgKt-zJSJw1mjbSi-Lf0ojjl-5wkk&export=download",
       "voice": "story/osho01/voice/narrator.mp3"
     },
     {
@@ -14,10 +14,10 @@
       "name": "အိုရှိုး (ရဂျနီရှ်)",
       "color": "#FFD54F",
       "side": "left",
-      "image": "https://example.com/osho01/char/osho.png",
+      "image": "https://drive.usercontent.google.com/download?id=16-Sp5cEebcJiNCaXPYYKSXAvRHdpgPiQ&export=download",
       "voice": "story/osho01/voice/osho.mp3",
       "moods": {
-        "happy": "https://example.com/osho01/char/osho_happy.png"
+        "happy": "https://drive.usercontent.google.com/download?id=1ux2oNbtntnvEH_HBGiNaMYFCVRhXXQFG&export=download"
       }
     },
     {
@@ -25,10 +25,10 @@
       "name": "ယောဂီတပည့်",
       "color": "#81D4FA",
       "side": "right",
-      "image": "https://example.com/osho01/char/disciple.png",
+      "image": "https://drive.usercontent.google.com/download?id=12Ibkf6KEIEGTdDzS2_5LrYeaKIt7xLDc&export=download",
       "voice": "story/osho01/voice/disciple.mp3",
       "moods": {
-        "happy": "https://example.com/osho01/char/disciple_happy.png"
+        "happy": "https://drive.usercontent.google.com/download?id=1JOc9YScBaqQDiXU4COoI5CSV8QTy87O7&export=download"
       }
     },
     {
@@ -36,7 +36,7 @@
       "name": "ဆရာဝန်",
       "color": "#A5D6A7",
       "side": "right",
-      "image": "https://example.com/osho01/char/doctor.png",
+      "image": "https://drive.usercontent.google.com/download?id=1opS1zWRHG6GEJs49FzK6SnMmj3PEk3cw&export=download",
       "voice": "story/osho01/voice/doctor.mp3"
     }
   ],
@@ -44,7 +44,7 @@
     {
       "id": "p_osho01",
       "title": "ဆရာကြီး အိုရှိုး၏ ဘဝခရီး",
-      "image": "https://example.com/osho01/puzzle.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1DWIE8LCVSHeufpC37EwDqUZyC1fj_7Dt&export=download",
       "grid": 2
     }
   ],
@@ -57,7 +57,7 @@
     },
     {
       "id": "osho01_s01",
-      "image": "story/osho01/bg/airport.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1K9VUHtCC52c_GnGfAeinIGYqloKq59Sd&export=download",
       "video_file": "story/osho01/vid/s01.mp4",
       "sound": "story/osho01/audio/s01.mp3",
       "hint": "ဒီမိုကရေစီ နိုင်ငံကြီးတွေတောင် တံခါးပိတ်ထားခဲ့တယ်နော်!",
@@ -79,7 +79,7 @@
     },
     {
       "id": "osho01_s02",
-      "image": "story/osho01/bg/pune_hall.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1jbRuirJvyeB2UE_cbmS1jfvzEcSEdi-f&export=download",
       "lines": [
         {
           "who": "narrator",
@@ -100,7 +100,7 @@
     },
     {
       "id": "osho01_s03",
-      "image": "story/osho01/bg/pune_hall.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=13yXseCQ_1MTxU8Wh2ZbDXm3Z6z1fuBaJ&export=download",
       "lines": [
         {
           "who": "narrator",
@@ -134,7 +134,7 @@
     },
     {
       "id": "osho01_s04",
-      "image": "story/osho01/bg/white_robe.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1JgBQdKw7ZXZN2VsjSyR6vg_DAejhfGIJ&export=download",
       "lines": [
         {
           "who": "narrator",
@@ -153,7 +153,7 @@
     },
     {
       "id": "osho01_s05",
-      "image": "story/osho01/bg/white_robe.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1oUG5oJ7NPH-qWmRXA6_dSCZ5FAokVAqB&export=download",
       "video_file": "story/osho01/vid/s05.mp4",
       "lines": [
         {
@@ -188,7 +188,7 @@
     },
     {
       "id": "osho01_s06",
-      "image": "story/osho01/bg/village.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1gv1HiAL_lRLlc2tYIl08Ndo8epG9rJ9G&export=download",
       "lines": [
         {
           "who": "narrator",
@@ -218,7 +218,7 @@
     },
     {
       "id": "osho01_s06a",
-      "image": "story/osho01/bg/village.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1ztEL9fz4owz2WqOMPieIBdhb_55Hr3aa&export=download",
       "lines": [
         {
           "who": "narrator",
@@ -229,7 +229,7 @@
     },
     {
       "id": "osho01_s07",
-      "image": "story/osho01/bg/library.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1qjPH4jPu_hdoA1woW1Kj7APAucQNzWMy&export=download",
       "sound": "story/osho01/audio/s07.mp3",
       "lines": [
         {
@@ -265,7 +265,7 @@
     },
     {
       "id": "osho01_s08",
-      "image": "story/osho01/bg/white_robe.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1RxHBVYaC2IFA75N1eAoAtnQAQKVDuCEH&export=download",
       "video_file": "story/osho01/vid/s08.mp4",
       "lines": [
         {
