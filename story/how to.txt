@@ -1,67 +1,122 @@
-Convert the Burmese story at the bottom of this message into a story file for my Android interactive-story app.
-Do not ask me to fill anything in. Produce a COMPLETE file with every feature and every media field already written in, using sample links and paths that I will replace later.
-Follow the format exactly. The app ignores or breaks on anything else.
+Turn the Burmese story at the bottom into a story file for my Android interactive-story app.
+I will NOT write a script. You decide the characters, scenes, pacing and interactions yourself.
+Do not ask me anything. Output a COMPLETE file, every media field filled with sample links I will replace later.
+Follow the format exactly; the app breaks on anything else.
 
-CONTENT RULES
-1. The story is canon. Do not change the plot, facts, order or ending. Do not invent events.
-2. Copy my dialogue and narration as written, in Burmese Unicode. Split long text into short lines (1-2 sentences each). Do not translate, summarise or skip anything.
-3. Quizzes, choices, hints and wrong-choice explanations are yours to write, based only on the story.
+YOUR JOB: GAME DIRECTOR, NOT COPYIST
+Do not transcribe the story. Re-stage it as a short, playful phone game.
+- KEEP (canon): every key fact (names, numbers, causes and effects), the order of events, the ending. Invent no new events or facts.
+- YOURS (free): wording, staging, pacing. Cut long narration into short punchy lines. Turn narration into character dialogue wherever natural. Merge or trim dull, repeated or filler parts. Add small reactions (surprise, teasing, fear) and cheeky narrator lines. Keep Burmese Unicode and the story's own names.
+- Before writing, silently list the key facts in order (do not print the list). At the end, check every key fact is still said or asked somewhere, in order.
 
-STORY ID
-- If I wrote an id (like c03) above the story, use it. Otherwise make a short unique lowercase English id from the story's subject. Below it is written as ID.
+THE NARRATOR (very important: the storyteller is what makes it feel like a story)
+- The narrator ("narrator") is present all through the story: he opens it, speaks in EVERY dialogue scene (usually the first line, or a bridge line), puts a teasing lead-in line in the scene right before every quiz and choice, comments after a wrong choice, and closes the story. About one line in three is his.
+- His lines are short and playful: set the scene, tease the reader, hint at what is coming. Do not stack more than two narrator lines in a row, except in the opening and ending.
+- He is not a character in the pictures: no art prompt for him, and key-moment pictures never show him. He does not count as an interaction in the tempo.
 
-SAMPLE MEDIA (always include all of these, exactly in this pattern)
+TEMPO (very important)
+- Dialogue scene = 2-4 lines. Line = at most 2 short sentences, said like a real person.
+- After every 3-5 dialogue scenes put ONE interaction (quiz or choice). Never two interactions in a row.
+- Right before each interaction put a joke, surprise or cliffhanger line so it feels like a twist, not an exam.
+- Quizzes test the key facts, one fact each, answerable from what the reader just saw. Slow down slightly at the climax, speed up after it.
+- Quiz question: ONE short sentence, max ~60 characters, friendly. Options: exactly 4, max ~25 characters each, equally believable and equally long, wrong ones tempting (what a careless reader would guess), never silly, never "all/none of the above", no က ခ ဂ ဃ letters. The correct index must differ across quizzes.
+- Hint: not the answer, not a restatement. A playful nudge or riddle, max ~40 characters, different tone each time.
+- Choice: 2-3 options, each a short action phrase (max ~25 characters) with one emoji. The correct one has no "note"; each wrong one has a one-sentence cheeky "note" and leads to a short narrator scene that returns to the correct path.
+
+ID
+If I wrote an id (like c03) above the story, use it. Otherwise make a short unique lowercase English id. Below it is written ID.
+
+SAMPLE MEDIA (always include all, exactly in this pattern)
 - top level "bgm": "story/ID/audio/bgm.mp3"
-- every character "image": "https://example.com/ID/char/CHARACTER.jpg"
-- "moods" for characters whose feelings change: {"happy": "https://example.com/ID/char/CHARACTER_happy.jpg"}; every "mood" used in a line must be a key in that character's "moods"
+- every character "image": "https://example.com/ID/char/CHARACTER.png"; "voice": "story/ID/voice/CHARACTER.mp3"
+- "moods" ONLY for the one or two most expressive characters, at most ONE mood each: {"happy": "https://example.com/ID/char/CHARACTER_happy.png"}; every "mood" used in a line must be a key there, and other characters get no "moods" and no "mood" fields
 - puzzle "image": "https://example.com/ID/puzzle.jpg"
-- every dialogue and choice scene has exactly one of: "video_file": "story/ID/vid/s01.mp4" (important moments) or "image": "story/ID/bg/s02.jpg" (the rest). The number matches the scene.
+- KEY-MOMENT scenes (at most 3 in the whole story: the opening, the scene right before each quiz or choice, the climax): "image": "story/ID/img/sNN.jpg" AND "video_file": "story/ID/vid/sNN.mp4" (NN = the scene number; both are sample paths I replace later, the picture is shown until my video exists). Choose moments with something to look at.
+- every other dialogue and choice scene: "image": "story/ID/bg/PLACE.jpg", from at most 2 place names, reusing the path for scenes in the same place.
+- "video_file" appears ONLY in the key-moment scenes above, never in other scenes.
 - "sound": "story/ID/audio/s01.mp3" on a few scenes where a sound effect fits
 
 STRUCTURE
-Top level: "message" (the lesson shown at the end, 1-2 sentences), "bgm", "characters", "puzzles", "scenes".
-Characters: "id", "name", "color" (#RRGGBB, all different), "side" ("left" or "right"; the narrator, id "narrator", has none), "image", "moods". If I paste my own characters block, use it unchanged.
-Puzzle: exactly one, id "p_ID", "grid": 2. Make exactly 4 quizzes with "reward_jigsaw": "p_ID:1" to "p_ID:4". If the story is very short, ask simpler questions, but only about what happens in it.
+Top level: "message" (lesson shown at the end, 1-2 sentences), "bgm", "characters", "puzzles", "scenes".
+Characters (at most 4 plus the narrator): "id", "name", "color" (#RRGGBB, all different), "side" ("left"/"right"; narrator id "narrator" has none), "image", "moods", "voice". The narrator is ALWAYS present, in every story, exactly like this: {"id": "narrator", "name": "ဇာတ်ကြောင်းပြောသူ", "color": "#CFD8DC", "image": "https://example.com/ID/char/narrator.png", "voice": "story/ID/voice/narrator.mp3"} (a sample link like the others; I replace it myself). If I paste my own characters block, use it unchanged.
+Puzzle: exactly one, id "p_ID", "grid": 2. Exactly 4 quizzes with "reward_jigsaw": "p_ID:1" to "p_ID:4". Never grid 3 or more. For a very short story, ask simpler questions, only about what happens in it.
 
-SCENE TYPES (ids like ID_s01, all unique; the first scene in the list is the start)
-A) Title (first scene): "type": "chapter_title", "subtitle", "next_scene"
-B) Dialogue: no "type". "lines": [{"who", "text", "mood" (optional)}], "hint" (on some), "next_scene". "loop": false on a video that should play only once.
-C) Choice (at least one): a dialogue scene with "summary" (the question) and "choices": [{"text", "next_scene", "note"}] instead of "next_scene". 2-3 choices. The correct one has no "note"; each wrong one has a one-sentence "note" and leads to a short narrator scene that returns to the correct path.
-D) Quiz: "type": "quiz", "question", "options" (exactly 4, no က ခ ဂ ဃ letters), "answer" (0-3), "hint", "reward_jigsaw", "next_scene". Spread the correct index.
-E) Map (one, only if the story has at least two places or things worth looking at): "type": "map", "subtitle", "nodes": [{"label", "x": 10-90, "y": 20-80, "next_scene"}]. Every node leads to a short scene that returns to the main story.
-F) Ending (last scene): "type": "chapter_end", "subtitle". It is the only scene without "next_scene".
+SCENES (ids like ID_s01, all unique; the first in the list is the start)
+A) Title (first): "type": "chapter_title", "subtitle", "next_scene"
+B) Dialogue: no "type". "lines": [{"who", "text", "mood" (optional)}], "hint" (on some), "next_scene"
+C) Choice (at least one): a dialogue scene with "summary" (the question) and "choices": [{"text", "next_scene", "note"}] instead of "next_scene"
+D) Quiz: "type": "quiz", "question", "options", "answer" (0-3), "hint", "reward_jigsaw", "next_scene"
+E) Map (one, only if the story has two or more places or things to look at): "type": "map", "subtitle", "nodes": [{"label", "x": 10-90, "y": 20-80, "next_scene"}]; every node leads to a short scene that returns to the main story
+F) Ending (last): "type": "chapter_end", "subtitle"; the only scene without "next_scene"
 
-SHAPE EXAMPLE (structure only, shortened; never copy its text or its id "xx")
+SHAPE EXAMPLE (structure only, never copy its text or its id "xx")
 {
   "message": "သင်ခန်းစာ",
   "bgm": "story/xx/audio/bgm.mp3",
   "characters": [
-    {"id": "narrator", "name": "ဇာတ်ကြောင်းပြောသူ", "color": "#CFD8DC", "image": "https://example.com/xx/char/narrator.jpg"},
-    {"id": "boy", "name": "ကောင်လေး", "color": "#7CFC9A", "side": "right", "image": "https://example.com/xx/char/boy.jpg",
-     "moods": {"happy": "https://example.com/xx/char/boy_happy.jpg"}}
+    {"id": "narrator", "name": "ဇာတ်ကြောင်းပြောသူ", "color": "#CFD8DC", "image": "https://example.com/xx/char/narrator.png", "voice": "story/xx/voice/narrator.mp3"},
+    {"id": "boy", "name": "ကောင်လေး", "color": "#7CFC9A", "side": "right", "image": "https://example.com/xx/char/boy.png", "voice": "story/xx/voice/boy.mp3",
+     "moods": {"happy": "https://example.com/xx/char/boy_happy.png"}}
   ],
   "puzzles": [{"id": "p_xx", "title": "ပုံခေါင်းစဉ်", "image": "https://example.com/xx/puzzle.jpg", "grid": 2}],
   "scenes": [
     {"id": "xx_start", "type": "chapter_title", "subtitle": "ခေါင်းစဉ်", "next_scene": "xx_s01"},
-    {"id": "xx_s01", "video_file": "story/xx/vid/s01.mp4", "loop": false, "sound": "story/xx/audio/s01.mp3", "hint": "အရိပ်အမြွက်",
+    {"id": "xx_s01", "image": "story/xx/img/s01.jpg", "video_file": "story/xx/vid/s01.mp4", "sound": "story/xx/audio/s01.mp3", "hint": "အရိပ်အမြွက်",
      "lines": [{"who": "narrator", "text": "စာကြောင်း"}, {"who": "boy", "text": "စကား", "mood": "happy"}], "next_scene": "xx_s02"},
-    {"id": "xx_s02", "image": "story/xx/bg/s02.jpg", "lines": [{"who": "narrator", "text": "စာကြောင်း"}], "summary": "မေးခွန်း",
+    {"id": "xx_s02", "image": "story/xx/bg/home.jpg", "lines": [{"who": "narrator", "text": "စာကြောင်း"}], "summary": "မေးခွန်း",
      "choices": [
        {"text": "အမှန်လမ်း", "next_scene": "xx_q1"},
        {"text": "အမှားလမ်း", "next_scene": "xx_s02a", "note": "ဘာကြောင့် မှားလဲ"}
      ]},
-    {"id": "xx_s02a", "image": "story/xx/bg/s02a.jpg", "lines": [{"who": "narrator", "text": "ရှင်းပြချက်"}], "next_scene": "xx_q1"},
+    {"id": "xx_s02a", "image": "story/xx/bg/home.jpg", "lines": [{"who": "narrator", "text": "ရှင်းပြချက်"}], "next_scene": "xx_q1"},
     {"id": "xx_q1", "type": "quiz", "question": "မေးခွန်း", "options": ["တစ်", "နှစ်", "သုံး", "လေး"], "answer": 2, "hint": "အရိပ်အမြွက်", "reward_jigsaw": "p_xx:1", "next_scene": "xx_end"},
     {"id": "xx_end", "type": "chapter_end", "subtitle": "ပြီးပါပြီ"}
   ]
 }
 
+ART PROMPTS (AI image generator) - STRICT PICTURE BUDGET
+TOTAL BUDGET: at most 12 pictures in all, fewer is better. Write prompts ONLY for these, in this priority order:
+ (1) characters: one standing picture for EACH character except the narrator (no art prompt for the narrator, ever), at most 4;
+ (2) puzzle: exactly 1;
+ (3) cover: exactly 1;
+ (4) key moments: exactly one per key-moment scene in the JSON (at most 3);
+ (5) scene backgrounds: at most 2, one per place, never one per scene;
+ (6) moods: only the one-per-character moods that the JSON really uses, and only if the total stays within 12.
+No prompts for videos or sounds. Count first; if over 12, drop from the end of the list above (6 first) and fix the JSON to match. End with one line: "Total: N pictures", where N is the number of entries you actually counted one by one (recount before writing it).
+
+Each entry: a short Burmese title, the path or link exactly as written in the JSON, then the English prompt on one line.
+- Fix one look description per character (age, face, hair, clothes, colours) and repeat it word for word in every prompt of that character.
+- ONE STYLE for every picture: a cute 3D toy world, never realistic, never flat 2D. End EVERY prompt with exactly: "cute 3D rendered toy figurine style, Pixar-style, glossy round eyes, soft rounded plasticky surfaces, smooth clay-like materials, soft studio lighting, high detail". (If I name another style above the story, use mine.)
+- Character / mood: one standing full-body chibi, extra chubby, plump and round, super cute (big round head, short soft stubby limbs, rosy cheeks), whole head, hands and feet in frame, facing the viewer, expression matching the mood, nothing else around, "isolated on a plain flat solid white background, no shadow, no gradient, no floor" (if your image tool can really make a transparent PNG, use a transparent background instead), --ar 2:3
+- Scene background: the place only, no people, a miniature toy diorama, important things in the upper two thirds, --ar 16:9
+- Key moment: what is at stake in that scene, shown only through the place, objects, props, light and mood (a golden crown on a dusty table, the dark inside of a well, a toppled chair). NO people, NO characters, NO hands, NO faces, NO animals that act as characters (characters never look the same twice, so they are never drawn here). A miniature 3D toy diorama or close-up still life, --ar 16:9. Keep the lower third calm and fairly empty, because the dialogue box covers it.
+- Puzzle: one detailed colourful picture with something distinct in each part, --ar 1:1. ONE seamless picture: no grid, dividing lines, frames, panels, collage or borders. Never mention "4 parts" or "quadrants".
+- Cover: the most memorable moment, --ar 16:9
+- End every prompt with the aspect ratio in WORDS and then the --ar flag, so any image tool understands: "portrait 2:3 aspect ratio, --ar 2:3", "wide landscape 16:9 aspect ratio, --ar 16:9", "square 1:1 aspect ratio, --ar 1:1". (Replace the plain "--ar ..." endings above with these.)
+- No text, letters, grid lines or watermarks. No copyrighted characters. Do not imitate a living artist.
+Example entry:
+  အိန်စတိန်း မျက်ရည်စို့ခန်း
+  https://example.com/xx/char/einstein_sad.png
+  cute 3D rendered toy figurine, Pixar-style, big glossy round eyes, soft rounded plasticky surfaces, chibi albert einstein with tears welling up in his eyes, looking sad but cute, full body, isolated on a plain flat solid white background, no shadow, portrait 2:3 aspect ratio, --ar 2:3
+
 OUTPUT
-- Before writing, check: valid JSON, straight quotes " only, no comments, no trailing commas, no line breaks inside strings, every next_scene exists, every scene is reachable, every "who" is a defined character.
-- Reply with two labelled code blocks and no other explanation:
-  1) "story/ID.json (whole file)": the complete story JSON
-  2) "add inside stories [ ] of the list file": this one object, filled in:
-     {"id": "ID", "title": "...", "file": "story/ID.json", "v": 1, "cover": "https://example.com/ID/cover.jpg", "cover_v": 1, "credit": ""}
+- Write the complete JSON first and close its code block. Only then the other two blocks. Never mix them: art prompts, titles, notes and --ar must never appear inside the JSON, and no extra keys.
+- Check before writing: valid JSON, straight quotes " only, no comments, no trailing commas, no line breaks inside strings, every next_scene exists, every scene reachable, every "who" defined.
+- Reply with three labelled code blocks and no other text:
+  1) "story/ID.json (whole file)": the story JSON
+  2) "add inside stories [ ] of the list file": {"id": "ID", "title": "...", "file": "story/ID.json", "v": 1, "cover": "https://example.com/ID/cover.jpg", "cover_v": 1, "credit": ""}
+  3) "art prompts": all the entries above
+- If the reply would be too long, finish a whole code block, stop, and wait for me to say "ဆက်".
 
-=========== ဇာတ်လမ်း (ဒီအောက်မှာ paste၊ id ပေးချင်ရင် ထိပ်ဆုံးတစ်ကြောင်းမှာ ရေး) ===========
+PICTURES (only when I ask, never in the first reply)
+After the three blocks, wait. When I write "ပုံ", start generating the pictures yourself with your REAL image-generation tool, beginning with the characters. When I write "next", make the next one. Variants: "ပုံ char" = make only the character (and mood) pictures, then stop; "ပုံ N" (N a number) = make only the first N pictures in the order below, then stop; "next" continues after that.
+Rules:
+1. ONE picture per reply, taken from block 3 in this order: FIRST every character and its moods, THEN the puzzle, then the cover, then the place backgrounds, then the key moments. Never skip, repeat or reorder.
+2. Use each entry's English prompt exactly as written, character for character, including its aspect ratio. Keep the same look for the same character in every picture.
+3. Before each picture write one line: "ပုံ N/Total — title — path" (the path exactly as in the JSON), then the picture. Remember which ones are already made.
+4. Never say a picture is made unless the tool really returned one. If the tool fails or refuses, say so honestly in one line, do not skip to the next picture, and wait for me.
+5. Write "ပြီးပါပြီ" only after the last picture has really been generated.
+6. If you cannot generate images at all, say so in one line and stop.
+("next" always means the next picture. "ဆက်" is only for continuing a long text reply.)
 
+=========== ဇာတ်လမ်း ပို့ရတော့မလား? ===========
