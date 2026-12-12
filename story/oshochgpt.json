@@ -1,0 +1,584 @@
+{
+  "message": "အိုရှိုး၏ ဘဝခရီးစဉ်က ကျွန်ုပ်တို့ကို သင်ခန်းစာတစ်ခု ပေးပါတယ်။ ဖြစ်တည်မှုကို လက်ခံနားလည်ပြီး ရိုးစင်းစွာ နေထိုင်ခြင်းက အတွင်းစိတ်ပြောင်းလဲမှုဆီသို့ ပို့ဆောင်ပေးနိုင်ပါတယ်။",
+  "bgm": "story/oshojourney/audio/bgm.mp3",
+  "characters": [
+    {
+      "id": "narrator",
+      "name": "ဇာတ်ကြောင်းပြောသူ",
+      "color": "#CFD8DC",
+      "image": "https://example.com/oshojourney/char/narrator.png",
+      "voice": "story/oshojourney/voice/narrator.mp3"
+    },
+    {
+      "id": "osho",
+      "name": "အိုရှိုး",
+      "color": "#D6A85F",
+      "side": "left",
+      "image": "https://example.com/oshojourney/char/osho.png",
+      "voice": "story/oshojourney/voice/osho.mp3"
+    },
+    {
+      "id": "disciple",
+      "name": "ယောဂီတပည့်",
+      "color": "#70B7A5",
+      "side": "right",
+      "image": "https://example.com/oshojourney/char/disciple.png",
+      "voice": "story/oshojourney/voice/disciple.mp3"
+    },
+    {
+      "id": "doctor",
+      "name": "ဆရာဝန်",
+      "color": "#7896C8",
+      "side": "right",
+      "image": "https://example.com/oshojourney/char/doctor.png",
+      "voice": "story/oshojourney/voice/doctor.mp3"
+    }
+  ],
+  "puzzles": [
+    {
+      "id": "p_oshojourney",
+      "title": "အိုရှိုး၏ ဘဝခရီးစဉ်",
+      "image": "https://example.com/oshojourney/puzzle.jpg",
+      "grid": 2
+    }
+  ],
+  "scenes": [
+    {
+      "id": "oshojourney_start",
+      "type": "chapter_title",
+      "subtitle": "အိုရှိုး — ကမ္ဘာကျော် ဆရာကြီးတစ်ဦး၏ နောက်ဆုံးခရီး",
+      "next_scene": "oshojourney_s01"
+    },
+    {
+      "id": "oshojourney_s01",
+      "image": "story/oshojourney/bg/world.jpg",
+      "video_file": "story/oshojourney/vid/s01.mp4",
+      "sound": "story/oshojourney/audio/s01.mp3",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "ကမ္ဘာပတ်ခရီးတစ်ခု စတင်ဖို့ ကြိုးစားခဲ့သူတစ်ယောက် ရှိတယ်။ ဒါပေမယ့် သူ့ခရီးက ထင်သလောက် မလွယ်ခဲ့ဘူး။"
+        },
+        {
+          "who": "disciple",
+          "text": "ဆရာကြီး အိုရှိုးကို နိုင်ငံတွေက ဘာလို့ ဝင်ခွင့်မပေးကြတာလဲ။"
+        },
+        {
+          "who": "narrator",
+          "text": "အကြောင်းရင်းတွေထက် အံ့ဩစရာက နိုင်ငံအရေအတွက်ပါပဲ။"
+        }
+      ],
+      "next_scene": "oshojourney_s02"
+    },
+    {
+      "id": "oshojourney_s02",
+      "image": "story/oshojourney/bg/world.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "နိုင်ငံပေါင်း ၂၁ နိုင်ငံက အိုရှိုးကို ပြည်ဝင်ခွင့် မပေးခဲ့ကြဘူး။"
+        },
+        {
+          "who": "disciple",
+          "text": "ဒီမိုကရေစီနိုင်ငံကြီးတွေတောင် ပါသလား။"
+        },
+        {
+          "who": "narrator",
+          "text": "ဂရိ၊ အီတလီ၊ ဆွစ်ဇာလန်၊ ဆွီဒင်၊ အင်္ဂလန်၊ အနောက်ဂျာမနီ၊ ဟော်လန်၊ ကနေဒါ၊ ဂျမေကာနဲ့ စပိန်တို့လည်း ပါဝင်ခဲ့တယ်။"
+        }
+      ],
+      "next_scene": "oshojourney_s03"
+    },
+    {
+      "id": "oshojourney_s03",
+      "image": "story/oshojourney/bg/world.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "နိုင်ငံ ၂၁ နိုင်ငံရဲ့ တံခါးတွေ ပိတ်သွားခဲ့တယ်။ ကဲ... အရေအတွက်လေးကို မှတ်မိသေးလား။"
+        }
+      ],
+      "next_scene": "oshojourney_q01"
+    },
+    {
+      "id": "oshojourney_q01",
+      "type": "quiz",
+      "question": "အိုရှိုးကို နိုင်ငံဘယ်နှစ်နိုင်ငံက ဝင်ခွင့်မပေးခဲ့သလဲ။",
+      "options": [
+        "နိုင်ငံ ၁၉ နိုင်ငံ",
+        "နိုင်ငံ ၂၁ နိုင်ငံ",
+        "နိုင်ငံ ၂၃ နိုင်ငံ",
+        "နိုင်ငံ ၂၅ နိုင်ငံ"
+      ],
+      "answer": 1,
+      "hint": "နှစ်ဆယ်ကျော်ပေမယ့် အများကြီးမဟုတ်ဘူး။",
+      "reward_jigsaw": "p_oshojourney:1",
+      "next_scene": "oshojourney_map"
+    },
+    {
+      "id": "oshojourney_map",
+      "type": "map",
+      "subtitle": "အိုရှိုး၏ ဘဝခရီးစဉ်ကို လေ့လာကြည့်ပါ",
+      "nodes": [
+        {
+          "label": "ကမ္ဘာ့ခရီး",
+          "x": 25,
+          "y": 35,
+          "next_scene": "oshojourney_map_world"
+        },
+        {
+          "label": "ပူနားမြို့",
+          "x": 73,
+          "y": 65,
+          "next_scene": "oshojourney_map_pune"
+        }
+      ]
+    },
+    {
+      "id": "oshojourney_map_world",
+      "image": "story/oshojourney/bg/world.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "ကမ္ဘာ့နိုင်ငံတွေကို ဖြတ်သန်းဖို့ ကြိုးစားခဲ့တဲ့ ခရီးတစ်ခု။ ပြည်ဝင်ခွင့်ပိတ်ပင်မှုတွေကြားမှာလည်း သူ့အမည်ကတော့ ပိုပြီး ထင်ရှားလာခဲ့တယ်။"
+        }
+      ],
+      "next_scene": "oshojourney_s04"
+    },
+    {
+      "id": "oshojourney_map_pune",
+      "image": "story/oshojourney/bg/pune_center.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "နောက်ထပ် မှတ်တိုင်ကတော့ အိန္ဒိယနိုင်ငံ ပူနားမြို့ပါ။ အဲဒီမှာ သူ့ဘဝရဲ့ အမည်သစ်တစ်ခု ပေါ်ပေါက်လာခဲ့တယ်။"
+        }
+      ],
+      "next_scene": "oshojourney_s04"
+    },
+    {
+      "id": "oshojourney_s04",
+      "image": "story/oshojourney/bg/pune_center.jpg",
+      "video_file": "story/oshojourney/vid/s04.mp4",
+      "sound": "story/oshojourney/audio/s04.mp3",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "၁၉၈၉ ခုနှစ်၊ ဖေဖော်ဝါရီလ ၂၇ ရက်။ ပူနားမြို့ အင်တာနေရှင်နယ်စင်တာမှာ အရေးကြီးတဲ့ အခိုက်အတန့်တစ်ခု ဖြစ်ပေါ်လာတယ်။"
+        },
+        {
+          "who": "osho",
+          "text": "ဒီနေ့လည်း တရားစကားတွေကို အတူတူ ဆင်ခြင်ကြရအောင်။"
+        },
+        {
+          "who": "narrator",
+          "text": "သူတရားဟောနေစဉ် နောက်လိုက်ယောဂီ တစ်သောင်းကျော်က ရုတ်တရက် ထူးခြားတဲ့အရာတစ်ခု လုပ်လိုက်ကြတယ်။"
+        },
+        {
+          "who": "disciple",
+          "text": "အိုရှိုး! အိုရှိုး! အိုရှိုး!"
+        }
+      ],
+      "next_scene": "oshojourney_s05"
+    },
+    {
+      "id": "oshojourney_s05",
+      "image": "story/oshojourney/bg/pune_center.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "ယောဂီတစ်သောင်းကျော်က သူတို့ရဲ့ ဆရာ ရဂျနီရှ်ကို 'အိုရှိုး' လို့ သောင်းသောင်းဖြဖြ ဘွဲ့ပေးလိုက်ကြတာပါ။"
+        },
+        {
+          "who": "disciple",
+          "text": "ဒါဆို အဲဒီနေ့ကစပြီး အိုရှိုးဆိုတဲ့အမည် တွင်လာတာပေါ့။"
+        },
+        {
+          "who": "narrator",
+          "text": "မှတ်တမ်းတွေအရတော့ အဲဒီအချိန်ကစပြီး အိုရှိုးဆိုတဲ့အမည် ပိုမိုထင်ရှားလာခဲ့တယ်။"
+        }
+      ],
+      "next_scene": "oshojourney_s06"
+    },
+    {
+      "id": "oshojourney_s06",
+      "image": "story/oshojourney/bg/pune_center.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "ဒါပေမယ့် မေးခွန်းတစ်ခု ကျန်နေသေးတယ်။ 'အိုရှိုး' ဆိုတာ ဘာအဓိပ္ပာယ်လဲ။"
+        },
+        {
+          "who": "disciple",
+          "text": "ဂျပန်ဘာသာစကားက ဆင်းသက်လာတာလို့ ကြားဖူးတယ်။"
+        },
+        {
+          "who": "narrator",
+          "text": "အဲဒီအယူအဆအရ ဂျပန်ဒဿနနယ်ပယ်က သူ့အတွေးအမြင်တွေကို လေးစားကြိုဆိုခဲ့ပြီး အဲဒီဘက်က စတင်ခေါ်ဝေါ်ခဲ့ပုံရတယ်။"
+        }
+      ],
+      "next_scene": "oshojourney_s07"
+    },
+    {
+      "id": "oshojourney_s07",
+      "image": "story/oshojourney/bg/pune_center.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "ဂျပန်ဘာသာစကားမှာ Osho ဆိုတာ ကျောင်းထိုင်ဆရာတော်ကြီးလို့ အဓိပ္ပာယ်ရတယ်။ အခုတော့ အမည်ရင်းမြစ်ကို ဘယ်ဘက်ကနေ ဆက်လေ့လာမလဲ။"
+        }
+      ],
+      "summary": "ဘယ်အကြောင်းအရာကို အရင်ပြန်ကြည့်ချင်သလဲ။",
+      "choices": [
+        {
+          "text": "အမည်ရင်းမြစ်ကို ကြည့် 🔎",
+          "next_scene": "oshojourney_s08"
+        },
+        {
+          "text": "နိုင်ငံတွေကို ပြန်ကြည့် 🌍",
+          "next_scene": "oshojourney_wrong01",
+          "note": "နိုင်ငံစာရင်းကိုတော့ လေ့လာပြီးပါပြီ။ အခု အမည်ရင်းမြစ်ကို ဆက်လေ့လာကြည့်ပါဦး။"
+        },
+        {
+          "text": "တရားဟောခန်းကို ကြည့် 🧘",
+          "next_scene": "oshojourney_wrong01",
+          "note": "အဲဒီအခန်းက အမည်ပေးခံရတဲ့နေရာပါ။ အမည်ရဲ့ အဓိပ္ပာယ်ကို အရင်ရှာကြည့်ရအောင်။"
+        }
+      ]
+    },
+    {
+      "id": "oshojourney_wrong01",
+      "image": "story/oshojourney/bg/pune_center.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "ဟား... စူးစမ်းချင်စိတ်ကောင်းပေမယ့် အခုတော့ အမည်ရဲ့ အဓိပ္ပာယ်ကို ဆက်ကြည့်ကြရအောင်။"
+        }
+      ],
+      "next_scene": "oshojourney_s08"
+    },
+    {
+      "id": "oshojourney_s08",
+      "image": "story/oshojourney/bg/meditation_hall.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "၁၉၈၉ ခုနှစ်နောက်ပိုင်းမှာ အိုရှိုးဆိုတဲ့အမည်ဟာ ကမ္ဘာတစ်ဝှမ်း ပျံ့နှံ့ထင်ရှားလာခဲ့တယ်။"
+        },
+        {
+          "who": "disciple",
+          "text": "ဆရာကြီးရဲ့ အမည်က ကမ္ဘာတစ်ဝှမ်း သိလာကြပြီပေါ့။"
+        },
+        {
+          "who": "narrator",
+          "text": "ဒါပေမယ့် သူ့ရဲ့ ကိုယ်ခန္ဓာကျန်းမာရေးကတော့ အခြေအနေကောင်းမနေခဲ့ဘူး။"
+        }
+      ],
+      "next_scene": "oshojourney_s09"
+    },
+    {
+      "id": "oshojourney_s09",
+      "image": "story/oshojourney/bg/meditation_hall.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "မကျန်းမမာဖြစ်နေတဲ့ကြားက ၁၉၈၉ ခုနှစ် ဧပြီလမှ ၁၉၉၀ ခုနှစ် ဇန်နဝါရီလ ၁၆ ရက်နေ့အထိ သူဟာ နေ့စဉ် တရားဟောပြောခဲ့တယ်။"
+        },
+        {
+          "who": "disciple",
+          "text": "အဖြူရောင်ဝတ်စုံအသင်းက တပည့်တွေအတွက် နေ့တိုင်း တရားပြပေးခဲ့တာပေါ့။"
+        },
+        {
+          "who": "narrator",
+          "text": "ဟုတ်ပါတယ်။ White Robe Brother လို့ခေါ်တဲ့ အဖြူရောင်ဝတ်စုံအသင်းရဲ့ ယောဂီတပည့်တွေပါ။"
+        }
+      ],
+      "next_scene": "oshojourney_s10"
+    },
+    {
+      "id": "oshojourney_s10",
+      "image": "story/oshojourney/bg/meditation_hall.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "ဒါပေမယ့် ဇန်နဝါရီလ ၁၇ ရက်နေ့မှာတော့ ပုံမှန်မဟုတ်တဲ့ အပြောင်းအလဲတစ်ခု ဖြစ်လာခဲ့တယ်။"
+        },
+        {
+          "who": "osho",
+          "text": "ဒီနေ့အတွက်တော့ နှုတ်ဆက်ပါတယ်။"
+        },
+        {
+          "who": "narrator",
+          "text": "သူဟာ တရားမပြတော့ဘဲ ရုတ်တရက် နှုတ်ဆက်ပြီး အိပ်ဆောင်ကို ပြန်သွားခဲ့တယ်။"
+        },
+        {
+          "who": "narrator",
+          "text": "ဒီရက်စွဲလေးကို မှတ်မိပြီလား။"
+        }
+      ],
+      "next_scene": "oshojourney_q02"
+    },
+    {
+      "id": "oshojourney_q02",
+      "type": "quiz",
+      "question": "အိုရှိုး တရားမပြတော့တဲ့နေ့က ဘယ်နေ့လဲ။",
+      "options": [
+        "ဇန်နဝါရီ ၁၅ ရက်",
+        "ဇန်နဝါရီ ၁၆ ရက်",
+        "ဇန်နဝါရီ ၁၇ ရက်",
+        "ဇန်နဝါရီ ၁၈ ရက်"
+      ],
+      "answer": 2,
+      "hint": "နှုတ်ဆက်ပြီး အိပ်ဆောင်ပြန်သွားတဲ့နေ့ပါ။",
+      "reward_jigsaw": "p_oshojourney:2",
+      "next_scene": "oshojourney_s11"
+    },
+    {
+      "id": "oshojourney_s11",
+      "image": "story/oshojourney/bg/quiet_room.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "နောက်တစ်နေ့၊ ဇန်နဝါရီလ ၁၈ ရက်နေ့။ တရားခန်းမထဲကို ဆရာဝန်တစ်ဦး ရောက်လာခဲ့တယ်။"
+        },
+        {
+          "who": "doctor",
+          "text": "အိုရှိုး ဆရာကြီးဟာ တရားဟောပြောနိုင်တော့မှာ မဟုတ်ပါဘူး။"
+        },
+        {
+          "who": "disciple",
+          "text": "ဘာ... ဆရာကြီး တရားမပြနိုင်တော့ဘူးလား။"
+        }
+      ],
+      "next_scene": "oshojourney_s12"
+    },
+    {
+      "id": "oshojourney_s12",
+      "image": "story/oshojourney/bg/quiet_room.jpg",
+      "video_file": "story/oshojourney/vid/s12.mp4",
+      "sound": "story/oshojourney/audio/s12.mp3",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "ယောဂီတွေအားလုံး စိတ်မကောင်းဖြစ်နေကြတဲ့အချိန်မှာပဲ နောက်ဆုံးသတင်းတစ်ခု ရောက်လာခဲ့တယ်။"
+        },
+        {
+          "who": "disciple",
+          "text": "ဆရာကြီး အိုရှိုး... ကျွန်တော်တို့ရဲ့ ဆရာကြီး..."
+        },
+        {
+          "who": "narrator",
+          "text": "၁၉၉၀ ခုနှစ်၊ ဇန်နဝါရီလ ၁၉ ရက်နေ့ ညနေ ၅ နာရီမှာ ဆရာကြီးအိုရှိုး ဘဝတစ်ပါးသို့ ပြောင်းသွားခဲ့ပါတယ်။"
+        }
+      ],
+      "next_scene": "oshojourney_s13"
+    },
+    {
+      "id": "oshojourney_s13",
+      "image": "story/oshojourney/bg/quiet_room.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "တပည့်တွေအတွက်တော့ ဒီအခိုက်အတန့်ဟာ ဝမ်းနည်းဖွယ် အမှတ်တရတစ်ခု ဖြစ်ခဲ့တယ်။"
+        },
+        {
+          "who": "disciple",
+          "text": "ဆရာကြီးရဲ့ နောက်ဆုံးအချိန်ကို ဘယ်တော့မှ မေ့နိုင်မှာ မဟုတ်ပါဘူး။"
+        },
+        {
+          "who": "narrator",
+          "text": "နောက်ဆုံးသတင်းရဲ့ အချိန်ကိုလည်း မှတ်မိထားကြဦးနော်။"
+        }
+      ],
+      "next_scene": "oshojourney_q03"
+    },
+    {
+      "id": "oshojourney_q03",
+      "type": "quiz",
+      "question": "အိုရှိုး ဘယ်အချိန်မှာ ဘဝတစ်ပါးပြောင်းခဲ့သလဲ။",
+      "options": [
+        "ညနေ ၃ နာရီ",
+        "ညနေ ၄ နာရီ",
+        "ညနေ ၆ နာရီ",
+        "ညနေ ၅ နာရီ"
+      ],
+      "answer": 3,
+      "hint": "နာရီလက်တံက ငါးနာရီကို ညွှန်နေတယ်။",
+      "reward_jigsaw": "p_oshojourney:3",
+      "next_scene": "oshojourney_s14"
+    },
+    {
+      "id": "oshojourney_s14",
+      "image": "story/oshojourney/bg/library.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "အခုတော့ သူ့ဘဝရဲ့ အစပိုင်းကို ပြန်လှည့်ကြည့်ကြရအောင်။"
+        },
+        {
+          "who": "disciple",
+          "text": "ဆရာကြီးက ဘယ်လိုမိသားစုက မွေးဖွားခဲ့တာလဲ။"
+        },
+        {
+          "who": "narrator",
+          "text": "သူဟာ ကျေးလက်လူတန်းစား မိသားစုတစ်စုမှာ မွေးဖွားခဲ့သူပါ။ ငယ်ရွယ်စဉ်က ဂျိန်း (Jain) ဘာသာဝင်တစ်ဦးလည်း ဖြစ်ခဲ့တယ်။"
+        }
+      ],
+      "next_scene": "oshojourney_s15"
+    },
+    {
+      "id": "oshojourney_s15",
+      "image": "story/oshojourney/bg/library.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "အိုရှိုးရဲ့ စာပေလက်ရာတွေကလည်း အလွန်ကျယ်ပြန့်ပါတယ်။"
+        },
+        {
+          "who": "disciple",
+          "text": "ဘယ်ကျမ်းစာတွေနဲ့ အတွေးအခေါ်တွေကို ရေးသားခဲ့တာလဲ။"
+        },
+        {
+          "who": "narrator",
+          "text": "ဗုဒ္ဓ၊ ဥပနိသျှဒ်ကျမ်း၊ ဂီတာကျမ်းစာ၊ မဟာဝီရကျမ်း၊ ဘဂဝါဂီတာနဲ့ ကဗီရတို့အကြောင်း ရေးသားခဲ့တယ်။"
+        }
+      ],
+      "next_scene": "oshojourney_s16"
+    },
+    {
+      "id": "oshojourney_s16",
+      "image": "story/oshojourney/bg/library.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "ဒါ့အပြင် ဒါဒူ၊ ပလေတို၊ သုန္ဒရဒတ်၊ အရှ်တာဝကရ မဟာဂီတနဲ့ နိဗ္ဗာန်တို့လည်း သူ့ရဲ့ ထင်ရှားတဲ့ လက်ရာတွေထဲ ပါဝင်ပါတယ်။"
+        },
+        {
+          "who": "disciple",
+          "text": "အဲဒီစာပေတွေ အားလုံးထဲမှာ ဘယ်သူ့ကို ပိုပြီး လေးစားခဲ့တာလဲ။"
+        },
+        {
+          "who": "narrator",
+          "text": "သူ့ရဲ့ ရေးသားဟောပြောချက်တွေကို ကြည့်ရင် ဗုဒ္ဓကို ပိုပြီး အရိုအသေပေးခဲ့တာ တွေ့နိုင်ပါတယ်။"
+        }
+      ],
+      "next_scene": "oshojourney_s17"
+    },
+    {
+      "id": "oshojourney_s17",
+      "image": "story/oshojourney/bg/library.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "သူ့ရဲ့ ထင်ရှားတဲ့ လက်ရာတစ်ခုကတော့ 'ထာဝရတည်မြဲနေသော ဓမ္မတရား' ဖြစ်ပါတယ်။"
+        },
+        {
+          "who": "disciple",
+          "text": "အဲဒီစာအုပ်က ဘယ်လိုရေးသားထားတာလဲ။"
+        },
+        {
+          "who": "narrator",
+          "text": "ဘုရားဟောဓမ္မပဒ ဂါထာတွေကို သူ့အယူအဆသစ်နဲ့ အနက်ဖွင့်ပြီး ချဲ့ထွင်ရေးသားခဲ့တာပါ။"
+        }
+      ],
+      "next_scene": "oshojourney_s18"
+    },
+    {
+      "id": "oshojourney_s18",
+      "image": "story/oshojourney/bg/library.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "ဒီလက်ရာဟာ စာအုပ်တစ်အုပ်တည်း မဟုတ်ပါဘူး။ တစ်တွဲချင်းစီမှာ စာမျက်နှာ ၃၀၀ ကျော်ရှိတဲ့ ဓမ္မပဒ ၁၂ တွဲကို ရေးသားခဲ့တာပါ။"
+        },
+        {
+          "who": "disciple",
+          "text": "၁၂ တွဲတောင်လား။ အဲဒါ တကယ်ကို များပြားလှပါတယ်။"
+        },
+        {
+          "who": "narrator",
+          "text": "ကဲ... စာအုပ်တွဲအရေအတွက်ကို မှတ်မိသေးလား။"
+        }
+      ],
+      "next_scene": "oshojourney_q04"
+    },
+    {
+      "id": "oshojourney_q04",
+      "type": "quiz",
+      "question": "အိုရှိုးရဲ့ ဓမ္မပဒစာအုပ် ဘယ်နှစ်တွဲရှိသလဲ။",
+      "options": [
+        "၁၂ တွဲ",
+        "၁၀ တွဲ",
+        "၁၄ တွဲ",
+        "၁၆ တွဲ"
+      ],
+      "answer": 0,
+      "hint": "တစ်ဒါဇင်ပြည့်တဲ့ အရေအတွက်ကို စဉ်းစားပါ။",
+      "reward_jigsaw": "p_oshojourney:4",
+      "next_scene": "oshojourney_s19"
+    },
+    {
+      "id": "oshojourney_s19",
+      "image": "story/oshojourney/bg/library.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "ဘဝခရီးတစ်ခု ပြီးဆုံးသွားပေမယ့် အတွေးအခေါ်တွေကတော့ စာပေထဲမှာ ဆက်လက်ရှင်သန်နေဆဲပါ။"
+        },
+        {
+          "who": "disciple",
+          "text": "ဆရာကြီးရဲ့ မှတ်သားစရာစကားတစ်ခုကို ပြောပြပါဦး။"
+        },
+        {
+          "who": "narrator",
+          "text": "အိုရှိုးက ကျွန်ုပ်တို့ အမြဲသတိရနေသင့်တဲ့ ဘဝအမြင်တစ်ခုကို ချန်ထားခဲ့ပါတယ်။"
+        }
+      ],
+      "next_scene": "oshojourney_s20"
+    },
+    {
+      "id": "oshojourney_s20",
+      "image": "story/oshojourney/bg/quiet_room.jpg",
+      "video_file": "story/oshojourney/vid/s20.mp4",
+      "lines": [
+        {
+          "who": "osho",
+          "text": "ရိုးစင်းတဲ့ အဓိပ္ပာယ်ဆိုတာ ရေနဲ့ လေလို ဖြစ်ရမယ်။"
+        },
+        {
+          "who": "osho",
+          "text": "ဖြစ်နေတာတွေ ဖြစ်ပါစေ။ တည်ရှိနေတာတွေ တည်ရှိပါစေ။"
+        },
+        {
+          "who": "narrator",
+          "text": "တည်ရှိနေမှုကနေ တခြားကို ထွက်ပြေးဖို့ မကြိုးစားဖို့ သူက သတိပေးခဲ့တယ်။"
+        }
+      ],
+      "next_scene": "oshojourney_s21"
+    },
+    {
+      "id": "oshojourney_s21",
+      "image": "story/oshojourney/bg/quiet_room.jpg",
+      "lines": [
+        {
+          "who": "osho",
+          "text": "ဖြစ်တည်မှုကို လက်ခံပါ။ နားလည်ပါ။ ဒီအတိုင်းပဲ နေထိုင်ပါ။"
+        },
+        {
+          "who": "osho",
+          "text": "လက်ခံခြင်း၊ နားလည်ခြင်းနဲ့ ကျင့်ကြံအားထုတ်ခြင်းတို့ကနေ ပြောင်းလဲမှု ဖြစ်လာပါလိမ့်မယ်။"
+        },
+        {
+          "who": "narrator",
+          "text": "အဲဒီပြောင်းလဲမှုက သင့်ကို အမြင့်ဆုံးနေရာဆီ ယူဆောင်သွားပါလိမ့်မယ်။"
+        }
+      ],
+      "next_scene": "oshojourney_end"
+    },
+    {
+      "id": "oshojourney_end",
+      "type": "chapter_end",
+      "subtitle": "အိုရှိုး — အမည်တစ်ခု ကျန်ခဲ့တယ်။ အတွေးအခေါ်တွေက ကမ္ဘာတစ်ဝှမ်း ဆက်လက်ရှင်သန်နေဆဲပါ။"
+    }
+  ]
+}
