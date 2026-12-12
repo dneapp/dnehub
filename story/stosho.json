@@ -1,0 +1,628 @@
+{
+  "message": "အိုရှိုး၏ဘဝခရီးစဉ်က အမည်တစ်ခုထက် အတွေးအခေါ်တစ်ခုက ပိုမိုအရေးကြီးကြောင်း သတိပေးနေပါတယ်။ ဖြစ်တည်မှုကို လက်ခံနားလည်ပြီး ရိုးစင်းစွာ နေထိုင်ခြင်းက အတွင်းစိတ်ပြောင်းလဲမှုဆီသို့ ပို့ဆောင်ပေးနိုင်ပါတယ်။",
+  "bgm": "story/osho-life/audio/bgm.mp3",
+  "characters": [
+    {
+      "id": "narrator",
+      "name": "снежинка",
+      "color": "#CFD8DC",
+      "image": "enc:GVtwdJuleHYKOW27D5yXQv/pW7ml5/NnI2sdqSlGn7wBxWquXTMI19AMmyXMoZeA0dNhsHcx1tktpRGYfulJigIe8/gZ3YlsuYmb0wTo97wCbPGHR2AhSFbWYZXSA4DAcuNrbYu0UQIsmOCbpah3VXM4k2vMnSDRB8zZW3wr+oE=",
+      "voice": "story/osho-life/voice/narrator.mp3"
+    },
+    {
+      "id": "osho",
+      "name": "အိုရှိုး",
+      "color": "#9575CD",
+      "side": "left",
+      "image": "https://example.com/osho-life/char/osho.png",
+      "voice": "story/osho-life/voice/osho.mp3"
+    },
+    {
+      "id": "follower",
+      "name": "ယောဂီတပည့်",
+      "color": "#4DB6AC",
+      "side": "right",
+      "image": "https://example.com/osho-life/char/follower.png",
+      "voice": "story/osho-life/voice/follower.mp3"
+    },
+    {
+      "id": "doctor",
+      "name": "ဆရာဝန်",
+      "color": "#F06292",
+      "side": "right",
+      "image": "https://example.com/osho-life/char/doctor.png",
+      "voice": "story/osho-life/voice/doctor.mp3"
+    }
+  ],
+  "puzzles": [
+    {
+      "id": "p_osho-life",
+      "title": "အိုရှိုး၏ ဘဝနှင့် ဓမ္မအတွေးအခေါ်",
+      "image": "https://example.com/osho-life/puzzle.jpg",
+      "grid": 2
+    }
+  ],
+  "scenes": [
+    {
+      "id": "osho-life_start",
+      "type": "chapter_title",
+      "subtitle": "အိုရှိုး — ဘဝခရီးစဉ်နှင့် ဓမ္မအတွေးအခေါ်",
+      "next_scene": "osho-life_s01"
+    },
+    {
+      "id": "osho-life_s01",
+      "image": "story/osho-life/img/s01.jpg",
+      "sound": "story/osho-life/audio/s01.mp3",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "ကမ္ဘာပတ်ခရီးတစ်ခု စတင်ဖို့ ကြိုးစားခဲ့သူတစ်ယောက်။"
+        },
+        {
+          "who": "narrator",
+          "text": "ဒါပေမဲ့ သူ့ခရီးလမ်းက နိုင်ငံတကာအတားအဆီးတွေနဲ့ စတင်ခဲ့တယ်။"
+        },
+        {
+          "who": "osho",
+          "text": "ခရီးသွားဖို့ ကြိုးစားတာတောင် ဒီလောက်ခက်ခဲမယ်လို့ မထင်ခဲ့ဘူး။"
+        }
+      ],
+      "next_scene": "osho-life_s02"
+    },
+    {
+      "id": "osho-life_s02",
+      "image": "story/osho-life/bg/journey.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "နိုင်ငံပေါင်း ၂၁ နိုင်ငံက အိုရှိုးကို ပြည်ဝင်ခွင့် မပေးခဲ့ကြဘူး။"
+        },
+        {
+          "who": "follower",
+          "text": "၂၁ နိုင်ငံတောင်လား။ ဘယ်နိုင်ငံတွေလဲ။"
+        },
+        {
+          "who": "narrator",
+          "text": "ဂရိ၊ အီတလီ၊ ဆွစ်ဇာလန်၊ ဆွီဒင်၊ အင်္ဂလန်၊ အနောက်ဂျာမနီ၊ ဟော်လန်၊ ကနေဒါ၊ ဂျမေကာနဲ့ စပိန်တို့ ပါဝင်တယ်။"
+        }
+      ],
+      "next_scene": "osho-life_s03"
+    },
+    {
+      "id": "osho-life_s03",
+      "image": "story/osho-life/bg/journey.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "ဒီနိုင်ငံတွေဟာ ဒီမိုကရေစီနိုင်ငံကြီးတွေလည်း ဖြစ်ကြတယ်။"
+        },
+        {
+          "who": "follower",
+          "text": "ကမ္ဘာပတ်ခရီးကတော့ အတော်လေး အခက်တွေ့သွားတာပဲ။"
+        }
+      ],
+      "next_scene": "osho-life_map"
+    },
+    {
+      "id": "osho-life_map",
+      "type": "map",
+      "subtitle": "အိုရှိုး၏ နိုင်ငံတကာခရီးနှင့် ပူနားမြို့",
+      "nodes": [
+        {
+          "label": "ပြည်ဝင်ခွင့်ပိတ်ပင်မှု",
+          "x": 25,
+          "y": 35,
+          "next_scene": "osho-life_map01"
+        },
+        {
+          "label": "ပူနားမြို့",
+          "x": 72,
+          "y": 62,
+          "next_scene": "osho-life_map02"
+        }
+      ]
+    },
+    {
+      "id": "osho-life_map01",
+      "image": "story/osho-life/bg/journey.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "နိုင်ငံ ၂၁ နိုင်ငံရဲ့ ပြည်ဝင်ခွင့်အတားအဆီးတွေက သူ့ကမ္ဘာပတ်ခရီးကို တားဆီးခဲ့တယ်။"
+        }
+      ],
+      "next_scene": "osho-life_s04"
+    },
+    {
+      "id": "osho-life_map02",
+      "image": "story/osho-life/bg/pune.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "နောက်တစ်နေရာကတော့ အိုရှိုးနာမည် စတင်ထင်ရှားလာခဲ့တဲ့ ပူနားမြို့ပဲ။"
+        }
+      ],
+      "next_scene": "osho-life_s04"
+    },
+    {
+      "id": "osho-life_s04",
+      "image": "story/osho-life/img/s04.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "၁၉၈၉ ခုနှစ်၊ ဖေဖော်ဝါရီလ ၂၇ ရက်နေ့။"
+        },
+        {
+          "who": "narrator",
+          "text": "ပူနားမြို့ အင်တာနေရှင်နယ်စင်တာမှာ အိုရှိုး တရားဟောနေခဲ့တယ်။"
+        },
+        {
+          "who": "follower",
+          "text": "အဲဒီနေ့မှာ ထူးခြားတာတစ်ခု ဖြစ်ခဲ့တယ်နော်။"
+        }
+      ],
+      "next_scene": "osho-life_q01"
+    },
+    {
+      "id": "osho-life_q01",
+      "type": "quiz",
+      "question": "အိုရှိုးကို နိုင်ငံဘယ်နှစ်နိုင်ငံက ပိတ်ပင်ခဲ့သလဲ။",
+      "options": [
+        "၁၂ နိုင်ငံ",
+        "၁၈ နိုင်ငံ",
+        "၂၁ နိုင်ငံ",
+        "၂၅ နိုင်ငံ"
+      ],
+      "answer": 2,
+      "hint": "နှစ်ဆယ်ကျော်တဲ့ အရေအတွက်ကို ပြန်စဉ်းစားပါ။",
+      "reward_jigsaw": "p_osho-life:1",
+      "next_scene": "osho-life_s05"
+    },
+    {
+      "id": "osho-life_s05",
+      "image": "story/osho-life/bg/pune.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "တရားဟောနေစဉ် သူ့နောက်လိုက် ယောဂီတစ်သောင်းကျော် ရှိနေခဲ့တယ်။"
+        },
+        {
+          "who": "follower",
+          "text": "ဆရာကြီးကို ကျွန်တော်တို့ အမည်သစ်တစ်ခုနဲ့ ခေါ်ချင်တယ်။"
+        }
+      ],
+      "next_scene": "osho-life_s06"
+    },
+    {
+      "id": "osho-life_s06",
+      "image": "story/osho-life/bg/pune.jpg",
+      "sound": "story/osho-life/audio/s06.mp3",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "ရုတ်တရက် ယောဂီတွေက သူတို့ဆရာကို သောင်းသောင်းဖြဖြ ဘွဲ့ပေးလိုက်ကြတယ်။"
+        },
+        {
+          "who": "follower",
+          "text": "အိုရှိုး! အိုရှိုး!"
+        },
+        {
+          "who": "osho",
+          "text": "ဒီအမည်လေးက ဘယ်လိုအဓိပ္ပာယ် ရှိပါလိမ့်။"
+        }
+      ],
+      "next_scene": "osho-life_s07"
+    },
+    {
+      "id": "osho-life_s07",
+      "image": "story/osho-life/bg/pune.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "အဲဒီအချိန်ကစပြီး ရဂျနီရှ်ဟာ အိုရှိုးဆိုတဲ့ အမည်နဲ့ ထင်ရှားလာခဲ့တယ်။"
+        },
+        {
+          "who": "follower",
+          "text": "ဒါပေမဲ့ အိုရှိုးဆိုတာ ဘာကို ဆိုလိုတာလဲ။"
+        }
+      ],
+      "next_scene": "osho-life_s08"
+    },
+    {
+      "id": "osho-life_s08",
+      "image": "story/osho-life/img/s08.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "ဒီအမည်ရဲ့ မူလအဓိပ္ပာယ်ကတော့ စိတ်ဝင်စားစရာပါပဲ။"
+        },
+        {
+          "who": "narrator",
+          "text": "စာဖတ်သူအတော်များများ မသိသေးတဲ့ မေးခွန်းတစ်ခုလည်း ဖြစ်နေတယ်။"
+        }
+      ],
+      "summary": "အိုရှိုးဆိုတဲ့ အမည်ရဲ့ မူလဘာသာစကားက ဘာဖြစ်နိုင်သလဲ။",
+      "choices": [
+        {
+          "text": "ဂျပန်ဘာသာ 🇯🇵",
+          "next_scene": "osho-life_s09"
+        },
+        {
+          "text": "အီတလီဘာသာ 🇮🇹",
+          "next_scene": "osho-life_s08a",
+          "note": "အမည်ရဲ့ အဓိပ္ပာယ်ကို ဂျပန်ဘာသာနဲ့ ဆက်စပ်စဉ်းစားကြည့်ပါ။"
+        },
+        {
+          "text": "ဂရိဘာသာ 🇬🇷",
+          "next_scene": "osho-life_s08a",
+          "note": "အိုရှိုးရဲ့ အတွေးအမြင်ကို လက်ခံခဲ့တဲ့ ဒဿနနယ်ပယ်ကို သတိရပါ။"
+        }
+      ]
+    },
+    {
+      "id": "osho-life_s08a",
+      "image": "story/osho-life/bg/library.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "အမည်ရဲ့ အဓိပ္ပာယ်ကို ခန့်မှန်းရာမှာ ဂျပန်ဘာသာစကားကို မမေ့ပါနဲ့။"
+        },
+        {
+          "who": "follower",
+          "text": "ဟုတ်ပြီ။ ဂျပန်အတွေးအခေါ်နဲ့ ဆက်စပ်ကြည့်ရမယ်။"
+        }
+      ],
+      "next_scene": "osho-life_s09"
+    },
+    {
+      "id": "osho-life_s09",
+      "image": "story/osho-life/bg/library.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "အိုရှိုးဆိုတဲ့ စကားလုံးဟာ ဂျပန်ဘာသာက ဆင်းသက်လာတာ ဖြစ်နိုင်တယ်လို့ ခန့်မှန်းကြတယ်။"
+        },
+        {
+          "who": "narrator",
+          "text": "ဂျပန်ဒဿနနယ်ပယ်ကလည်း သူ့အတွေးအမြင်တွေကို လေးလေးစားစား ကြိုဆိုခဲ့တယ်။"
+        }
+      ],
+      "next_scene": "osho-life_s10"
+    },
+    {
+      "id": "osho-life_s10",
+      "image": "story/osho-life/bg/library.jpg",
+      "lines": [
+        {
+          "who": "follower",
+          "text": "ဒါဆို ဂျပန်ဘာသာမှာ အိုရှိုးဆိုတာ ဘာအဓိပ္ပာယ်လဲ။"
+        },
+        {
+          "who": "narrator",
+          "text": "ကျောင်းထိုင် ဆရာတော်ကြီးလို့ အဓိပ္ပာယ်ရတယ်လို့ ဆိုကြတယ်။"
+        },
+        {
+          "who": "narrator",
+          "text": "၁၉၈၉ နောက်ပိုင်းမှာတော့ အဲဒီအမည်ဟာ ကမ္ဘာတစ်ဝှမ်း ပျံ့နှံ့သွားခဲ့တယ်။"
+        }
+      ],
+      "next_scene": "osho-life_s11"
+    },
+    {
+      "id": "osho-life_s11",
+      "image": "story/osho-life/img/s11.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "အမည်သစ်နဲ့အတူ သူ့ဘဝရဲ့ နောက်ဆုံးကာလလည်း နီးကပ်လာခဲ့ပြီ။"
+        },
+        {
+          "who": "follower",
+          "text": "သူ မကျန်းမမာဖြစ်နေခဲ့တာလည်း ရှိတယ်နော်။"
+        }
+      ],
+      "next_scene": "osho-life_q02"
+    },
+    {
+      "id": "osho-life_q02",
+      "type": "quiz",
+      "question": "ဂျပန်ဘာသာမှာ အိုရှိုးရဲ့ အဓိပ္ပာယ်က ဘာလဲ။",
+      "options": [
+        "ကျောင်းသားခေါင်းဆောင်",
+        "ကျောင်းထိုင်ဆရာတော်",
+        "တရားရှာဖွေသူ",
+        "ဓမ္မဆရာကြီး"
+      ],
+      "answer": 1,
+      "hint": "ကျောင်းတစ်ကျောင်းရဲ့ ဝိနည်းကို ဦးဆောင်သူ။",
+      "reward_jigsaw": "p_osho-life:2",
+      "next_scene": "osho-life_s12"
+    },
+    {
+      "id": "osho-life_s12",
+      "image": "story/osho-life/bg/discourse.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "၁၉၈၉ ခုနှစ် ဧပြီလကနေ ၁၉၉၀ ခုနှစ် ဇန်နဝါရီလ ၁၆ ရက်နေ့အထိ။"
+        },
+        {
+          "who": "narrator",
+          "text": "အိုရှိုးဟာ အဖြူရောင်ဝတ်စုံအသင်းက တပည့်တွေကို နေ့စဉ် တရားပြခဲ့တယ်။"
+        }
+      ],
+      "next_scene": "osho-life_s13"
+    },
+    {
+      "id": "osho-life_s13",
+      "image": "story/osho-life/bg/discourse.jpg",
+      "lines": [
+        {
+          "who": "follower",
+          "text": "နေ့စဉ်မပျက် တရားနာခွင့်ရတာ ကျွန်တော်တို့အတွက် တန်ဖိုးကြီးပါတယ်။"
+        },
+        {
+          "who": "narrator",
+          "text": "ဒါပေမဲ့ ဇန်နဝါရီ ၁၇ ရက်နေ့မှာတော့ အခြေအနေ ပြောင်းလဲသွားခဲ့တယ်။"
+        }
+      ],
+      "next_scene": "osho-life_s14"
+    },
+    {
+      "id": "osho-life_s14",
+      "image": "story/osho-life/bg/discourse.jpg",
+      "sound": "story/osho-life/audio/s14.mp3",
+      "lines": [
+        {
+          "who": "osho",
+          "text": "ဒီနေ့တော့ ဒီလောက်ပါပဲ။ အားလုံးကို နှုတ်ဆက်ပါတယ်။"
+        },
+        {
+          "who": "narrator",
+          "text": "သူ ရုတ်တရက် နှုတ်ဆက်ပြီး အိပ်ဆောင်ကို ပြန်သွားခဲ့တယ်။"
+        }
+      ],
+      "next_scene": "osho-life_s15"
+    },
+    {
+      "id": "osho-life_s15",
+      "image": "story/osho-life/img/s15.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "နောက်တစ်နေ့၊ ဇန်နဝါရီ ၁၈ ရက်။"
+        },
+        {
+          "who": "doctor",
+          "text": "အိုရှိုးဟာ တရားဟောနိုင်တော့မှာ မဟုတ်ပါဘူး။"
+        },
+        {
+          "who": "follower",
+          "text": "ဒီသတင်းကို ကြားရတာ တကယ်စိတ်မကောင်းပါဘူး။"
+        }
+      ],
+      "next_scene": "osho-life_q03"
+    },
+    {
+      "id": "osho-life_q03",
+      "type": "quiz",
+      "question": "အိုရှိုး နောက်ဆုံးနှုတ်ဆက်ခဲ့တဲ့နေ့က ဘယ်နေ့လဲ။",
+      "options": [
+        "ဇန်နဝါရီ ၁၆",
+        "ဇန်နဝါရီ ၁၈",
+        "ဇန်နဝါရီ ၁၉",
+        "ဇန်နဝါရီ ၁၇"
+      ],
+      "answer": 3,
+      "hint": "ဆရာဝန်မလာခင် တစ်ရက်အလိုပါ။",
+      "reward_jigsaw": "p_osho-life:3",
+      "next_scene": "osho-life_s16"
+    },
+    {
+      "id": "osho-life_s16",
+      "image": "story/osho-life/bg/discourse.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "ယောဂီတွေဟာ ဆရာကြီးအတွက် စိတ်မကောင်းဖြစ်နေခဲ့ကြတယ်။"
+        },
+        {
+          "who": "follower",
+          "text": "သူ့တရားသံကို နောက်ထပ် မကြားရတော့ဘူးလား။"
+        }
+      ],
+      "next_scene": "osho-life_s17"
+    },
+    {
+      "id": "osho-life_s17",
+      "image": "story/osho-life/bg/discourse.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "၁၉၉၀ ခုနှစ်၊ ဇန်နဝါရီလ ၁၉ ရက်နေ့။"
+        },
+        {
+          "who": "narrator",
+          "text": "ညနေ ၅ နာရီမှာ ဆရာကြီးအိုရှိုး ဘဝတစ်ပါးသို့ ပြောင်းသွားခဲ့တယ်။"
+        }
+      ],
+      "next_scene": "osho-life_s18"
+    },
+    {
+      "id": "osho-life_s18",
+      "image": "story/osho-life/bg/library.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "သူ့ဘဝရဲ့ အစကို ပြန်ကြည့်ကြရအောင်။"
+        },
+        {
+          "who": "narrator",
+          "text": "အိုရှိုးဟာ ကျေးလက်လူတန်းစား မိသားစုတစ်ခုမှာ မွေးဖွားခဲ့သူပါ။"
+        },
+        {
+          "who": "follower",
+          "text": "ငယ်စဉ်က ဘယ်ဘာသာကို ကိုးကွယ်ခဲ့သလဲ။"
+        }
+      ],
+      "next_scene": "osho-life_s19"
+    },
+    {
+      "id": "osho-life_s19",
+      "image": "story/osho-life/img/s19.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "သူဟာ ငယ်ရွယ်စဉ်က ဂျိန်းဘာသာဝင်တစ်ဦး ဖြစ်ခဲ့တယ်။"
+        },
+        {
+          "who": "narrator",
+          "text": "နောက်ပိုင်းမှာတော့ ဘာသာရေးနဲ့ ဒဿနကျမ်းဂန်များစွာကို ရေးသားဟောပြောခဲ့တယ်။"
+        }
+      ],
+      "next_scene": "osho-life_q04"
+    },
+    {
+      "id": "osho-life_q04",
+      "type": "quiz",
+      "question": "အိုရှိုးဟာ ငယ်စဉ်က ဘယ်ဘာသာဝင်ဖြစ်ခဲ့သလဲ။",
+      "options": [
+        "ဗုဒ္ဓဘာသာ",
+        "ဂျိန်းဘာသာ",
+        "ဟိန္ဒူဘာသာ",
+        "ခရစ်ယာန်ဘာသာ"
+      ],
+      "answer": 1,
+      "hint": "မဟာဝီရနဲ့ ဆက်စပ်တဲ့ ဘာသာကို သတိရပါ။",
+      "reward_jigsaw": "p_osho-life:4",
+      "next_scene": "osho-life_s20"
+    },
+    {
+      "id": "osho-life_s20",
+      "image": "story/osho-life/bg/library.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "သူ့လက်ရာတွေထဲမှာ ဗုဒ္ဓ၊ ဥပနိသျှဒ်၊ ဂီတာနဲ့ မဟာဝီရအကြောင်းတွေ ပါဝင်တယ်။"
+        },
+        {
+          "who": "narrator",
+          "text": "ဘဂဝါဂီတာ၊ ကဗီရ၊ ဒါဒူနဲ့ ပလေတိုတို့အကြောင်းလည်း ရေးသားခဲ့တယ်။"
+        }
+      ],
+      "next_scene": "osho-life_s21"
+    },
+    {
+      "id": "osho-life_s21",
+      "image": "story/osho-life/bg/library.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "သုန္ဒရဒတ်၊ အရှ်တာဝကရ မဟာဂီတနဲ့ နိဗ္ဗာန်အကြောင်းလည်း သူ့လက်ရာတွေထဲမှာ တွေ့ရတယ်။"
+        },
+        {
+          "who": "follower",
+          "text": "အဲဒီထဲမှာ ဘယ်သူ့ကို ပိုပြီး အရိုအသေပေးခဲ့သလဲ။"
+        },
+        {
+          "who": "narrator",
+          "text": "ဗုဒ္ဓကို ပိုပြီး အရိုအသေပေးခဲ့တယ်ဆိုတာ သူ့ဟောပြောချက်တွေမှာ တွေ့နိုင်တယ်။"
+        }
+      ],
+      "next_scene": "osho-life_s22"
+    },
+    {
+      "id": "osho-life_s22",
+      "image": "story/osho-life/img/s22.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "သူ့ရဲ့ ထင်ရှားတဲ့ လက်ရာတစ်ခုက ထာဝရတည်မြဲနေသော ဓမ္မတရားပါ။"
+        },
+        {
+          "who": "narrator",
+          "text": "ဘုရားဟော ဓမ္မပဒဂါထာတွေကို သူ့အယူအဆနဲ့ အနက်ဖွင့်ပြီး ချဲ့ထွင်ရေးသားခဲ့တယ်။"
+        },
+        {
+          "who": "follower",
+          "text": "အဲဒီစာအုပ်တွေက ဘယ်လောက်တောင် များခဲ့သလဲ။"
+        }
+      ],
+      "next_scene": "osho-life_s23"
+    },
+    {
+      "id": "osho-life_s23",
+      "image": "story/osho-life/bg/library.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "ဓမ္မပဒကို ၁၂ တွဲ ရေးသားခဲ့တယ်။"
+        },
+        {
+          "who": "narrator",
+          "text": "တစ်တွဲစီမှာ စာမျက်နှာ ၃၀၀ ကျော် ရှိခဲ့တယ်။"
+        }
+      ],
+      "next_scene": "osho-life_s24"
+    },
+    {
+      "id": "osho-life_s24",
+      "image": "story/osho-life/bg/meditation.jpg",
+      "sound": "story/osho-life/audio/s24.mp3",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "ဒါပေမဲ့ အိုရှိုးရဲ့ အမွေအနှစ်ဟာ စာအုပ်အရေအတွက်တွေနဲ့တင် မပြီးသေးဘူး။"
+        },
+        {
+          "who": "osho",
+          "text": "ရိုးစင်းတဲ့ အဓိပ္ပာယ်ဆိုတာ ရေနဲ့ လေလို ဖြစ်ရမယ်။"
+        },
+        {
+          "who": "osho",
+          "text": "ဖြစ်နေတာတွေ ဖြစ်ပါစေ။ တည်ရှိနေတာတွေ တည်ရှိပါစေ။"
+        }
+      ],
+      "next_scene": "osho-life_s25"
+    },
+    {
+      "id": "osho-life_s25",
+      "image": "story/osho-life/bg/meditation.jpg",
+      "lines": [
+        {
+          "who": "osho",
+          "text": "တည်ရှိနေမှုကနေ တခြားကို ထွက်ပြေးဖို့ မကြိုးစားပါနဲ့။"
+        },
+        {
+          "who": "osho",
+          "text": "ဖြစ်တည်မှုကို လက်ခံပါ။ နားလည်ပါ။ ဒီအတိုင်းပဲ နေထိုင်ပါ။"
+        }
+      ],
+      "next_scene": "osho-life_s26"
+    },
+    {
+      "id": "osho-life_s26",
+      "image": "story/osho-life/bg/meditation.jpg",
+      "lines": [
+        {
+          "who": "osho",
+          "text": "လက်ခံခြင်း၊ နားလည်ခြင်းနဲ့ ကျင့်ကြံအားထုတ်ခြင်းကနေ ပြောင်းလဲမှု ဖြစ်လာပါလိမ့်မယ်။"
+        },
+        {
+          "who": "osho",
+          "text": "အဲဒီပြောင်းလဲမှုက သင့်ကို အမြင့်ဆုံးနေရာဆီ ပို့ဆောင်သွားပါလိမ့်မယ်။"
+        },
+        {
+          "who": "narrator",
+          "text": "အိုရှိုးရဲ့ ဘဝခရီးစဉ်နဲ့အတူ သူချန်ထားခဲ့တဲ့ အတွေးအခေါ်ကလည်း ဆက်လက်တည်ရှိနေပါတယ်။"
+        }
+      ],
+      "next_scene": "osho-life_end"
+    },
+    {
+      "id": "osho-life_end",
+      "type": "chapter_end",
+      "subtitle": "ဖြစ်တည်မှုကို လက်ခံပါ။ နားလည်ပါ။ ရိုးစင်းစွာ နေထိုင်ပါ။"
+    }
+  ]
+}
