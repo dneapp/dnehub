@@ -87,6 +87,27 @@
       "cover": "https://drive.usercontent.google.com/download?id=1QdrG7sv1tQC0SqlB6E6v5NBex3a38l-F&export=download",
       "cover_v": 1,
       "credit": "ဇာတ်လမ်း - (နာမည်)\nပုံ - (ရင်းမြစ်)\nတေး - (ရင်းမြစ်)"
+    },
+      "id": "c09",
+      "title": "အစဆိုတာ မသိခြင်းက",
+      "file": "story/c09.json",
+      "v": 1,
+      "group": "ရှုထောင့်",
+      "enc": false,
+      "cover": "enc:mVz1jCVs6VH+L8sPjFkr4wUwEhFsCdoi1HDJsf/v4IMt9kSzaq93MFgwvod4y0xcodgiJzZJqh+hFJzbPHVyuffAwnyJUKQqPD7PQ0iRHZ+V8iemUDQAcedoqTh82jRyuy9guoWnCpJ1Ix7EGrWi8k7PAoGOj4EAV69rMIDYycE=",
+      "cover_v": 1,
+      "credit": "ဇာတ်လမ်း - ဦးဦးအတီး\nပုံ - ༺xxladyhug༻\nတေး - suno studio"
+    },
+{
+      "after": "c09",
+      "id": "c10",
+      "title": "အစဆိုတာ မသိခြင်းက",
+      "file": "story/c010.json",
+      "v": 1,
+      "enc": false,
+      "cover": "enc:mVz1jCVs6VH+L8sPjFkr4wUwEhFsCdoi1HDJsf/v4IMt9kSzaq93MFgwvod4y0xcodgiJzZJqh+hFJzbPHVyuffAwnyJUKQqPD7PQ0iRHZ+V8iemUDQAcedoqTh82jRyuy9guoWnCpJ1Ix7EGrWi8k7PAoGOj4EAV69rMIDYycE=",
+      "cover_v": 1,
+      "credit": "ဇာတ်လမ်း - (နာမည်)\nပုံ - (ရင်းမြစ်)\nတေး - (ရင်းမြစ်)"
     }
 
   ]
