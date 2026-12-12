@@ -54,7 +54,7 @@
   ],
   "story": {
     "file": "misc/story.json",
-    "v": 2,
+    "v": 3,
     "encrypted": false,
     "locked": true
   },
