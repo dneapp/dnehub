@@ -14,10 +14,10 @@
       "name": "မျက်လှည့်ဆရာ",
       "color": "#7CFC9A",
       "side": "left",
-      "image": "https://example.com/madwell/char/magician.png",
+      "image": "https://drive.usercontent.google.com/download?id=1EEmpJ6_dvyeLV444_jZ6pD9U4aegIuU3&export=download",
       "voice": "story/madwell/voice/magician.mp3",
       "moods": {
-        "happy": "https://example.com/madwell/char/magician_happy.png"
+        "happy": "https://drive.usercontent.google.com/download?id=111MbL4fx27R33NuMht0kuEEEaTd-Yoza&export=download"
       }
     },
     {
@@ -25,10 +25,10 @@
       "name": "ဘုရင်ကြီး",
       "color": "#FFB74D",
       "side": "right",
-      "image": "https://example.com/madwell/char/king.png",
+      "image": "https://drive.usercontent.google.com/download?id=1D-P7s4M50WCfR_l64I0o9qD_QfRlFgGa&export=download",
       "voice": "story/madwell/voice/king.mp3",
       "moods": {
-        "happy": "https://example.com/madwell/char/king_happy.png"
+        "happy": "https://drive.usercontent.google.com/download?id=1uGrQuwf7gf-bY02unrkIFvH2INyDi6u3&export=download"
       }
     },
     {
@@ -36,7 +36,7 @@
       "name": "အမတ်ကြီး",
       "color": "#64B5F6",
       "side": "left",
-      "image": "https://example.com/madwell/char/minister.png",
+      "image": "https://drive.usercontent.google.com/download?id=1DlgCYpjNR2bBIGFSRdGHx_QnDTqL8Iuo&export=download",
       "voice": "story/madwell/voice/minister.mp3"
     }
   ],
@@ -44,7 +44,7 @@
     {
       "id": "p_madwell",
       "title": "ရေတွင်းနှစ်တွင်းနဲ့ နန်းတော်",
-      "image": "https://example.com/madwell/puzzle.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1NivP6kWRVEY5pwN6uwLCyBwIupMFnMot&export=download",
       "grid": 2
     }
   ],
@@ -57,7 +57,7 @@
     },
     {
       "id": "madwell_s01",
-      "image": "story/madwell/img/s01.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=138mmE0hWO-COfDIz6fjLPmCyllxtVix_&export=download",
       "video_file": "story/madwell/vid/s01.mp4",
       "sound": "story/madwell/audio/s01.mp3",
       "lines": [
@@ -79,7 +79,7 @@
     },
     {
       "id": "madwell_s02",
-      "image": "story/madwell/bg/village.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1JUl22zDY67eSoGZWStG8ExQw5LJoz6fy&export=download",
       "lines": [
         {
           "who": "narrator",
@@ -98,7 +98,7 @@
     },
     {
       "id": "madwell_s03",
-      "image": "story/madwell/bg/palace.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1VjRyG0-LjDohiHZ1k52Lf8ptg3ZdDrtZ&export=download",
       "lines": [
         {
           "who": "king",
@@ -133,7 +133,7 @@
     },
     {
       "id": "madwell_s04",
-      "image": "story/madwell/bg/palace.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1JUl22zDY67eSoGZWStG8ExQw5LJoz6fy&export=download",
       "lines": [
         {
           "who": "narrator",
@@ -152,7 +152,7 @@
     },
     {
       "id": "madwell_s05",
-      "image": "story/madwell/bg/palace.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1JUl22zDY67eSoGZWStG8ExQw5LJoz6fy&export=download",
       "lines": [
         {
           "who": "narrator",
@@ -171,7 +171,7 @@
     },
     {
       "id": "madwell_s06",
-      "image": "story/madwell/img/s06.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1_C-XYobjal6TUn47JIQkg2_ay8DFrJ3k&export=download",
       "video_file": "story/madwell/vid/s06.mp4",
       "sound": "story/madwell/audio/s06.mp3",
       "lines": [
@@ -199,7 +199,7 @@
     },
     {
       "id": "madwell_s06a",
-      "image": "story/madwell/bg/palace.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1JUl22zDY67eSoGZWStG8ExQw5LJoz6fy&export=download",
       "lines": [
         {
           "who": "narrator",
@@ -225,7 +225,7 @@
     },
     {
       "id": "madwell_s07",
-      "image": "story/madwell/bg/village.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1JUl22zDY67eSoGZWStG8ExQw5LJoz6fy&export=download",
       "lines": [
         {
           "who": "narrator",
@@ -260,7 +260,7 @@
     },
     {
       "id": "madwell_s08",
-      "image": "story/madwell/img/s08.jpg",
+      "image": "https://drive.usercontent.google.com/download?id=1VjRyG0-LjDohiHZ1k52Lf8ptg3ZdDrtZ&export=download",
       "video_file": "story/madwell/vid/s08.mp4",
       "sound": "story/madwell/audio/s08.mp3",
       "lines": [
