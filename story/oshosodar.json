@@ -1,0 +1,197 @@
+{
+  "message": "ရိုးစင်းမှုကို လက်ခံပါ၊ နားလည်ပါ။ ဖြစ်တည်မှုကို လက်ခံခြင်းဖြင့် အမြင့်ဆုံးနေရာသို့ ရောက်နိုင်ပါတယ်။",
+  "bgm": "story/osho/audio/bgm.mp3",
+  "characters": [
+    {
+      "id": "narrator",
+      "name": "ဇာတ်ကြောင်းပြောသူ",
+      "color": "#CFD8DC",
+      "image": "https://example.com/osho/char/narrator.png",
+      "voice": "story/osho/voice/narrator.mp3"
+    },
+    {
+      "id": "osho",
+      "name": "အိုရှိုး",
+      "color": "#FFB74D",
+      "side": "right",
+      "image": "https://example.com/osho/char/osho.png",
+      "voice": "story/osho/voice/osho.mp3",
+      "moods": {
+        "smile": "https://example.com/osho/char/osho_smile.png"
+      }
+    }
+  ],
+  "puzzles": [
+    {
+      "id": "p_osho",
+      "title": "အိုရှိုး၏ ခရီး",
+      "image": "https://example.com/osho/puzzle.jpg",
+      "grid": 2
+    }
+  ],
+  "scenes": [
+    {
+      "id": "osho_start",
+      "type": "chapter_title",
+      "subtitle": "အိုရှိုး — နာမည်တစ်ခု၏ ဇာတ်လမ်း",
+      "next_scene": "osho_s01"
+    },
+    {
+      "id": "osho_s01",
+      "image": "story/osho/bg/world.jpg",
+      "video_file": "story/osho/vid/s01.mp4",
+      "sound": "story/osho/audio/s01.mp3",
+      "hint": "နိုင်ငံတွေက ဘာကြောင့် ငြင်းလဲ။",
+      "lines": [
+        {"who": "narrator", "text": "သူဟာ ကမ္ဘာပတ် ဂန္ဓာရီ ခရီးစတင်ဖို့ ကြိုးပမ်းခဲ့ပါတယ်။"},
+        {"who": "narrator", "text": "ဒါပေမယ့် နိုင်ငံပေါင်း ၂၁ နိုင်ငံက အိုရှိုးကို ပြည်ဝင်ခွင့် မပေးပါဘူး။"},
+        {"who": "narrator", "text": "ဂရိ၊ အီတလီ၊ ဆွစ်ဇာလန်၊ ဆွီဒင်၊ အင်္ဂလန်၊ အနောက်ဂျာမနီ၊ ဟော်လန်၊ ကနေဒါ၊ ဂျမေကာ၊ စပိန် စတဲ့ ဒီမိုကရေစီ နိုင်ငံကြီးများပဲ။"}
+      ],
+      "next_scene": "osho_s02"
+    },
+    {
+      "id": "osho_s02",
+      "image": "story/osho/bg/pune.jpg",
+      "lines": [
+        {"who": "narrator", "text": "၁၉၈၉ ခုနှစ်၊ ဖေဖော်ဝါရီလ ၂၇ ရက်နေ့၊ ပူနားမြို့ အင်တာနေရှင်နယ်စင်တာမှာ။"},
+        {"who": "osho", "text": "တရားတစ်ခုကို ဟောပြောနေစဉ်...", "mood": "smile"},
+        {"who": "narrator", "text": "သူ့နောက်လိုက် ယောဂီ တစ်သောင်းကျော်က ရုတ်ချည်း ဆရာ ရဂျနီရှ်ကို အိုရှိုးဟု ဘွဲ့ပေးလိုက်ကြတယ်။"}
+      ],
+      "next_scene": "osho_s03"
+    },
+    {
+      "id": "osho_s03",
+      "image": "story/osho/bg/pune.jpg",
+      "lines": [
+        {"who": "narrator", "text": "အဲဒီအချိန်ကစပြီး အိုရှိုး နာမည် တွင်ခဲ့တယ်။"},
+        {"who": "narrator", "text": "ဒါပေမယ့် အိုရှိုးရဲ့ အနက်အဓိပ္ပာယ်က ဘာလဲ။"},
+        {"who": "osho", "text": "ကျောင်းထိုင် ဆရာတော်ကြီး...", "mood": "smile"}
+      ],
+      "next_scene": "osho_choice"
+    },
+    {
+      "id": "osho_choice",
+      "image": "story/osho/bg/pune.jpg",
+      "summary": "အိုရှိုး ဆိုတဲ့ စကားလုံးက ဘယ်ကနေ ဆင်းသက်လာတာလဲ။",
+      "lines": [
+        {"who": "narrator", "text": "ဒီမေးခွန်းက စာဖတ်သူ အများစု မသိသေးတဲ့ ကိစ္စပဲ။ ခန့်မှန်းကြည့်မလား။"}
+      ],
+      "choices": [
+        {"text": "ဂျပန်ဘာသာစကား 🇯🇵", "next_scene": "osho_s04"},
+        {"text": "အင်္ဂလိပ်ဘာသာစကား 🇬🇧", "next_scene": "osho_choice_wrong", "note": "အင်္ဂလိပ်မှာ ဒီလို အဓိပ္ပါယ် မရှိဘူး။"}
+      ]
+    },
+    {
+      "id": "osho_choice_wrong",
+      "image": "story/osho/bg/pune.jpg",
+      "lines": [
+        {"who": "narrator", "text": "မဟုတ်ဘူး။ ဂျပန်ဒဿန နယ်ပယ်က အိုရှိုးရဲ့ အတွေးအမြင်တွေကို လေးလေးစားစား ကြိုဆိုခဲ့ကြတယ်။"},
+        {"who": "narrator", "text": "သူတို့ကပဲ အိုရှိုးလို့ စတင် သမုတ်ခဲ့ပုံ ရတယ်။"}
+      ],
+      "next_scene": "osho_s04"
+    },
+    {
+      "id": "osho_s04",
+      "image": "story/osho/bg/pune.jpg",
+      "lines": [
+        {"who": "narrator", "text": "ဂျပန်ဘာသာ စကားမှာ Osho ဆိုတာ ကျောင်းထိုင် ဆရာတော်ကြီးလို့ အဓိပ္ပါယ်ရပါတယ်။"},
+        {"who": "osho", "text": "အမည်တစ်ခုက ကမ္ဘာတစ်ဝှမ်း ဖြတ်သန်းသွားတယ်။", "mood": "smile"}
+      ],
+      "next_scene": "osho_q1"
+    },
+    {
+      "id": "osho_q1",
+      "type": "quiz",
+      "question": "အိုရှိုးကို ပြည်ဝင်ခွင့် မပေးတဲ့ နိုင်ငံ ဘယ်နှနိုင်ငံရှိလဲ။",
+      "options": ["၁၂ နိုင်ငံ", "၁၅ နိုင်ငံ", "၂၁ နိုင်ငံ", "၃၁ နိုင်ငံ"],
+      "answer": 2,
+      "hint": "ဂရိ၊ အီတလီ၊ ဆွီဒင်... စာရင်းရှည်တယ်။",
+      "reward_jigsaw": "p_osho:1",
+      "next_scene": "osho_s05"
+    },
+    {
+      "id": "osho_s05",
+      "image": "story/osho/bg/pune.jpg",
+      "lines": [
+        {"who": "narrator", "text": "မကျန်းမမာတဲ့ကြားက အိုရှိုးဟာ ၁၉၈၉ ဧပြီလမှ ၁၉၉၀ ဇန်နဝါရီ ၁၆ ရက်နေ့အထိ တရားပြနေခဲ့တယ်။"},
+        {"who": "osho", "text": "အဖြူရောင် ဝတ်စုံအသင်းက နောက်လိုက်တပည့်များကို နေ့စဉ်မပျက် တရားပြတယ်။", "mood": "smile"}
+      ],
+      "next_scene": "osho_q2"
+    },
+    {
+      "id": "osho_q2",
+      "type": "quiz",
+      "question": "အိုရှိုး ဘယ်နေ့မှာ တရားမပြတော့ဘဲ နှုတ်ဆက်ခဲ့လဲ။",
+      "options": ["ဇန်နဝါရီ ၁၆", "ဇန်နဝါရီ ၁၇", "ဇန်နဝါရီ ၁၈", "ဇန်နဝါရီ ၁၉"],
+      "answer": 1,
+      "hint": "၁၆ ရက်နောက် တစ်ရက်။",
+      "reward_jigsaw": "p_osho:2",
+      "next_scene": "osho_s06"
+    },
+    {
+      "id": "osho_s06",
+      "image": "story/osho/bg/room.jpg",
+      "lines": [
+        {"who": "narrator", "text": "ဇန်နဝါရီ ၁၈ ရက်နေ့မှာ သူ့ဆရာဝန်က တရားခန်းမကို ရောက်လာတယ်။"},
+        {"who": "narrator", "text": "အိုရှိုး တရား မပြနိုင်တော့ကြောင်း သတင်းပိုလာတယ်။"},
+        {"who": "osho", "text": "ယောဂီအပေါင်း စိတ်မကောင်းဖြစ်နေကြတယ်။", "mood": "smile"}
+      ],
+      "next_scene": "osho_q3"
+    },
+    {
+      "id": "osho_q3",
+      "type": "quiz",
+      "question": "အိုရှိုး ဘယ်နှနာရီမှာ ဘဝတစ်ပါးသို့ ပြောင်းသွားလဲ။",
+      "options": ["ညနေ ၃ နာရီ", "ညနေ ၄ နာရီ", "ညနေ ၅ နာရီ", "ညနေ ၆ နာရီ"],
+      "answer": 2,
+      "hint": "ဇန်နဝါရီ ၁၉ ရက်နေ့ ညနေခင်း။",
+      "reward_jigsaw": "p_osho:3",
+      "next_scene": "osho_s07"
+    },
+    {
+      "id": "osho_s07",
+      "image": "story/osho/bg/world.jpg",
+      "video_file": "story/osho/vid/s07.mp4",
+      "lines": [
+        {"who": "narrator", "text": "သူဟာ ကျေးလက်လူတန်းစား မိသားစုက မွေးဖွားခဲ့သူဖြစ်တယ်။"},
+        {"who": "narrator", "text": "ငယ်ရွယ်စဉ်ကာလက ဂျိန်း ဘာသာဝင် တစ်ဦးဖြစ်ခဲ့တယ်။"},
+        {"who": "osho", "text": "ဗုဒ္ဓ၊ ဥပနိသျှဒ်၊ ဂီတာ၊ မဟာဝီရ၊ ကဗီရ၊ ဒါဒူ၊ ပလေတို... ကျမ်းဂန်များစွာ ရေးသားခဲ့တယ်။", "mood": "smile"}
+      ],
+      "next_scene": "osho_s08"
+    },
+    {
+      "id": "osho_s08",
+      "image": "story/osho/bg/world.jpg",
+      "lines": [
+        {"who": "narrator", "text": "အိုရှိုးဟာ ဗုဒ္ဓကို ပိုပြီး အရိုအသေပေးခဲ့တယ်ဆိုတာ သူ့ရဲ့ ရေးသားဟောပြောချက်များမှာ တွေ့ရှိနိုင်ပါတယ်။"},
+        {"who": "osho", "text": "ဓမ္မပဒ ဂါထာကို ငါ့အယူအဆသစ်နဲ့ အနက်ဖွင့်ပြီး ချဲ့ထွင်ရေးသားခဲ့တယ်။", "mood": "smile"}
+      ],
+      "next_scene": "osho_q4"
+    },
+    {
+      "id": "osho_q4",
+      "type": "quiz",
+      "question": "အိုရှိုး ဓမ္မပဒ ဘယ်နှတွဲ ရေးသားခဲ့လဲ။",
+      "options": ["၈ တွဲ", "၁၀ တွဲ", "၁၂ တွဲ", "၁၅ တွဲ"],
+      "answer": 2,
+      "hint": "တစ်တွဲကို စာမျက်နှာ ၃ဝဝ ကျော်။",
+      "reward_jigsaw": "p_osho:4",
+      "next_scene": "osho_s09"
+    },
+    {
+      "id": "osho_s09",
+      "image": "story/osho/bg/world.jpg",
+      "lines": [
+        {"who": "narrator", "text": "ကျွန်တော်တို့ အမြဲတမ်း သတိရနေသင့်တဲ့ အိုရှိုးရဲ့ စကားတစ်ခု ရှိတယ်။"},
+        {"who": "osho", "text": "ရိုးစင်းတဲ့ အဓိပ္ပာယ်ဆိုတာ ရေနဲ့ လေလိုဖြစ်ရမယ်။ ဖြစ်နေတာတွေ ဖြစ်ပါစေ။", "mood": "smile"},
+        {"who": "narrator", "text": "ဖြစ်တည်မှုကို လက်ခံပါ၊ နားလည်ပါ၊ ဒီအတိုင်းပဲ နေထိုင်ပါ။"}
+      ],
+      "next_scene": "osho_end"
+    },
+    {
+      "id": "osho_end",
+      "type": "chapter_end",
+      "subtitle": "ပြီးပါပြီ"
+    }
+  ]
+}
